@@ -4,3 +4,6 @@ user/
 # optional custom filter sounds
 filter/sounds/
 *.log
+# download caches rebuilt by every filter build (poe.ninja prices, FilterBlade economy filter)
+filter/base-prices.json
+filter/neversink-economy-soft.filter

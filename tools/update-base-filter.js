@@ -8,7 +8,7 @@
 // Where NeverSink and the export both changed the same line, NeverSink's item lists win for uniques
 // (economy tiering) and otherwise the export's change wins; every such case is listed.
 //
-//   node tools/update-base-filter.js [--to <tag>] [--dry]      (default: NeverSink's latest release)
+//   node tools/update-base-filter.js [--to <tag>|master] [--dry]      (default: NeverSink's latest release)
 // Afterwards run "Build Loot Filter.cmd". The old base is kept as filter/base-<old version>.filter.
 const fs = require('fs');
 const path = require('path');
@@ -171,6 +171,18 @@ async function get(url) {
   if (!r.ok) throw new Error(`${r.status} ${url}`);
   return r.text();
 }
+// "8.21.0d" -> comparable key; null for refs that are not versions (master, commit ids)
+const vkey = (v) => {
+  const m = /^(\d+)\.(\d+)\.(\d+)([a-z]?)$/.exec(v || '');
+  return m ? [+m[1], +m[2], +m[3], m[4] ? m[4].charCodeAt(0) - 96 : 0] : null;
+};
+const newer = (a, b) => { const x = vkey(a); const y = vkey(b); if (!x || !y) return true; for (let i = 0; i < 4; i++) if (x[i] !== y[i]) return x[i] > y[i]; return false; };
+async function masterVersion() {
+  try {
+    const vars = JSON.parse(await get(`https://raw.githubusercontent.com/${REPO}/master/.github/variables/autorelease.json`)).variables;
+    return (vars.find((v) => v.name === 'version') || {}).value || null;
+  } catch { return null; }
+}
 const raw = (tag, type) => `https://raw.githubusercontent.com/${REPO}/${encodeURIComponent(tag)}/${encodeURIComponent(`NeverSink's filter - ${type}.filter`).replace(/'/g, '%27')}`;
 
 async function main() {
@@ -183,9 +195,38 @@ async function main() {
   if (!from || !type) throw new Error('filter/base.filter has no VERSION / TYPE header');
   if (style && style.toUpperCase() !== 'DEFAULT') console.log(`Note: the export uses the ${style} style; NeverSink's GitHub files are DEFAULT style, so colours follow DEFAULT.`);
   const to = opt('--to') || JSON.parse(await get(`https://api.github.com/repos/${REPO}/releases/latest`)).tag_name;
-  if (to === from) { console.log(`filter/base.filter is already NeverSink ${to}.`); return; }
+  const master = await masterVersion();
+  if (!opt('--to') && master && newer(master, to) && newer(master, from)) {
+    // NeverSink often pushes a new version to master hours or days before he tags the release
+    console.log(`Note: NeverSink's master branch already has ${master} (not released yet). To take it: Update Loot Filter.cmd --to master`);
+  }
+  if (to === from || (to === 'master' && master === from) || (!opt('--to') && !newer(to, from))) { console.log(`filter/base.filter is already NeverSink ${from} (latest release: ${to}).`); return; }
   console.log(`Porting filter/base.filter: NeverSink ${from} -> ${to} (${type})`);
-  const [baseText, theirsText] = await Promise.all([get(raw(from, type)), get(raw(to, type))]);
+  // the base's own version may be a master build that was never tagged: then master is the only source
+  // (or master has moved on since): then the last master commit that still says that version is the source
+  const fromRef = async () => {
+    try { return await get(raw(from, type)); } catch (e) {
+      if (master === from) return get(raw('master', type));
+      // several commits can carry one version: take the one closest to our file (fewest of our lines missing)
+      const commits = JSON.parse(await get(`https://api.github.com/repos/${REPO}/commits?sha=master&per_page=20`));
+      const mine = ours.replace(/\r\n/g, '\n').split('\n');
+      let best = null;
+      for (const c of commits) {
+        const vars = JSON.parse(await get(`https://raw.githubusercontent.com/${REPO}/${c.sha}/.github/variables/autorelease.json`)).variables;
+        if ((vars.find((v) => v.name === 'version') || {}).value !== from) continue;
+        const text = await get(raw(c.sha, type));
+        const have = new Map();
+        for (const l of text.replace(/\r\n/g, '\n').split('\n')) have.set(l, (have.get(l) || 0) + 1);
+        let missing = 0;
+        for (const l of mine) { const n = have.get(l) || 0; if (n) have.set(l, n - 1); else missing++; }
+        if (!best || missing < best.missing) best = { sha: c.sha, text, missing };
+      }
+      if (!best) throw e;
+      console.log(`  ${from} was never tagged: using master commit ${best.sha.slice(0, 8)} (${best.missing} lines differ)`);
+      return best.text;
+    }
+  };
+  const [baseText, theirsText] = await Promise.all([fromRef(), get(raw(to, type))]);
   if (header(baseText, 'VERSION') !== from) throw new Error(`downloaded ${from} file says version ${header(baseText, 'VERSION')}`);
   const { text, report, log } = port(baseText, ours, theirsText);
   console.log(`  ${report.edited} edited rules carried over (${report.switchedOff.length} switched off), ${report.conds} extra FilterBlade rules`);

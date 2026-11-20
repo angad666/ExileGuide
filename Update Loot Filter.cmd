@@ -1,5 +1,5 @@
 @echo off
-rem Moves filter\base.filter to NeverSink's newest release (keeping Tytykiller's changes) and rebuilds
+rem Moves filter\base.filter to NeverSink's newest release (keeping any FilterBlade changes) and rebuilds
 rem SSS-Slayer-3.30.filter. No FilterBlade needed. Then reload the filter in game (Options > Game > Item Filter).
 rem Runs the overlay's own Electron as Node, so no Node.js install is needed.
 set ELECTRON_RUN_AS_NODE=1

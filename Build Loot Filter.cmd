@@ -1,7 +1,8 @@
 @echo off
 rem Builds the league-start loot filter into Documents\My Games\Path of Exile\SSS-Slayer-3.30.filter:
-rem   filter\base.filter (NeverSink + Tytykiller's FilterBlade changes) + filter\sss-block.filter (build key bases)
-rem   + 3.30 fixes. When NeverSink releases an update, run "Update Loot Filter.cmd" instead (it does both).
+rem   NeverSink's economy-updated filter from FilterBlade at VERY-STRICT (downloaded every build) + filter\sss-block.filter (item bases)
+rem   + white bases worth 10c+ from live poe.ninja prices (needs internet, else the last prices it got)
+rem   + 3.30 fixes. Needs internet, else the last downloads it got.
 rem   Then reload the filter in game (Options > Game > Item Filter).
 rem Runs the overlay's own Electron as Node, so no Node.js install is needed.
 set ELECTRON_RUN_AS_NODE=1
