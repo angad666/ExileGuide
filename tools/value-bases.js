@@ -16,6 +16,9 @@ const MIN = 10;
 const MIN_LISTINGS = 10; // a poe.ninja price needs this many listings to count at all
 const HIGH = 10; // chaos: shown big with sound and beam
 const TOP_ILVL = 86; // poe.ninja's top item-level group (86 and above): shown in gold
+// How the two Hide rules look while Alt is held: NeverSink's hide layers (small, no border, clear background),
+// so hidden gear reads as junk instead of showing at full size (user, 20 Nov 2026).
+const HIDDEN_LOOK = ['\tSetFontSize 18', '\tSetBorderColor 0 0 0 0', '\tSetBackgroundColor 20 20 0 0', '\tDisableDropSound True'];
 const INFLUENCES = ['Shaper', 'Elder', 'Crusader', 'Hunter', 'Redeemer', 'Warlord'];
 
 // Gear the Hide rule covers (white/magic only). Jewels, flasks, tinctures, maps, uniques etc. are left alone.
@@ -228,7 +231,7 @@ function buildRules(priceData, opts = {}) {
     '\tLinkedSockets <= 5',
     '\tFracturedItem False',
     '\tSynthesisedItem False',
-    '\tDisableDropSound True',
+    ...HIDDEN_LOOK,
     '',
     'Hide # VALUE RARE: every other unidentified rare armour, weapon and jewellery item in maps (influenced and fated too)',
     '\tAreaLevel >= 68',
@@ -239,7 +242,7 @@ function buildRules(priceData, opts = {}) {
     '\tSynthesisedItem False',
     '\tSockets <= 5',
     '\tLinkedSockets <= 4',
-    '\tDisableDropSound True',
+    ...HIDDEN_LOOK,
     '',
   );
   const rare = []; // everything is in section 3 now (kept so older blocks with "#%VALUE_RARES%" still build)

@@ -28,22 +28,59 @@ function tagOf(header) {
   return null;
 }
 
-/** text of a NeverSink filter at any strictness -> the same filter at `level` (name or number) */
-function applyStrictness(text, level) {
+const levelOf = (level) => {
   const t = typeof level === 'number' ? level : LEVELS[String(level).toUpperCase()];
   if (t === undefined) throw new Error(`unknown strictness ${level}`);
+  return t;
+};
+
+/**
+ * text of a NeverSink filter at any strictness -> the same filter at `level` (name or number).
+ * `steps`: [[regex on the rule's first line, levels stricter (or looser, negative), names to keep?], ...]; the
+ * first match wins, e.g. [[/\$type->uniques\b/, 1]] puts uniques one level above the rest. Kept names (optional
+ * array of BaseType names) stay visible: when the stricter level hides or switches off a rule that names them, the
+ * base-level rule for just those names is put right before it (marked !kept_at_base_strictness).
+ */
+function applyStrictness(text, level, steps = []) {
+  const base = levelOf(level);
   const eol = text.includes('\r\n') ? '\r\n' : '\n';
   const lines = text.replace(/\r\n/g, '\n').split('\n');
   const out = [];
   for (let i = 0; i < lines.length; i++) {
     if (!RULE.test(lines[i])) {
-      if (/^# TYPE:/.test(lines[i])) out.push(lines[i].replace(/(# TYPE:\s*)\S+/, `$1${FILE_TYPES[t + 1]}`));
+      if (/^# TYPE:/.test(lines[i])) out.push(lines[i].replace(/(# TYPE:\s*)\S+/, `$1${FILE_TYPES[base + 1]}`));
       else out.push(lines[i]);
       continue;
     }
     let end = i + 1;
     while (end < lines.length && lines[end].trim() !== '' && !RULE.test(lines[end])) end++;
-    let block = lines.slice(i, end);
+    const original = lines.slice(i, end);
+    const step = steps.find(([re]) => re.test(original[0]));
+    const t = Math.max(-1, Math.min(5, base + (step ? step[1] : 0)));
+    const block = applyTag(original, t);
+    // step[2] = item names kept as they are at the base level: if the stricter level hides or switches off a rule
+    // that names them, a copy of the base-level rule for just those names goes first
+    const keep = step && step[2];
+    const shown = (b) => !b[0].startsWith('#') && !/^Hide\b/.test(b[0]);
+    if (keep && t !== base && shown(applyTag(original, base)) && !shown(block)) {
+      const names = (original.find((l) => /^#?\s*BaseType\b/.test(l)) || '').match(/"[^"]+"/g) || [];
+      const kept = names.filter((n) => keep.includes(n.slice(1, -1)));
+      if (kept.length) {
+        const copy = applyTag(original, base).map((l) => (/^\s*BaseType\b/.test(l) ? l.replace(/(BaseType\s*(==)?\s*).*/, `$1${kept.join(' ')}`) : l));
+        copy[0] += ' !kept_at_base_strictness';
+        out.push(...copy, '');
+      }
+    }
+    out.push(...block);
+    i = end - 1;
+  }
+  return out.join(eol);
+}
+
+/** one rule (array of lines) at strictness t */
+function applyTag(original, t) {
+  let block = original.slice();
+  {
     const tag = tagOf(block[0]);
     let off = block[0].startsWith('#');
     const frozen = off;
@@ -62,10 +99,8 @@ function applyStrictness(text, level) {
     }
     if (off && !frozen) block = block.map((l) => `#${l}`); // switched off: every line commented
     else if (!off && frozen) block = block.map((l) => l.replace(/^#/, '')); // switched on again
-    out.push(...block);
-    i = end - 1;
   }
-  return out.join(eol);
+  return block;
 }
 
-module.exports = { applyStrictness, LEVELS, FILE_TYPES };
+module.exports = { applyStrictness, levelOf, LEVELS, FILE_TYPES };

@@ -18,7 +18,7 @@ const fs = require('fs');
 const path = require('path');
 const os = require('os');
 const valueBases = require('./value-bases');
-const { applyStrictness } = require('./neversink-strictness');
+const { applyStrictness, levelOf, LEVELS } = require('./neversink-strictness');
 
 const ROOT = path.join(__dirname, '..');
 const args = process.argv.slice(2);
@@ -86,6 +86,28 @@ const NEVERSINK = {
   github: "https://raw.githubusercontent.com/NeverSinkDev/NeverSink-Filter/master/NeverSink%27s%20filter%20-%200-SOFT.filter",
   cache: path.join(ROOT, 'filter', 'neversink-economy-soft.filter'),
 };
+
+// Rule types taken at a different NeverSink strictness than --strictness: [regex on the rule line, levels, label].
+// Uniques one level stricter (user, 20 Nov 2026: "bump up the strictness of uniques by 1 tier"): at VERY-STRICT
+// that is his UBER-STRICT uniques, which hides his uniques t3 and drops the "any 5-link unique" rule.
+// Essences and Legion currency (Timeless splinters, single and stacked; not Simulacrum splinters, not emblems,
+// which sit in his general fragment tiers) two levels stricter (user, 21 Nov 2026: "increase the strictness of
+// essences and legion currency", then "still too many essences and splinters, raise them by 1 more tier"):
+// at VERY-STRICT that is his UBER-PLUS-STRICT, the strictest he has.
+// All other currency one level stricter, but single Regal and Vaal Orbs stay as at --strictness (user, 21 Nov 2026:
+// "i want to see regals and vaals, rest are fine. change currency as well"). Order matters: first match wins.
+// Entries: [regex on the rule line, levels, label, names kept at --strictness (optional)].
+const STRICTNESS_STEPS = [
+  [/\$type->uniques\b/, 1, 'uniques'],
+  [/\$type->currency->essence\s/, 2, 'essences'],
+  [/\$type->currency->(splinter|stackedsplintershigh|stackedsplinterslow)\s/, 2, 'Timeless splinters'],
+  [/\$type->currency\b/, 1, 'other currency', ['Regal Orb', 'Vaal Orb']],
+];
+const strictnessSteps = STRICTNESS_STEPS.map(([re, n, , keep]) => [re, n, keep]);
+const stepNote = (strictness) => STRICTNESS_STEPS.map(([, n, label, keep]) => {
+  const lv = Object.keys(LEVELS).find((k) => LEVELS[k] === Math.max(-1, Math.min(5, levelOf(strictness) + n)));
+  return `${label} at ${lv}${keep ? ` (except ${keep.join(', ')})` : ''}`;
+}).join(', ');
 
 async function download(url) {
   const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) ExileGuide-filter-builder' } });
@@ -221,12 +243,12 @@ async function main() {
   if (!old && !opt('--base')) {
     const ns = await fetchNeverSink();
     if (ns.text) {
-      baseText = applyStrictness(ns.text, strictness);
+      baseText = applyStrictness(ns.text, strictness, strictnessSteps);
       const v = (ns.text.match(/^# VERSION:\s*(\S+)/m) || [])[1] || '?';
-      sourceNote = `  base: NeverSink ${v} ${strictness} (${ns.source})`;
+      sourceNote = `  base: NeverSink ${v} ${strictness}, ${stepNote(strictness)} (${ns.source})`;
     } else {
-      baseText = applyStrictness(fs.readFileSync(base, 'utf8').replace(/^﻿/, ''), strictness);
-      sourceNote = `  base: NO online NeverSink filter (${ns.error}); filter/base.filter at ${strictness} instead`;
+      baseText = applyStrictness(fs.readFileSync(base, 'utf8').replace(/^﻿/, ''), strictness, strictnessSteps);
+      sourceNote = `  base: NO online NeverSink filter (${ns.error}); filter/base.filter at ${strictness}, ${stepNote(strictness)} instead`;
     }
   } else baseText = fs.readFileSync(base, 'utf8').replace(/^﻿/, '');
   // a previously built filter can be used as the base: strip the old block first
