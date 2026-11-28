@@ -268,7 +268,8 @@ async function main() {
   const stripped = baseText.replace(/#=+ BUILD BLOCK START[\s\S]*?#=+ BUILD BLOCK END[^\n]*\n?/g, '');
   let lines = stripped.split(/\r?\n/);
   if (!old) lines = fixBaseTypes(lines, report);
-  if (!old && !args.includes('--no-tighten')) lines = tighten(lines, report);
+  // (not for --block none: "Build Loot Filter UberStrict.cmd" writes NeverSink's filter as its own tools left it)
+  if (!old && block !== 'none' && !args.includes('--no-tighten')) lines = tighten(lines, report);
   lines = fixSounds(lines, path.dirname(out), report);
 
   if (block === 'none') {
