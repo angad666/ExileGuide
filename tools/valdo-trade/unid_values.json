@@ -1,0 +1,267 @@
+{
+ "Watcher's Eye": {
+  "value": 3.654485049833887,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Forbidden Flame": {
+  "value": 20.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Forbidden Flesh": {
+  "value": 17.27574750830565,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Megalomaniac": {
+  "value": 0.019933554817275746,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Voices": {
+  "value": 22.584717607973424,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Grand Spectrum": {
+  "value": 0.09966777408637875,
+  "listings": 10,
+  "mode": "id"
+ },
+ "Split Personality": {
+  "value": 0.013289036544850499,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Impossible Escape": {
+  "value": 2.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Thread of Hope": {
+  "value": 0.11960132890365449,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Lethal Pride": {
+  "value": 2.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Glorious Vanity": {
+  "value": 1.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Brutal Restraint": {
+  "value": 1.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Militant Faith": {
+  "value": 1.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Elegant Hubris": {
+  "value": 3.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Sublime Vision": {
+  "value": 120.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Unnatural Instinct": {
+  "value": 7.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Inspired Learning": {
+  "value": 0.53156146179402,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "That Which Was Taken": {
+  "value": null,
+  "listings": 0,
+  "mode": "unid"
+ },
+ "Bound Fate": {
+  "value": 0.019933554817275746,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Combat Focus": {
+  "value": 0.013289036544850499,
+  "listings": 1,
+  "mode": "id"
+ },
+ "Intuitive Leap": {
+  "value": 0.15282392026578073,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Apex Mode": {
+  "value": 3.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Nadir Mode": {
+  "value": 1.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Superior Mode": {
+  "value": null,
+  "listings": 0,
+  "mode": "unid"
+ },
+ "The Light of Meaning": {
+  "value": 5.980066445182724,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Sudden Ignition": {
+  "value": null,
+  "listings": 0,
+  "mode": "unid"
+ },
+ "Calamitous Visions": {
+  "value": 0.132890365448505,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Natural Affinity": {
+  "value": 3.1893687707641196,
+  "listings": 7,
+  "mode": "unid"
+ },
+ "Dissolution of the Flesh": {
+  "value": 2.883720930232558,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Melding of the Flesh": {
+  "value": 4.9485049833887045,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Transcendent Flesh": {
+  "value": 2.5,
+  "listings": 10,
+  "mode": "id"
+ },
+ "Transcendent Mind": {
+  "value": 0.9302325581395349,
+  "listings": 10,
+  "mode": "id"
+ },
+ "Transcendent Spirit": {
+  "value": 32.5,
+  "listings": 6,
+  "mode": "id"
+ },
+ "Amanamu's Gaze": {
+  "value": 1.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Tecrod's Gaze": {
+  "value": 0.4850498338870432,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Ulaman's Gaze": {
+  "value": 0.0664451827242525,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Kurgal's Gaze": {
+  "value": 0.16611295681063123,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "One With Nothing": {
+  "value": 1.5282392026578073,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Cooperation": {
+  "value": 7.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Ambition": {
+  "value": 1.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Curiosity": {
+  "value": 1.7275747508305648,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "Heroic Tragedy": {
+  "value": 249.0,
+  "listings": 5,
+  "mode": "unid"
+ },
+ "Kitava's Teachings": {
+  "value": 0.13953488372093026,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "The Front Line": {
+  "value": 0.12624584717607973,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "The Interrogation": {
+  "value": 0.6511627906976745,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "The Siege": {
+  "value": 0.05980066445182724,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "The Tempest Rising": {
+  "value": 0.0664451827242525,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "The Red Nightmare": {
+  "value": 2.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "The Green Nightmare": {
+  "value": 0.6644518272425249,
+  "listings": 7,
+  "mode": "unid"
+ },
+ "The Blue Nightmare": {
+  "value": 2.0,
+  "listings": 7,
+  "mode": "unid"
+ },
+ "The Red Dream": {
+  "value": 1.0,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "The Green Dream": {
+  "value": 0.09966777408637875,
+  "listings": 10,
+  "mode": "unid"
+ },
+ "The Blue Dream": {
+  "value": 0.53156146179402,
+  "listings": 10,
+  "mode": "unid"
+ }
+}
