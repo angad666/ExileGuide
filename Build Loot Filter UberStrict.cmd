@@ -4,7 +4,8 @@ rem   1. NeverSink's online 5-UBER-STRICT filter from pathofexile.com, which Fil
 rem      economy (tools\fetch-online-filter.js -> filter\base-uberstrict.filter). Needs your login: the first time,
 rem      or when the session has expired, run it from a terminal as
 rem         "Build Loot Filter UberStrict.cmd" --sessid <POESESSID cookie>
-rem      (saved in user\poesessid.txt, which is not in git).
+rem      (saved in user\poesessid.txt, which is not in git). Without a working login it uses FilterBlade's
+rem      economy-updated NeverSink filter at the same strictness instead (no login needed; same rules).
 rem   2. bases: NeverSink's Tier 1 bases (crafting + exotic) shown where poe.ninja prices them at 10c+ for that
 rem      item level, i86 copies worth 1.5x+ their lower copies in a premium style, every other base hidden
 rem      (filter\base-uberstrict-final.filter, list in filter\bases-report.txt).
