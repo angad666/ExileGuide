@@ -108,10 +108,13 @@ const NEVERSINK = {
 // essences and legion currency", then "still too many essences and splinters, raise them by 1 more tier"):
 // at VERY-STRICT that is his UBER-PLUS-STRICT, the strictest he has.
 // All other currency one level stricter, but single Regal and Vaal Orbs stay as at --strictness (user, 21 Nov 2026:
-// "i want to see regals and vaals, rest are fine. change currency as well"). Order matters: first match wins.
+// "i want to see regals and vaals, rest are fine. change currency as well"). Divination cards one level stricter
+// (user, 29 Nov 2026: "raise the tier of strictness for cards by 1"): at VERY-STRICT that is his UBER-STRICT
+// cards, which hides his t4c cards and drops the "any stack of 3+ cards" rule. Order matters: first match wins.
 // Entries: [regex on the rule line, levels, label, names kept at --strictness (optional)].
 const STRICTNESS_STEPS = [
   [/\$type->uniques\b/, 1, 'uniques'],
+  [/\$type->divination\b/, 1, 'divination cards'],
   [/\$type->currency->essence\s/, 2, 'essences'],
   [/\$type->currency->(splinter|stackedsplintershigh|stackedsplinterslow)\s/, 2, 'Timeless splinters'],
   [/\$type->currency\b/, 1, 'other currency', ['Regal Orb', 'Vaal Orb']],
