@@ -12,15 +12,9 @@
     "stat.explicit.stat_2450628570": "Players have 100% reduced effect of Non-Curse Auras from Skills",
     "stat.explicit.stat_4039124672": "Players have 10% increased Cost of Skills for each Skill they've used Recently",
     "stat.explicit.stat_802316710":  "Players deal 10% less Damage per Equipped Item",
-    "stat.explicit.stat_1158433054": "Durability of Ichor Pumps in Area is 1"
-  },
-
-  "max_one_of": {
-    "_note": "a map may have at most ONE of these mods; min = lowest value that counts",
-    "stat.explicit.stat_758191285":  {"text": "Area contains The Feared"},
-    "stat.explicit.stat_1715784068": {"text": "Players in Area are 100% Delirious", "min": 100},
-    "stat.explicit.stat_1095765106": {"text": "Players who Die in area are sent to the Void"},
-    "stat.explicit.stat_362579144":  {"text": "Rare and Unique Monsters are Possessed by Tormented Spirits (ghosted)"}
+    "stat.explicit.stat_1158433054": "Durability of Ichor Pumps in Area is 1",
+    "stat.explicit.stat_1351226837": "All Legion monsters in Area must be released to claim Reward",
+    "stat.explicit.stat_2004435129": "All Unstable Breaches must be Stabilised and Closed to claim Reward"
   },
 
   "risky_mods": {
@@ -36,8 +30,12 @@
     "status": "securable",
     "min_max_price_div": 1,
     "verify_rewards_min_ninja_div": 8,
-    "check_delay_s": 15
+    "check_delay_s": 15,
+    "include_all_valdo": false,
+    "only_rewards": ["Stranglegasp", "Nimis", "Headhunter", "Replica Alberon's Warpath", "Progenesis", "Emperor's Mastery", "Wine of the Prophet", "Sublime Vision", "The Golden Charlatan", "Emperor's Might", "Svalinn", "Voices", "Forbidden Flame", "Forbidden Flesh", "Oriath's End", "Bottled Faith"]
   },
 
-  "reward_value_overrides_div": {}
+  "fixed_max_price_div": {"The Adorned": 15, "Precursor's Emblem": 12},
+
+  "reward_value_overrides_div": {"Heroic Tragedy": 280}
 }

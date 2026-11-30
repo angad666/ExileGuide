@@ -9,7 +9,7 @@ One bookmark per valuable reward unique. Each search already has:
 Reward value = median of the 10 cheapest uncorrupted trade listings (corrupted as fallback).
 Uses results.json from valdo_scan.py for values it already knows, and checks the rest on trade.
 
-Usage:  python bt_export.py [--refresh | --offline]
+Usage:  python bt_export.py [--refresh | --offline | --check="Name A;Name B"]
 Output: better_trading_valdo.txt -> Better Trading > Import, paste the whole line.
 """
 import base64, gzip, json, os, sys
@@ -19,7 +19,10 @@ import valdo_scan as vs
 HERE = vs.HERE
 CFG = vs.CFG
 BT = CFG["better_trading"]
-OFFLINE = "--offline" in sys.argv  # no trade API calls: unchecked rewards are kept
+# --check "A;B"  : search trade ONLY to count safe maps for these rewards (no price lookups)
+CHECK = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--check=")), None)
+CHECK = {x.strip() for x in CHECK.split(";")} if CHECK else None
+OFFLINE = "--offline" in sys.argv or CHECK is not None  # no price lookups; unchecked rewards are kept
 
 
 def query_id(q):
@@ -123,6 +126,18 @@ def main():
         entries.append((title, build_query(name, mx)))
         rows.append((title, mx, v, cnt))
 
+    # your own buy prices: fixed max price, listed first, replaces any computed bookmark for that reward
+    fixed = CFG.get("fixed_max_price_div", {})
+    only = set(BT.get("only_rewards") or [])  # if set: the folder holds just these (+ fixed ones)
+    keep = [i for i, (t, q) in enumerate(entries[1:])
+            if (r := q["filters"]["map_filters"]["filters"]["map_completion_reward"]["option"]) not in fixed
+            and (not only or r in only)]
+    entries, rows = entries[:1] + [entries[1 + i] for i in keep], [rows[i] for i in keep]
+    for i, (name, mx) in enumerate(fixed.items()):
+        title = f"{name} <={mx:g}d (my price)"
+        entries.insert(1 + i, (title, build_query(name, mx)))
+        rows.insert(i, (title, mx, 0, "-"))
+
     # drop rewards where no Valdo map without the excluded mods is listed at all (any price, any status)
     cnt_f = os.path.join(HERE, "map_counts.json")
     try:
@@ -133,7 +148,7 @@ def main():
     kept, kept_rows = entries[:1], []
     for (title, q), row in zip(entries[1:], rows):
         name = q["filters"]["map_filters"]["filters"]["map_completion_reward"]["option"]
-        if name not in counts and OFFLINE:
+        if name not in counts and OFFLINE and (CHECK is None or name not in CHECK):
             kept.append((title, q)); kept_rows.append(row + ("not checked",)); continue
         if name not in counts:
             eq = {k: v for k, v in q.items() if k != "filters"}
@@ -147,6 +162,8 @@ def main():
         else:
             print(f"  dropped {name}: no safe-mod Valdo map listed")
     entries, rows = kept, kept_rows
+    if not BT.get("include_all_valdo", True):
+        entries = entries[1:]
 
     s = bt_string(BT["folder_title"], entries)
     out = os.path.join(HERE, "better_trading_valdo.txt")
@@ -155,8 +172,8 @@ def main():
         fh.write(f"# Better Trading folder: {BT['folder_title']} ({CFG['league']})\n\n")
         fh.write(f"Rules: price cap {CFG.get('max_price_div') or 'none'}, ROI >= {roi*100:.0f}%, profit >= {minp} div, status {BT['status']}.\n")
         fh.write("Excluded mods: " + "; ".join(CFG["exclude_mods"].values()) + "\n")
-        fh.write("At most one of: " + "; ".join(v["text"] for k, v in CFG.get("max_one_of", {}).items()
-                                                if k.startswith("stat.")) + "\n\n")
+        one = [v["text"] for k, v in CFG.get("max_one_of", {}).items() if k.startswith("stat.")]
+        fh.write(("At most one of: " + "; ".join(one) + "\n" if one else "") + "\n")
         fh.write("| Bookmark | Max price | Reward value | Value listings | Safe maps listed |\n|---|---|---|---|---|\n")
         for t, mx, v, cnt, maps in rows:
             fh.write(f"| {t} | {mx:g} | {v:.1f} | {cnt} | {maps} |\n")

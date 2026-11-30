@@ -80,15 +80,16 @@ def trade_fetch(ids, qid):
 # ---------------------------------------------------------------- prices
 def ninja_values():
     ua = {"User-Agent": "Mozilla/5.0 valdo-scan/1.0"}
-    cur = http(f"{NINJA}/currency/overview?league={urllib.parse.quote(LEAGUE)}&type=Currency", ua=ua)["lines"]
-    div = next(c["chaosEquivalent"] for c in cur if c.get("currencyTypeName") == "Divine Orb")
+    # the stash currency overview's chaosEquivalent for Divine is badly off (74c vs ~150c real), use the exchange
+    ex = http(f"{NINJA.replace('/stash/', '/exchange/')}/overview?league={urllib.parse.quote(LEAGUE)}&type=Currency", ua=ua)
+    div = next(l["primaryValue"] for l in ex["lines"] if l.get("id") == "divine")
     best = {}
     for t in ["UniqueWeapon", "UniqueArmour", "UniqueAccessory", "UniqueJewel", "UniqueFlask", "UniqueMap"]:
         for l in http(f"{NINJA}/item/overview?league={urllib.parse.quote(LEAGUE)}&type={t}", ua=ua)["lines"]:
             n = l["name"]
             if n.startswith("Foulborn") or l.get("links") or l.get("listingCount", 0) < 3:
                 continue
-            best[n] = min(best.get(n, 1e9), l["chaosValue"] / div)
+            best[n] = min(best.get(n, 1e9), l.get("divineValue") or l["chaosValue"] / div)
     return div, best
 
 
