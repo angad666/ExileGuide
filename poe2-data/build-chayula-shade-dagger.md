@@ -22,19 +22,35 @@ Game wording is quoted where it matters. **No DPS has been calculated (no Path o
 1. Engulf enemies with Blade of Night.
 2. Collect the Darkness remnants, and impale Engulfed enemies, to fill Darkness.
 3. Ambush with Shadow Assault: your Shades echo the attack as Chaos damage, and the ambush spends your Darkness for up to +70% or more damage.
-4. Wither and Decay explosions finish the rest.
+4. Purple Flames of Chayula (Breach Remnants) stack up to +70% extra Chaos damage, Wither raises the Chaos Hit damage enemies take, Decay explosions clear packs, and Threads of Chaos makes all that Chaos damage build Freeze.
 
-## Ascendancy: Acolyte of Chayula (8 points)
+## Ascendancy: Acolyte of Chayula (8 points, your choice)
 
-| Trial | Points | Nodes | Why |
+You chose 6 points for the Breach branch (Into the Breach, Purple Flames with Remnant effect, Chaos-damage Freeze) and 2 for Herald of Chayula.
+
+| Trial | Points | Nodes | What it does (game text) |
 |---|---|---|---|
-| 1st | 2 | Damage as Chaos (Gain 4% of Damage as Extra Chaos) → **Grasp of the Void** | Grants **Void Illusion**: "creates a short-lived Shade whenever you dodge roll". Free Shades for your ambush echoes. |
-| 2nd | 2 | Chaos Damage (11%) → **Herald of the Dreamer** | Grants **Herald of Chayula**: Decay on attack hits, Chaos explosions on kills; Dreamer's Wrath explodes living targets. |
-| 3rd | 2 | Chaos Resistance (+7%) → **Chayula's Gift** | +10% maximum Chaos Resistance, 20% of Physical damage taken as Chaos, Chaos Resistance doubled: the build's main layer of defence. |
-| 4th | 2 | Chaos Damage (11%) → **Archon of Chayula** | Builds Glory from your Chaos damage, then you become the Dreamer's Archon for a burst window. |
+| 1st | 2 | Skill Speed (4%) → **Waking Dream** | Grants **Into the Breach**: "Create a Breach around you, allowing you to see nearby **Flames of Chayula**." |
+| 2nd | 2 | Skill Speed (4%) → **Lucid Dreaming**, choosing **Purple** | "Remnants you create have **50% increased effect**", "can be collected from 50% further away", and "All Flames of Chayula that you manifest are **Purple**". A Purple Flame grants a stacking buff of **7% of damage as extra Chaos damage**, up to 10 stacks (+70%). Flames are Remnants, so the +50% effect should apply to them. |
+| 3rd | 2 | Chaos Damage (11%) → **Herald of the Dreamer** | Grants **Herald of Chayula**: attack Hits inflict Decay, and Killing Blows consume it for Chaos explosions. Dreamer's Wrath explodes living targets. |
+| 4th | 2 | Chaos Damage (11%) → **Threads of Chaos**, choosing **Freeze** | "Chaos Damage from Hits also **Contributes to Freeze Buildup**". Your ambushes, Spectral Shade echoes and Herald explosions all freeze. |
 
-Skip the **Order of the Keepers / Shared Teachings** branch: "The Keeper will use socketed **Quarterstaff** Skills", so it does nothing for daggers.
-Alternative 4th trial: Skill Speed → **Waking Dream** → Skill Speed → **Lucid Dreaming** ("Remnants you create have 50% increased effect", so each Engulf remnant gives more Darkness). That costs 4 points, so it replaces Archon *and* Chayula's Gift.
+The order puts damage first: Purple Flames come before Herald because +70% extra Chaos is the bigger early boost. Swap trials 2 and 3 if you want Herald's clear sooner.
+
+**What this gives up:**
+- Chayula's Gift: Chaos Resistance doubled, +10% maximum, 20% of Physical taken as Chaos. Get Chaos Resistance from gear and Distant Dreamer (+10%) instead.
+- Grasp of the Void (a Shade on every dodge roll). You still get Shades from Shroud, Shadow Assault, Shadow Extraction and Duplicity.
+- Archon of Chayula.
+
+Skip the **Order of the Keepers** branch either way: "The Keeper will use socketed **Quarterstaff** Skills".
+
+**Remnant synergy:** Flames of Chayula and Blade of Night's Darkness remnants are both Remnants. The tree route picks up:
+- **Oath of the Brotherhood**: "Collect all Remnants in your Presence when Stealth breaks", Remnants +20% effect.
+- **Empowering Remnants**: "15% chance for Remnants you create to grant their effects twice".
+- **Vigorous / Arcane Remnants**: regenerate 2% of maximum Life / Mana per second if you've collected a Remnant recently.
+- **Remnant Attraction**: 10% chance for an extra Remnant, +50% pickup range.
+
+Each ambush can scoop up Flames and Darkness in one go.
 
 ## Skills and supports by level
 
@@ -69,7 +85,7 @@ A support's "tier" is the uncut support gem level you need.
 | **Herald of Chayula** | **Deadly Herald** (T3) |
 | **Ethereal Knives** (early / utility) | **Withering Touch** · **Excision** (T3: extract an extra Impale) · **Impale** (T4) |
 
-## Passive tree route (122 points)
+## Passive tree route (125 points)
 
 The route was planned with shortest paths over GGG's official 1.0 tree from the Monk/Shadow start, applying Monk's own start-node values.
 It spends 47 points on attribute nodes: the Shade and Stealth cluster sits 13–17 nodes from the start, past attribute rings.
@@ -87,14 +103,16 @@ Levels are estimates: about 1 point per level, plus campaign quest points.
 - Madness in the Bones and Distant Dreamer (Physical as extra Chaos)
 - Commandments of Silence (up to +30% Chaos damage from spent Darkness)
 - Lingering Horror and Pure Chaos (11% of Damage as extra Chaos)
-- **Withering Disintegration** (keystone)
+- Remnant Attraction and Empowering Remnants (more and doubled Remnants, for Flames and Darkness)
+- Vigorous Remnants and Arcane Remnants (regenerate 2% of maximum Life and Mana per second after collecting a Remnant): sustain from every Flame and Darkness pickup
+- **Withering Disintegration** (the 1.0 Wither keystone)
 - Perandus Heirloom and **Blighted Blade** (50% chance to Wither on Hit with Ambushing dagger skills)
 
 ## Gear
 
 - **Weapon: daggers.** Your loot filter already highlights the top 2 physical-DPS dagger bases for your area level, and plays the divine sound for the best one. Endgame: **Storm Dagger** (15–86, 85.8 pDPS) or **Hexed Blade** (17.5% crit). Look for physical damage, extra Chaos damage, crit, and attack speed.
-- **Armour: Evasion/Energy Shield hybrid bases.** Your filter highlights these too. Monk's start area is Evasion/ES nodes, and Chayula's Gift handles Chaos.
-- **Resistances:** Chayula's Gift doubles Chaos Resistance and raises its maximum by 10%. Physical taken as Chaos makes Chaos Resistance a defence layer, so don't neglect it.
+- **Armour: Evasion/Energy Shield hybrid bases.** Your filter highlights these too. Monk's start area is Evasion/ES nodes.
+- **Resistances:** without Chayula's Gift, cap Chaos Resistance from gear plus the tree's Chaos Resistance nodes (Distant Dreamer +10%).
 - **Prospero's Coin is not available** to this build. It belongs to the Assassin ascendancy (its Prospero's Blade notable grants contracts and the coin).
 
 ## What to verify in game (I could not)
@@ -102,7 +120,8 @@ Levels are estimates: about 1 point per level, plus campaign quest points.
 1. **Dark Torture vs Shade echoes:** its text says attacks "count as Attacking from Stealth". Echoes need "Ambushing with a Melee Attack". Check that Shades echo a Dark Torture Shadow Assault while you're *not* in Stealth. If they don't, ambush from real Stealth (Shroud, Void Illusion, Duplicity) instead.
 2. **Withering Presence** has no effect while you're in Stealth (no Presence), so Withering Touch and Blighted Blade must keep Wither stacked.
 3. **Gem tiers and levels** come from the files (crafting level and level requirement). When each uncut gem tier drops in 1.0's campaign isn't in the files I read.
-4. **Point budget:** the route assumes about 122 points. If 1.0 gives fewer, drop Phase F first, then Perandus Heirloom.
+4. **Point budget:** the route uses 125 points. If 1.0 gives fewer, drop Phase F (Remnant Attraction, Empowering Remnants) first. Perandus Heirloom can't go: it's on the only path to Blighted Blade.
+5. **Into the Breach and Flames:** check how often Flames of Chayula appear while the Breach is up, and that Lucid Dreaming's Remnant effect raises the Purple Flame buff.
 
 ## Full route
 
@@ -129,7 +148,7 @@ Levels are estimates: about 1 point per level, plus campaign quest points.
 | 17 | Critical vs Blinded | 15% increased Damage with Hits against Blinded Enemies |
 | 18 | **Distracted Target** (Notable) | 20% increased Damage with Hits against Blinded Enemies // 20% increased Damage with Ambushing Skills |
 
-### Phase B: Stealth & Shade core: Darkness, +2 Shade Limit, Ambush crits (≈ level 17–38, +26 points, 44 total)
+### Phase B: Stealth & Shade core: Darkness, +2 Shade Limit, Ambush crits, Remnant sustain (≈ level 17–44, +36 points, 54 total)
 
 | # | Node | Effect |
 |---|---|---|
@@ -159,103 +178,106 @@ Levels are estimates: about 1 point per level, plus campaign quest points.
 | 42 | Ambush Damage | 15% increased Damage with Ambushing Skills |
 | 43 | Ambush Damage | 15% increased Damage with Ambushing Skills |
 | 44 | **Silent Steps** (Notable) | 40% increased Critical Damage Bonus with Ambushing Skills // 8% increased Movement Speed while in Stealth |
-
-### Phase C: Spectral Shades: Shade damage becomes Chaos (≈ level 39–52, +21 points, 65 total)
-
-| # | Node | Effect |
-|---|---|---|
 | 45 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
 | 46 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
 | 47 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 48 | Shade Damage | 12% increased damage with Shades |
-| 49 | Shade Damage | 12% increased damage with Shades |
-| 50 | Shade Damage | 12% increased damage with Shades |
-| 51 | **Veil Beyond Death** (Notable) | Your Shades are Spectral |
-| 52 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 53 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 54 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 55 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 56 | Shade Damage | 12% increased damage with Shades |
-| 57 | Shade Damage | 12% increased damage with Shades |
-| 58 | **Whispers from the Dark** (Notable) | Enemies within 2 metres of your Shades are Haunted |
-| 59 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 60 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 61 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 62 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 63 | Shade Life | Shades have 15% increased maximum Life |
-| 64 | Shade Life | Shades have 15% increased maximum Life |
-| 65 | **Substitution** (Notable) | You Recoup 10% of damage taken by your Shades as Life // Shades have 25% increased maximum Life |
+| 48 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 49 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 50 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 51 | Remnant Pickup Range | Remnants can be collected from 20% further away |
+| 52 | Remnant Pickup Range | Remnants can be collected from 20% further away |
+| 53 | **Vigorous Remnants** (Notable) | Regenerate 2% of maximum Life per second if you have collected a Remnant Recently |
+| 54 | **Arcane Remnants** (Notable) | Regenerate 2% of maximum Mana per second if you have collected a Remnant Recently |
 
-### Phase D: Chaos conversion & Darkness payoff (≈ level 53–68 (end of campaign), +24 points, 89 total)
+### Phase C: Spectral Shades: Shade damage becomes Chaos (≈ level 45–58, +21 points, 75 total)
 
 | # | Node | Effect |
 |---|---|---|
-| 66 | Chaos Damage and Resistance | 5% increased Chaos Damage // +3% to Chaos Resistance |
-| 67 | Chaos Resistance | +5% to Chaos Resistance |
-| 68 | Chaos Damage and Resistance | 5% increased Chaos Damage // +3% to Chaos Resistance |
-| 69 | **Distant Dreamer** (Notable) | Gain 5% of Damage as Extra Chaos Damage // +10% to Chaos Resistance // 50% reduced effect of Withered on you |
+| 55 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 56 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 57 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 58 | Shade Damage | 12% increased damage with Shades |
+| 59 | Shade Damage | 12% increased damage with Shades |
+| 60 | Shade Damage | 12% increased damage with Shades |
+| 61 | **Veil Beyond Death** (Notable) | Your Shades are Spectral |
+| 62 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 63 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 64 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 65 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 66 | Shade Damage | 12% increased damage with Shades |
+| 67 | Shade Damage | 12% increased damage with Shades |
+| 68 | **Whispers from the Dark** (Notable) | Enemies within 2 metres of your Shades are Haunted |
+| 69 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
 | 70 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
 | 71 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 72 | Physical Damage | 10% increased Physical Damage |
-| 73 | Physical as Extra Chaos Damage | Gain 3% of Physical Damage as extra Chaos Damage |
-| 74 | Physical Damage | 10% increased Physical Damage |
-| 75 | **Madness in the Bones** (Notable) | Gain 8% of Physical Damage as extra Chaos Damage |
-| 76 | Mana Regeneration while Stealthed | 20% increased Mana Regeneration rate while in Stealth |
-| 77 | Movement Speed while Stealthed | 3% increased Movement Speed while in Stealth |
-| 78 | **Teachings of the Brotherhood** (Notable) | -1 second to Energy Shield Recharge Delay when you enter Stealth // 40% increased Mana Regeneration rate while in Stealth |
-| 79 | Ambush Damage | 15% increased Damage with Ambushing Skills |
-| 80 | Ambush Damage | 15% increased Damage with Ambushing Skills |
-| 81 | **Commandments of Silence** (Notable) | 1% Increased Blind Effect per Darkness spent in the last 8 seconds up to 30% // 1% Increased Chaos Damage per Darkness spent in the last 8 seconds up to 30% |
-| 82 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 83 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 84 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 85 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 86 | Chaos Damage and Duration | 7% increased Chaos Damage // 5% increased Skill Effect Duration |
-| 87 | Chaos Damage and Duration | 7% increased Chaos Damage // 5% increased Skill Effect Duration |
-| 88 | Chaos Damage and Duration | 7% increased Chaos Damage // 5% increased Skill Effect Duration |
-| 89 | **Lingering Horror** (Notable) | 29% increased Chaos Damage // 15% increased Skill Effect Duration |
+| 72 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 73 | Shade Life | Shades have 15% increased maximum Life |
+| 74 | Shade Life | Shades have 15% increased maximum Life |
+| 75 | **Substitution** (Notable) | You Recoup 10% of damage taken by your Shades as Life // Shades have 25% increased maximum Life |
 
-### Phase E: Wither engine: Withering Disintegration, Blighted Blade, dagger nodes (≈ level 69–88 (maps), +20 points, 109 total)
+### Phase D: Chaos conversion & Darkness payoff (≈ level 59–72 (end of campaign), +19 points, 94 total)
 
 | # | Node | Effect |
 |---|---|---|
-| 90 | Chaos Damage | 13% increased Chaos Damage |
-| 91 | Chaos Damage | 13% increased Chaos Damage |
-| 92 | Chaos Damage | 13% increased Chaos Damage |
-| 93 | Chaos Damage | 13% increased Chaos Damage |
-| 94 | **Pure Chaos** (Notable) | Gain 11% of Damage as Extra Chaos Damage |
-| 95 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 96 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 97 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 98 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 99 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 100 | **Withering Disintegration** (Keystone) | Withered you inflict also increases Chaos Hit Damage Taken You deal no Damage over Time |
+| 76 | Chaos Damage and Resistance | 5% increased Chaos Damage // +3% to Chaos Resistance |
+| 77 | Chaos Resistance | +5% to Chaos Resistance |
+| 78 | Chaos Damage and Resistance | 5% increased Chaos Damage // +3% to Chaos Resistance |
+| 79 | **Distant Dreamer** (Notable) | Gain 5% of Damage as Extra Chaos Damage // +10% to Chaos Resistance // 50% reduced effect of Withered on you |
+| 80 | Chaos Damage and Duration | 7% increased Chaos Damage // 5% increased Skill Effect Duration |
+| 81 | Chaos Damage and Duration | 7% increased Chaos Damage // 5% increased Skill Effect Duration |
+| 82 | Chaos Damage and Duration | 7% increased Chaos Damage // 5% increased Skill Effect Duration |
+| 83 | **Lingering Horror** (Notable) | 29% increased Chaos Damage // 15% increased Skill Effect Duration |
+| 84 | Minion Life and Minion Revive Speed | Minions have 8% increased maximum Life // Minions Revive 8% faster |
+| 85 | Minion Revive Speed | Minions Revive 10% faster |
+| 86 | Minion Revive Speed | Minions Revive 10% faster |
+| 87 | Physical Damage | 10% increased Physical Damage |
+| 88 | **Madness in the Bones** (Notable) | Gain 8% of Physical Damage as extra Chaos Damage |
+| 89 | Mana Regeneration while Stealthed | 20% increased Mana Regeneration rate while in Stealth |
+| 90 | Movement Speed while Stealthed | 3% increased Movement Speed while in Stealth |
+| 91 | **Teachings of the Brotherhood** (Notable) | -1 second to Energy Shield Recharge Delay when you enter Stealth // 40% increased Mana Regeneration rate while in Stealth |
+| 92 | Ambush Damage | 15% increased Damage with Ambushing Skills |
+| 93 | Ambush Damage | 15% increased Damage with Ambushing Skills |
+| 94 | **Commandments of Silence** (Notable) | 1% Increased Blind Effect per Darkness spent in the last 8 seconds up to 30% // 1% Increased Chaos Damage per Darkness spent in the last 8 seconds up to 30% |
+
+### Phase E: Wither engine: Withering Disintegration, Blighted Blade, dagger nodes (≈ level 73–92 (maps), +20 points, 114 total)
+
+| # | Node | Effect |
+|---|---|---|
+| 95 | Chaos Damage | 13% increased Chaos Damage |
+| 96 | Chaos Damage | 13% increased Chaos Damage |
+| 97 | Chaos Damage | 13% increased Chaos Damage |
+| 98 | Chaos Damage | 13% increased Chaos Damage |
+| 99 | **Pure Chaos** (Notable) | Gain 11% of Damage as Extra Chaos Damage |
+| 100 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
 | 101 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 102 | Dagger Damage | 12% increased Damage with Daggers |
-| 103 | Dagger Speed | 3% increased Attack Speed with Daggers |
-| 104 | Dagger Speed | 3% increased Attack Speed with Daggers |
-| 105 | Dagger Speed | 3% increased Attack Speed with Daggers |
-| 106 | **Perandus Heirloom** (Notable) | +0.4 metres to Melee Strike Range with Daggers // 20% increased Projectile Speed while wielding a Dagger |
-| 107 | Dagger Critical Damage | 20% increased Critical Damage Bonus with Daggers |
-| 108 | Dagger Critical Damage | 20% increased Critical Damage Bonus with Daggers |
-| 109 | **Blighted Blade** (Notable) | 50% chance to Wither on Hit for 4 seconds with Ambushing Dagger Skills |
+| 102 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 103 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 104 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 105 | **Withering Disintegration** (Keystone) | Withered you inflict also increases Chaos Hit Damage Taken You deal no Damage over Time |
+| 106 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 107 | Dagger Damage | 12% increased Damage with Daggers |
+| 108 | Dagger Speed | 3% increased Attack Speed with Daggers |
+| 109 | Dagger Speed | 3% increased Attack Speed with Daggers |
+| 110 | Dagger Speed | 3% increased Attack Speed with Daggers |
+| 111 | **Perandus Heirloom** (Notable) | +0.4 metres to Melee Strike Range with Daggers // 20% increased Projectile Speed while wielding a Dagger |
+| 112 | Dagger Critical Damage | 20% increased Critical Damage Bonus with Daggers |
+| 113 | Dagger Critical Damage | 20% increased Critical Damage Bonus with Daggers |
+| 114 | **Blighted Blade** (Notable) | 50% chance to Wither on Hit for 4 seconds with Ambushing Dagger Skills |
 
-### Phase F: Optional: more Chaos damage + defences (or spend these on Life/ES you find) (≈ level 89+ (optional), +13 points, 122 total)
+### Phase F: Remnants: more and doubled Flames of Chayula / Darkness remnants (≈ level 93+, +11 points, 125 total)
 
 | # | Node | Effect |
 |---|---|---|
-| 110 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 111 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 112 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 113 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 114 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
 | 115 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
 | 116 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 117 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
-| 118 | Chaos Damage | 13% increased Chaos Damage |
-| 119 | Chaos Damage | 13% increased Chaos Damage |
-| 120 | Chaos Damage | 13% increased Chaos Damage |
-| 121 | Chaos Damage | 13% increased Chaos Damage |
-| 122 | **Spiral into Insanity** (Notable) | 29% increased Chaos Damage // 20% increased Armour, Evasion and Energy Shield |
+| 117 | Remnant Pickup Range | Remnants can be collected from 20% further away |
+| 118 | Remnant Pickup Range | Remnants can be collected from 20% further away |
+| 119 | **Remnant Attraction** (Notable) | 10% chance to create an additional Remnant // Remnants can be collected from 50% further away |
+| 120 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 121 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 122 | Attribute (+5 Dex or Int) | pick Dexterity or Intelligence for gem requirements |
+| 123 | Remnant Pickup Range | Remnants can be collected from 20% further away |
+| 124 | Remnant Pickup Range | Remnants can be collected from 20% further away |
+| 125 | **Empowering Remnants** (Notable) | 15% chance for Remnants you create to grant their effects twice |
 
-Node IDs (for planners): 10364, 55342, 17248, 53960, 49220, 21336, 62984, 15975, 48198, 8975, 61196, 56045, 11604, 17088, 11871, 53471, 11836, 32721, 16387, 51741, 57821, 60184, 2802, 162, 47569, 31765, 31840, 14715, 63084, 5207, 24958, 41877, 33463, 46442, 53065, 7207, 19206, 16705, 34621, 535, 20677, 4346, 4519, 13724, 59538, 47976, 14446, 64705, 1022, 17236, 36776, 42379, 3463, 4328, 24165, 55901, 64340, 21877, 49996, 32183, 12253, 41017, 13864, 18255, 44322, 41886, 9663, 19359, 52245, 25557, 55668, 58002, 45086, 34520, 23738, 25226, 12080, 10451, 35965, 2024, 49819, 58329, 31950, 8569, 47177, 39987, 18913, 12419, 56063, 58022, 5186, 6800, 32438, 55149, 61403, 48736, 3251, 10131, 46554, 59451, 722, 3419, 20429, 28797, 632, 56366, 35755, 54058, 4423, 11672, 39037, 57710, 56935, 39886, 47555, 53697, 3041, 858, 58387, 52454, 46604, 2138
+Node IDs (for planners): 10364, 55342, 17248, 53960, 49220, 21336, 62984, 15975, 48198, 8975, 61196, 56045, 11604, 17088, 11871, 53471, 11836, 32721, 16387, 51741, 57821, 60184, 2802, 162, 47569, 31765, 31840, 14715, 63084, 5207, 24958, 41877, 33463, 46442, 53065, 7207, 19206, 16705, 34621, 535, 20677, 4346, 4519, 13724, 58329, 31950, 8569, 47177, 11672, 40783, 63009, 37593, 63739, 46124, 59538, 47976, 14446, 64705, 1022, 17236, 36776, 42379, 3463, 4328, 24165, 55901, 64340, 21877, 49996, 32183, 12253, 41017, 13864, 18255, 44322, 41886, 9663, 19359, 52245, 39987, 18913, 12419, 56063, 15358, 10320, 14548, 34520, 23738, 25226, 12080, 10451, 35965, 2024, 49819, 58022, 5186, 6800, 32438, 55149, 61403, 48736, 3251, 10131, 46554, 59451, 722, 3419, 20429, 28797, 632, 56366, 35755, 54058, 4423, 25557, 4059, 18744, 60324, 1506, 57710, 8616, 46819, 13909, 62679, 40985
