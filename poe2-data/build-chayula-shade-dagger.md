@@ -1,5 +1,7 @@
 # Acolyte of Chayula: Shade Dagger (PoE2 1.0.0.1)
 
+![Build flowchart](build-chayula-shade-dagger.png)
+
 Monk → Acolyte of Chayula, wielding daggers. The build revolves around Stealth, Shades and Darkness, scales Chaos damage, and uses Wither to amplify it.
 Everything here was read from GGG's 1.0.0.1 game files and their official passive tree export (`grindinggear/poe2-skilltree-export`, "1.0.0 preview").
 Game wording is quoted where it matters. **No DPS has been calculated (no Path of Building for 1.0 yet), and the build is untested in game.**
