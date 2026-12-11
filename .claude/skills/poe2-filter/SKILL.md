@@ -21,7 +21,11 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
    (2026-12-11). "Most recent" = newest release across FilterBlade (economy-updated and base folders), his GitHub
    releases/head, and his pathofexile.com profile; tie -> FilterBlade's economy-updated copy.
 5. **Only bases verified in game**: listed on poe2db.tw as droppable (no `not_for_sale` etc.) AND present in GGG's
-   official trade data (`pathofexile.com/api/trade2/data/items`) or official GGG patch notes. Runeforged /
+   official trade data (`pathofexile.com/api/trade2/data/items`) or official GGG patch notes. **GGG's "Item Filter
+   Information" posts override both** (`filter-poe2/ggg/*.txt`, see below): removed bases are out, renamed bases
+   renamed, and for a class that is new in the patch (e.g. Daggers in 1.0) only GGG's list counts. New bases GGG
+   lists that poe2db has no stats for yet are highlighted provisionally at every area level ("NEW-UNRANKED" rules)
+   until poe2db has them and they can be ranked. Runeforged /
    Runemastered bases are excluded (crafted from a base + Verisium, not drops; poe2db lists several stat variants).
 6. **Updates once a day**, and **every update is committed and pushed** to git.
 
@@ -38,12 +42,30 @@ Ties for 2nd place are all highlighted (e.g. several endgame robes with the same
 | `filter-poe2/neversink-soft.filter` + `neversink-source.json` | the NeverSink SOFT filter used, and where it came from |
 | `filter-poe2/SSS-PoE2.filter` | **the output** (also copied to `Documents\My Games\Path of Exile 2\`) |
 | `filter-poe2/highlights.md` | which bases are highlighted in which area level band: show this to the user |
+| `filter-poe2/ggg/<version>-item-filter-info.txt` | GGG's item filter posts (class splits, new, renamed, removed items) |
+| `tools/poe2-filter/ggg.js` | applies them: base eligibility + cleans NeverSink's part (removed names out, renames, split classes) |
+| `tools/poe2-filter/ggg-post-extract.js` | script to read such a post in Chrome |
 | `tools/poe2-filter/fetch-bases.js` | poe2db class pages (Daggers, Quarterstaves, Body_Armours, Helmets, Gloves, Boots, Shields, Bucklers, Foci) + detail pages (DropLevel, Tags) + trade data |
 | `tools/poe2-filter/fetch-neversink.js` | picks the newest NeverSink PoE2 filter |
 | `tools/poe2-filter/build.js` | applies strictness (`tools/neversink-strictness.js`, FilterBlade's own tag logic), inserts the `[[SSS]]` block just before NeverSink's `[[0600]]` hiding rules, writes + installs |
 | `tools/poe2-filter/daily.js` | pull -> fetch-bases -> fetch-neversink -> build -> commit `filter-poe2/` -> push; log `user/poe2-filter-update.log` |
 | `tools/poe2-filter/schedule.ps1`, `Schedule PoE2 Filter Update.cmd` | Windows scheduled task "ExileGuide daily PoE2 filter update" (09:15) |
 | `PoE2 Filter Update.cmd` | run the daily update now (`-NoPush` on a PC that is not the publisher) |
+
+## GGG item filter posts (check on every update request, and always on patch days)
+
+Before a patch/league GGG posts "Item Filter Information" on pathofexile2.com/community (news) listing class splits,
+new, renamed and removed items. The site renders with JavaScript (curl gets an empty shell), so read it with the
+**Claude in Chrome** extension: open https://pathofexile2.com/community in a new tab, look for a new
+"Item Filter Information" post, run `tools/poe2-filter/ggg-post-extract.js` there with javascript_tool, read
+`window.__s` back in ~950-char slices, and save it as `filter-poe2/ggg/<patch>-item-filter-info.txt` (same format as
+`1.0.0-item-filter-info.txt`; add the `C:` class-split line and header by hand). Rebuild, check the numbers the build
+prints, commit and push. The forum mirrors at pathofexile.com/forum/view-forum/2211 and 2212 did NOT carry the 1.0 post.
+
+Why it matters: an unknown BaseType or Class can stop the game loading the filter. On 1.0 launch day (2026-12-11)
+NeverSink's 1.0.0 still named 88 removed items (611 times) and the old "Shields" class (86 times; now Tower Shields,
+Crest Shields, Targes), and 18 of our highlighted bases had been removed. NeverSink replied on the post that he was
+starting on it; until his update, build.js removes/renames those names in his part (a no-op once he has).
 
 ## "Update my PoE2 filter"
 
@@ -96,6 +118,7 @@ If you change code or config by hand instead: run `fetch-bases.js` / `fetch-neve
   the same economy filter there, so the automated pipeline uses FilterBlade.
 - **poe2db.tw**: class page = list of base cards; detail page = name/value cards (DropLevel, Tags, Type). poe2db also
   lists bases GGG removed (e.g. Mail Coat, Arcane Raiment, Anima Quarterstaff in 1.0): the trade-data check drops them.
+- **pathofexile2.com/community/post/<id>**: GGG's PoE2 news posts (Chrome only, see above).
 - NeverSink 1.0.0 had no rules for the new 1.0 classes (Daggers, Claws, Flails, One Hand Swords...): unmatched items
   are shown with the game's default look, so our block is the only dagger styling.
 
