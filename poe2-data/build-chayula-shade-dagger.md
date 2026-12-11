@@ -143,6 +143,19 @@ Levels are estimates: about 1 point per level, plus campaign quest points.
 
 Daggers are the only items that roll Shade Limit and Maximum Darkness as normal affixes.
 
+## Jewels
+
+**4 jewel sockets** sit one point off the route (node IDs 25809, 36130, 42747, 47055). Each costs 1 extra passive point.
+
+| Jewel | Mods worth rolling (1.0 game files, single tier each; P = prefix, S = suffix) |
+|---|---|
+| **Emerald** (Dex) | **(10–15)% increased Damage with Ambushing Skills** (P) · **(10–15)% Shade duration** (S) · **Shades have (10–15)% increased maximum Life** (S) · (12–18)% Crit Damage Bonus (S) · (2–4)% Attack Speed (S) · (12–18)% Evasion (P) · (8–12)% Impale Magnitude (P) |
+| **Sapphire** (Int) | **(8–12)% increased Chaos Damage** (P) · **(9–12)% increased Damage with Daggers** (P) · **(6–9)% increased Withered Magnitude** (P) · **(12–18)% increased Freeze Buildup** (S, for Threads of Chaos) · (12–18)% maximum Energy Shield (P) · Shade duration / Shade Life (S) · Crit Damage Bonus (S) |
+| Abyssal hybrid mods (Abyss group, Ruby / Emerald / Sapphire) | **(4–8)% increased Chaos Damage + (3–6)% increased Withered Magnitude** · (5–10)% Evasion + (4–8)% Attack Damage · (5–10)% Energy Shield + (4–8)% Attack Damage |
+| **Against the Darkness** (unique Time-Lost Diamond, radius) | 2 random radius mods, among them Gain (2–4)% of Damage as Extra Chaos Damage and +(2–3)% Chaos Resistance (text from poe2wiki) |
+
+The files mark Diamond and Time-Lost jewels as special (not normal drops).
+
 ## What to verify in game (I could not)
 
 1. **Dark Torture vs Shade echoes:** its text says attacks "count as Attacking from Stealth". Echoes need "Ambushing with a Melee Attack". Check that Shades echo a Dark Torture Shadow Assault while you're *not* in Stealth. If they don't, ambush from real Stealth (Shroud, Void Illusion, Duplicity) instead.
