@@ -40,8 +40,31 @@ function guessTag(name, cls, known) {
   return tags.size === 1 ? [...tags][0] : null;
 }
 
+// filter-poe2/stats-overrides.json: stats from another source while poe2db lacks or has stale data
+function loadOverrides() {
+  const f = path.join(P.dir, 'stats-overrides.json');
+  if (!fs.existsSync(f)) return {};
+  const o = JSON.parse(fs.readFileSync(f, 'utf8'));
+  delete o._readme;
+  return o;
+}
+function applyOverride(b, o) {
+  const s = { ...b, statsSource: o.source };
+  for (const k of ['phys', 'fire', 'cold', 'lightning', 'chaos', 'aps', 'crit', 'armour', 'evasion', 'es', 'reqLevel']) if (k in o) s[k] = o[k];
+  s.detail = { ...(b.detail || { tags: o.tags || [] }), dropLevel: o.dropLevel || (b.detail && b.detail.dropLevel) || o.reqLevel };
+  return s;
+}
+
 function eligibleBases(bases, ggg) {
   const out = [];
+  const overrides = loadOverrides();
+  const used = new Set();
+  bases = bases.map((b) => {
+    const o = overrides[b.class + '|' + b.name];
+    if (!o || (o.replacesStatKey !== undefined && o.replacesStatKey !== null && o.replacesStatKey !== b.statKey)) return b;
+    used.add(b.class + '|' + b.name);
+    return applyOverride(b, o);
+  });
   const plain = bases.filter((b) => b.droppable && !b.runeforged && !b.variant);
   const byClass = {};
   for (const b of plain) (byClass[b.class] = byClass[b.class] || []).push(b);
@@ -61,6 +84,11 @@ function eligibleBases(bases, ggg) {
   for (const [cls, names] of Object.entries(ggg.newItems)) {
     for (const name of names) {
       if (known.has(cls + '|' + name) || bases.some((b) => b.name === name && b.class === cls)) continue;
+      const o = overrides[cls + '|' + name];
+      if (o && o.replacesStatKey == null) {
+        out.push({ ...applyOverride({ name, class: cls, droppable: true }, o), verified: true, why: 'ggg-new, stats override' });
+        continue;
+      }
       const tag = guessTag(name, cls, plain);
       out.push({ name, class: cls, provisional: true, verified: true, why: 'ggg-new, no stats yet', detail: { tags: tag ? [tag] : [], dropLevel: null } });
     }

@@ -1,7 +1,8 @@
 'use strict';
 // Daily, unattended PoE2 filter update (Task Scheduler via tools/poe2-filter/schedule.ps1, or "PoE2 Filter Update.cmd"):
 //   1. git pull (other PCs may have pushed config or filter changes)
-//   2. fetch-bases.js     poe2db + GGG trade data (failure: build with the bases we have)
+//   2. fetch-ggg-posts.js GGG's "Item Filter Information" posts (new/renamed/removed items, class splits)
+//      fetch-bases.js     poe2db + GGG trade data (failure: build with the bases we have)
 //   3. fetch-neversink.js newest NeverSink PoE2 filter (failure: build with the cached copy)
 //   4. build.js           filter-poe2/<outputName> + install into Documents\My Games\Path of Exile 2
 //   5. git commit (only filter-poe2/) and push, when anything changed. The user's rule: every update is pushed.
@@ -37,6 +38,7 @@ function main() {
   log(`\n===== ${new Date().toLocaleString('en-GB', { hour12: false })} on ${os.hostname()}\n`);
 
   if (push && !git('pull', '--rebase', '--autostash').ok) log('git pull FAILED: building from the local copy\n');
+  if (!node('fetch-ggg-posts.js')) log('GGG posts FAILED: using the posts already in filter-poe2/ggg\n');
   if (!node('fetch-bases.js')) log('poe2db FAILED: using the bases already in filter-poe2/bases.json\n');
   if (!node('fetch-neversink.js')) log('NeverSink download FAILED: using the cached filter-poe2/neversink-soft.filter\n');
   if (!node('build.js')) { log('BUILD FAILED: the previous filter is unchanged\n'); return 1; }

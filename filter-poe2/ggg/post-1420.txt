@@ -1,11 +1,6 @@
-# GGG "Item Filter Information" for Path of Exile 2 1.0 (Conquerors of Wraeclast), posted by Kelly_GGG 2026-12-11
-# https://pathofexile2.com/community/post/1420
-# Read with Claude in Chrome (pathofexile2.com renders the post with JavaScript). Format, one per line:
-#   C:<old class>><new>|...   a class split ("The Shield item class has been split into three separate item classes")
-#   S:<new class>=<bases>     the bases of each new class
-#   N:<class>=<new items>     new gear items (new gems, currency, augments, pinnacle keys and coins left out)
-#   R:<old>><new>|...         renamed items
-#   X:<removed>|...           removed items
+# GGG "Full Release Item Filter Information" (Kelly_GGG#0000, 2026-12-11T00:21:42+00:00)
+# https://pathofexile2.com/community/post/1420  (fetched by tools/poe2-filter/fetch-ggg-posts.js)
+# C:<old class>><new classes>  S:<class>=<bases>  N:<class>=<new gear items>  R:<old>><new>|...  X:<removed>|...
 C:Shields>Tower Shields|Crest Shields|Targes
 S:Tower Shields=Splintered Tower Shield|Painted Tower Shield|Braced Tower Shield|Barricade Tower Shield|Effigial Tower Shield|Rampart Tower Shield|Heraldric Tower Shield|Stone Tower Shield|Crucible Tower Shield|Ancestor Tower Shield|Phalanx Tower Shield|Defiant Tower Shield|Blacksteel Tower Shield|Royal Tower Shield|Fortress Tower Shield|Vaal Tower Shield|Tawhoan Tower Shield
 S:Targes=Hardwood Targe|Pelage Targe|Studded Targe|Crescent Targe|Chiseled Targe|Feathered Targe|Stratified Targe|Carved Targe|Mosaic Targe|Aureate Targe|Grand Targe|Mammoth Targe|Baroque Targe|Soaring Targe|Golden Targe

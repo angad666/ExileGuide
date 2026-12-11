@@ -9,16 +9,18 @@ A band is the area level range where those bases are the top picks (base drop le
 
 | Area level | Bases |
 |---|---|
-| any (provisional) | Crescent Dagger, Phantom Kris, Charged Dirk, Hexed Blade, Honed Dagger, Ornate Knife, Midnight Dirk, Ritual Dagger, Plate Piercer, Spectral Kris, Storm Dagger: new in 1.0, no stats on poe2db yet, highlighted until they can be ranked |
+| any (provisional) | Crescent Dagger, Charged Dirk, Hexed Blade, Honed Dagger, Ornate Knife, Midnight Dirk, Ritual Dagger, Plate Piercer, Spectral Kris, Storm Dagger: new in 1.0, no stats on poe2db yet, highlighted until they can be ranked |
 | 1-5 | Glass Shank (L1, 10.1 pDPS) |
 | 6-11 | Crone Knife (L6, 14.7 pDPS), Glass Shank (L1, 10.1 pDPS) |
 | 12-15 | Simple Dagger (L12, 20.9 pDPS), Crone Knife (L6, 14.7 pDPS) |
-| 16-26 | Skinning Knife (L16, 24.8 pDPS), Simple Dagger (L12, 20.9 pDPS) |
-| 27-32 | Engraved Knife (L27, 34.9 pDPS), Skinning Knife (L16, 24.8 pDPS) |
+| 16-19 | Skinning Knife (L16, 24.8 pDPS), Simple Dagger (L12, 20.9 pDPS) |
+| 20-26 | Moon Dagger (L20, 26.1 pDPS), Skinning Knife (L16, 24.8 pDPS) |
+| 27-32 | Engraved Knife (L27, 34.9 pDPS), Moon Dagger (L20, 26.1 pDPS) |
 | 33-38 | Obsidian Dagger (L33, 40.3 pDPS), Engraved Knife (L27, 34.9 pDPS) |
 | 39-44 | Bloodletting Dagger (L39, 45.0 pDPS), Obsidian Dagger (L33, 40.3 pDPS) |
-| 45-51 | Mail Breaker (L45, 47.3 pDPS), Bloodletting Dagger (L39, 45.0 pDPS) |
-| 52-64 | Parrying Dagger (L52, 55.0 pDPS), Mail Breaker (L45, 47.3 pDPS) |
+| 45-48 | Mail Breaker (L45, 47.3 pDPS), Bloodletting Dagger (L39, 45.0 pDPS) |
+| 49-51 | Phantom Kris (L49, 49.9 pDPS), Mail Breaker (L45, 47.3 pDPS) |
+| 52-64 | Parrying Dagger (L52, 55.0 pDPS), Phantom Kris (L49, 49.9 pDPS) |
 | 65+ | Cinquedea (L65, 64.3 pDPS), Parrying Dagger (L52, 55.0 pDPS) |
 
 ## Quarterstaves: top phys DPS

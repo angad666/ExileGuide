@@ -1,0 +1,5 @@
+{
+ "_readme": "Base stats from another source while poe2db lacks or has stale data (PoE2 1.0 launch day). An entry applies while poe2db has no such base (replacesStatKey null) or still shows exactly replacesStatKey; it stops applying by itself once poe2db changes. Remove entries once poe2db is current.",
+ "Daggers|Phantom Kris": { "phys": [14, 43], "aps": 1.75, "crit": 15, "reqLevel": 49, "dropLevel": 49, "tags": ["dagger"], "replacesStatKey": null, "source": "poe2wiki.net/wiki/Phantom_Kris (version 1.0.0), read 2026-12-11" },
+ "Daggers|Moon Dagger": { "phys": [9, 20], "cold": null, "aps": 1.8, "crit": 15, "reqLevel": 20, "dropLevel": 20, "replacesStatKey": "[null,null,[11,26],null,null,1.55,15,null,null,null,20]", "source": "poe2wiki.net cargo (release 1.0.0): 1.0 changed it from 11-26 cold to 9-20 physical, 1.8 APS; read 2026-12-11" }
+}

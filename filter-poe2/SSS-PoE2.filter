@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2: NeverSink's PoE2 filter 1.0.0 (fb-base) at REGULAR
-# + [[SSS]] top dagger / quarterstaff / armour base highlights. Built 2026-12-11T05:26:09Z. Bases from poe2db (2026-12-11).
+# + [[SSS]] top dagger / quarterstaff / armour base highlights. Built 2026-12-11T05:34:03Z. Bases from poe2db (2026-12-11).
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
 # GGG patch fixes on NeverSink's part (filter-poe2/ggg): 611 removed item names taken out, 2 renamed, 86 "Shields"-style split classes expanded, 0 emptied rules off.
 #===============================================================================================================
@@ -692,7 +692,7 @@ Show # $type->decorators->rareeg $tier->corruptedraresimplicit !exotics_corrupth
 # Daggers: top phys DPS
 Show # SSS daggers NEW-UNRANKED Normal (new in GGG's patch post, no stats on poe2db yet)
 	Class == "Daggers"
-	BaseType == "Crescent Dagger" "Phantom Kris" "Charged Dirk" "Hexed Blade" "Honed Dagger" "Ornate Knife" "Midnight Dirk" "Ritual Dagger" "Plate Piercer" "Spectral Kris" "Storm Dagger"
+	BaseType == "Crescent Dagger" "Charged Dirk" "Hexed Blade" "Honed Dagger" "Ornate Knife" "Midnight Dirk" "Ritual Dagger" "Plate Piercer" "Spectral Kris" "Storm Dagger"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -703,7 +703,7 @@ Show # SSS daggers NEW-UNRANKED Normal (new in GGG's patch post, no stats on poe
 
 Show # SSS daggers NEW-UNRANKED Magic (new in GGG's patch post, no stats on poe2db yet)
 	Class == "Daggers"
-	BaseType == "Crescent Dagger" "Phantom Kris" "Charged Dirk" "Hexed Blade" "Honed Dagger" "Ornate Knife" "Midnight Dirk" "Ritual Dagger" "Plate Piercer" "Spectral Kris" "Storm Dagger"
+	BaseType == "Crescent Dagger" "Charged Dirk" "Hexed Blade" "Honed Dagger" "Ornate Knife" "Midnight Dirk" "Ritual Dagger" "Plate Piercer" "Spectral Kris" "Storm Dagger"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 42
@@ -714,7 +714,7 @@ Show # SSS daggers NEW-UNRANKED Magic (new in GGG's patch post, no stats on poe2
 
 Show # SSS daggers NEW-UNRANKED Rare (new in GGG's patch post, no stats on poe2db yet)
 	Class == "Daggers"
-	BaseType == "Crescent Dagger" "Phantom Kris" "Charged Dirk" "Hexed Blade" "Honed Dagger" "Ornate Knife" "Midnight Dirk" "Ritual Dagger" "Plate Piercer" "Spectral Kris" "Storm Dagger"
+	BaseType == "Crescent Dagger" "Charged Dirk" "Hexed Blade" "Honed Dagger" "Ornate Knife" "Midnight Dirk" "Ritual Dagger" "Plate Piercer" "Spectral Kris" "Storm Dagger"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -844,9 +844,9 @@ Show # SSS daggers AL12-15 Rare
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
-Show # SSS daggers AL16-26 Normal
+Show # SSS daggers AL16-19 Normal
 	AreaLevel >= 16
-	AreaLevel <= 26
+	AreaLevel <= 19
 	Class == "Daggers"
 	BaseType == "Skinning Knife" "Simple Dagger"
 	Rarity Normal
@@ -857,9 +857,9 @@ Show # SSS daggers AL16-26 Normal
 	PlayEffect Orange Temp
 	MinimapIcon 2 Orange Star
 
-Show # SSS daggers AL16-26 Magic
+Show # SSS daggers AL16-19 Magic
 	AreaLevel >= 16
-	AreaLevel <= 26
+	AreaLevel <= 19
 	Class == "Daggers"
 	BaseType == "Skinning Knife" "Simple Dagger"
 	Rarity Magic
@@ -870,11 +870,51 @@ Show # SSS daggers AL16-26 Magic
 	PlayEffect Orange Temp
 	MinimapIcon 1 Orange Star
 
-Show # SSS daggers AL16-26 Rare
+Show # SSS daggers AL16-19 Rare
 	AreaLevel >= 16
-	AreaLevel <= 26
+	AreaLevel <= 19
 	Class == "Daggers"
 	BaseType == "Skinning Knife" "Simple Dagger"
+	Rarity Rare
+	SetTextColor 255 255 119 255
+	SetFontSize 45
+	SetBorderColor 255 140 0 255
+	SetBackgroundColor 70 0 100 240
+	PlayAlertSound 3 300
+	PlayEffect Orange
+	MinimapIcon 0 Orange Star
+
+Show # SSS daggers AL20-26 Normal
+	AreaLevel >= 20
+	AreaLevel <= 26
+	Class == "Daggers"
+	BaseType == "Moon Dagger" "Skinning Knife"
+	Rarity Normal
+	SetTextColor 200 200 200 255
+	SetFontSize 40
+	SetBorderColor 255 140 0 255
+	SetBackgroundColor 70 0 100 200
+	PlayEffect Orange Temp
+	MinimapIcon 2 Orange Star
+
+Show # SSS daggers AL20-26 Magic
+	AreaLevel >= 20
+	AreaLevel <= 26
+	Class == "Daggers"
+	BaseType == "Moon Dagger" "Skinning Knife"
+	Rarity Magic
+	SetTextColor 136 136 255 255
+	SetFontSize 42
+	SetBorderColor 255 140 0 255
+	SetBackgroundColor 70 0 100 220
+	PlayEffect Orange Temp
+	MinimapIcon 1 Orange Star
+
+Show # SSS daggers AL20-26 Rare
+	AreaLevel >= 20
+	AreaLevel <= 26
+	Class == "Daggers"
+	BaseType == "Moon Dagger" "Skinning Knife"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -888,7 +928,7 @@ Show # SSS daggers AL27-32 Normal
 	AreaLevel >= 27
 	AreaLevel <= 32
 	Class == "Daggers"
-	BaseType == "Engraved Knife" "Skinning Knife"
+	BaseType == "Engraved Knife" "Moon Dagger"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -901,7 +941,7 @@ Show # SSS daggers AL27-32 Magic
 	AreaLevel >= 27
 	AreaLevel <= 32
 	Class == "Daggers"
-	BaseType == "Engraved Knife" "Skinning Knife"
+	BaseType == "Engraved Knife" "Moon Dagger"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 42
@@ -914,7 +954,7 @@ Show # SSS daggers AL27-32 Rare
 	AreaLevel >= 27
 	AreaLevel <= 32
 	Class == "Daggers"
-	BaseType == "Engraved Knife" "Skinning Knife"
+	BaseType == "Engraved Knife" "Moon Dagger"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -1004,9 +1044,9 @@ Show # SSS daggers AL39-44 Rare
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
-Show # SSS daggers AL45-51 Normal
+Show # SSS daggers AL45-48 Normal
 	AreaLevel >= 45
-	AreaLevel <= 51
+	AreaLevel <= 48
 	Class == "Daggers"
 	BaseType == "Mail Breaker" "Bloodletting Dagger"
 	Rarity Normal
@@ -1017,9 +1057,9 @@ Show # SSS daggers AL45-51 Normal
 	PlayEffect Orange Temp
 	MinimapIcon 2 Orange Star
 
-Show # SSS daggers AL45-51 Magic
+Show # SSS daggers AL45-48 Magic
 	AreaLevel >= 45
-	AreaLevel <= 51
+	AreaLevel <= 48
 	Class == "Daggers"
 	BaseType == "Mail Breaker" "Bloodletting Dagger"
 	Rarity Magic
@@ -1030,11 +1070,51 @@ Show # SSS daggers AL45-51 Magic
 	PlayEffect Orange Temp
 	MinimapIcon 1 Orange Star
 
-Show # SSS daggers AL45-51 Rare
+Show # SSS daggers AL45-48 Rare
 	AreaLevel >= 45
-	AreaLevel <= 51
+	AreaLevel <= 48
 	Class == "Daggers"
 	BaseType == "Mail Breaker" "Bloodletting Dagger"
+	Rarity Rare
+	SetTextColor 255 255 119 255
+	SetFontSize 45
+	SetBorderColor 255 140 0 255
+	SetBackgroundColor 70 0 100 240
+	PlayAlertSound 3 300
+	PlayEffect Orange
+	MinimapIcon 0 Orange Star
+
+Show # SSS daggers AL49-51 Normal
+	AreaLevel >= 49
+	AreaLevel <= 51
+	Class == "Daggers"
+	BaseType == "Phantom Kris" "Mail Breaker"
+	Rarity Normal
+	SetTextColor 200 200 200 255
+	SetFontSize 40
+	SetBorderColor 255 140 0 255
+	SetBackgroundColor 70 0 100 200
+	PlayEffect Orange Temp
+	MinimapIcon 2 Orange Star
+
+Show # SSS daggers AL49-51 Magic
+	AreaLevel >= 49
+	AreaLevel <= 51
+	Class == "Daggers"
+	BaseType == "Phantom Kris" "Mail Breaker"
+	Rarity Magic
+	SetTextColor 136 136 255 255
+	SetFontSize 42
+	SetBorderColor 255 140 0 255
+	SetBackgroundColor 70 0 100 220
+	PlayEffect Orange Temp
+	MinimapIcon 1 Orange Star
+
+Show # SSS daggers AL49-51 Rare
+	AreaLevel >= 49
+	AreaLevel <= 51
+	Class == "Daggers"
+	BaseType == "Phantom Kris" "Mail Breaker"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -1048,7 +1128,7 @@ Show # SSS daggers AL52-64 Normal
 	AreaLevel >= 52
 	AreaLevel <= 64
 	Class == "Daggers"
-	BaseType == "Parrying Dagger" "Mail Breaker"
+	BaseType == "Parrying Dagger" "Phantom Kris"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -1061,7 +1141,7 @@ Show # SSS daggers AL52-64 Magic
 	AreaLevel >= 52
 	AreaLevel <= 64
 	Class == "Daggers"
-	BaseType == "Parrying Dagger" "Mail Breaker"
+	BaseType == "Parrying Dagger" "Phantom Kris"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 42
@@ -1074,7 +1154,7 @@ Show # SSS daggers AL52-64 Rare
 	AreaLevel >= 52
 	AreaLevel <= 64
 	Class == "Daggers"
-	BaseType == "Parrying Dagger" "Mail Breaker"
+	BaseType == "Parrying Dagger" "Phantom Kris"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45

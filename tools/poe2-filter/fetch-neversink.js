@@ -10,8 +10,8 @@
 //   fb-base     FilterBlade "NeverSink" folder: the plain release, often ahead of GitHub on patch day
 //   github-rel  newest GitHub release of NeverSinkDev/NeverSink-Filter-for-PoE2
 //   github-head the repo's default branch (can be ahead of the release)
-// His pathofexile.com profile filters are behind Cloudflare (scripts get 403); FilterBlade's auto-updater publishes the
-// same economy filter there, so fb-economy stands in for it.
+//   poe2-profile his pathofexile2.com profile filters (NeverSink-0toosoft-PoE2 = SOFT), economy-updated by FilterBlade
+// (www.pathofexile.com profile pages are behind Cloudflare; pathofexile2.com's internal-api is not).
 // When releases tie, the economy-updated FilterBlade copy wins (same rules, fresher tiers). FilterBlade only serves
 // SOFT; the strictness is applied in build.js with tools/neversink-strictness.js (FilterBlade's own logic).
 // If nothing can be downloaded, the cached copy stays and the script exits 1.
@@ -22,10 +22,10 @@ const REPO = 'NeverSinkDev/NeverSink-Filter-for-PoE2';
 const SOFT = "NeverSink's filter 2 - 0-SOFT.filter";
 const enc = encodeURIComponent;
 
-async function download(url) {
+async function download(url, json) {
   const r = await fetch(url, { headers: { 'User-Agent': UA } });
   if (!r.ok) throw new Error(`${r.status}`);
-  const t = await r.text();
+  const t = json ? (await r.json()).filter || '' : await r.text();
   if (!/^#=+\r?\n# NeverSink/.test(t) || !/^Show\b/m.test(t)) throw new Error('not a NeverSink filter');
   return t;
 }
@@ -47,12 +47,19 @@ async function main() {
       sources.push({ id: `github-rel ${tag}`, url: `https://raw.githubusercontent.com/${REPO}/${enc(tag)}/${enc(SOFT).replace(/'/g, '%27')}`, rank: 0 });
     }
   } catch { /* GitHub API down or rate limited: the raw branch below still works */ }
+  // his pathofexile2.com profile (the online filters players follow): "NeverSink-0toosoft-PoE2" is the SOFT filter.
+  // pathofexile2.com's JSON API has no Cloudflare check (www.pathofexile.com profile pages do).
+  try {
+    const r = await fetch('https://pathofexile2.com/internal-api/item-filters/ladder?sortBy=followers', { headers: { 'User-Agent': UA } });
+    const soft = r.ok && ((await r.json()).filters || []).find((f) => f.owner === 'NeverSink#3349' && /0toosoft/i.test(f.filter_name));
+    if (soft) sources.push({ id: `poe2-profile ${soft.id}`, url: `https://pathofexile2.com/internal-api/item-filters/${soft.id}`, rank: 2, json: true });
+  } catch { /* profile listing unavailable */ }
   sources.push({ id: 'github-head', url: `https://raw.githubusercontent.com/${REPO}/HEAD/${enc(SOFT).replace(/'/g, '%27')}`, rank: 0 });
 
   const got = [];
   for (const s of sources) {
     try {
-      s.text = await download(s.url);
+      s.text = await download(s.url, s.json);
       s.version = header(s.text, 'VERSION');
       got.push(s);
       console.log(`  ${s.id.padEnd(22)} ${s.version}`);
