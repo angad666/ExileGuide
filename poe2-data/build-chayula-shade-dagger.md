@@ -115,6 +115,34 @@ Levels are estimates: about 1 point per level, plus campaign quest points.
 - **Resistances:** without Chayula's Gift, cap Chaos Resistance from gear plus the tree's Chaos Resistance nodes (Distant Dreamer +10%).
 - **Prospero's Coin is not available** to this build. It belongs to the Assassin ascendancy (its Prospero's Blade notable grants contracts and the coin).
 
+## Notable uniques and rare crafting (ideas, not a gear plan)
+
+**Uniques.** Text from poe2wiki, with each mod checked against the 1.0 game files:
+- **Cospri's Will** (Assassin Garb, body armour, L73): "Withered you inflict has infinite Duration", (150–200)% increased Evasion and Energy Shield, +(23–29)% Chaos Resistance. Wither never falls off, so Withering Disintegration stays at its maximum.
+- **Ming's Heart** (Amethyst Ring, L20): Gain (30–40)% of Damage as Extra Chaos Damage, but 20% reduced maximum Life and 30% reduced Global Defences.
+- **Palm of the Dreamer** (Shrine Sceptre, L65): Gain 27% of Damage as Extra Chaos Damage. Only if your off hand can take a Sceptre: check in game.
+- **New in 1.0, items not named on any site yet:** +(1–2) to Shade Limit; (20–30)% increased Damage with Ambushing Skills; (20–30)% chance to inflict Withered on Hit.
+
+**Bases with useful implicits:**
+- Phantom Kris (L49) and Spectral Kris (L76): +(5–7) to Maximum Darkness.
+- Engraved Knife (L27) and Ornate Knife (L77): "Damage of Ambushing Hits with this weapon is Lucky".
+- Reckoner Jacket (L61): Gain 1 Tailwind when you enter Stealth.
+- Oneiric Ring (L47): (11–23)% increased Chaos Damage.
+- Amethyst Ring: +(7–13)% Chaos Resistance.
+
+**Key rare mods** (best tier in 1.0; P = prefix, S = suffix, number = minimum item level):
+
+| Slot | Mods |
+|---|---|
+| Dagger | **+1 to Shade Limit** (S, 55) · **+(7–10) to Maximum Darkness** (S, 75) · (170–179)% increased Physical Damage (P, 82) · Adds (26–39) to (44–66) Physical (P, 75) · +4 to Level of all Melee Skills (S, 81) · (26–28)% Attack Speed (S, 77) · Crit Chance and Crit Damage (S, 73) |
+| Amulet | +(47–50) Spirit (P, 54) · +3 to Level of all Melee Skills (S, 75) · Crit Chance and Crit Damage · Chaos Resistance |
+| Rings | (35–40)% increased Chaos Damage (P, 75) · Added Physical to Attacks · Chaos Resistance · Life · Dex/Int |
+| Gloves | Added Physical to Attacks (P, 75) · +2 to Level of all Melee Skills (S, 41) · (14–16)% Attack Speed (S, 60) · Crit Chance |
+| Body Armour | +(57–61) Spirit (P, 78) · (101–110)% increased Evasion and Energy Shield (P, 75) · +(225–250) Life (P, 80) |
+| Boots / Helmet | 35% Movement Speed (P, 82) · Life · Crit Chance (helmet) · resistances |
+
+Daggers are the only items that roll Shade Limit and Maximum Darkness as normal affixes.
+
 ## What to verify in game (I could not)
 
 1. **Dark Torture vs Shade echoes:** its text says attacks "count as Attacking from Stealth". Echoes need "Ambushing with a Melee Attack". Check that Shades echo a Dark Torture Shadow Assault while you're *not* in Stealth. If they don't, ambush from real Stealth (Shroud, Void Illusion, Duplicity) instead.
