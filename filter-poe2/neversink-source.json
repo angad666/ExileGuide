@@ -1,0 +1,24 @@
+{
+ "version": "1.0.0",
+ "source": "fb-base",
+ "url": "https://www.filterblade.xyz/datafilesPoe2/filters/NeverSink/NeverSink%27s%20filter%202%20-%200-SOFT.filter",
+ "fetched": "2026-12-11T04:24:37.110Z",
+ "candidates": [
+  {
+   "source": "fb-base",
+   "version": "1.0.0"
+  },
+  {
+   "source": "fb-economy",
+   "version": "0.10.4a.2026.345.1"
+  },
+  {
+   "source": "github-rel 0.10.4a",
+   "version": "0.10.4a"
+  },
+  {
+   "source": "github-head",
+   "version": "0.10.4a"
+  }
+ ]
+}

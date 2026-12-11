@@ -1,0 +1,32 @@
+{
+ "_readme": "The user's PoE2 filter rules. Edit here, then run tools/poe2-filter/build.js (or the poe2-filter skill). See .claude/skills/poe2-filter/SKILL.md.",
+ "outputName": "SSS-PoE2.filter",
+ "strictness": "REGULAR",
+ "neversinkEconomy": "tmpstandard",
+ "highlightRarities": ["Normal", "Magic", "Rare"],
+ "groups": [
+  { "id": "daggers", "label": "Daggers: top phys DPS", "class": "Daggers", "metric": "physDps", "top": 2, "style": "weapon" },
+  { "id": "quarterstaves", "label": "Quarterstaves: top phys DPS", "class": "Quarterstaves", "metric": "physDps", "top": 2, "style": "weapon" },
+  { "id": "body-evasion-es", "label": "Body Armours: top Evasion/ES hybrid", "class": "Body Armours", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour" },
+  { "id": "helmet-evasion-es", "label": "Helmets: top Evasion/ES hybrid", "class": "Helmets", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour" },
+  { "id": "gloves-evasion-es", "label": "Gloves: top Evasion/ES hybrid", "class": "Gloves", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour" },
+  { "id": "boots-evasion-es", "label": "Boots: top Evasion/ES hybrid", "class": "Boots", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour" },
+  { "id": "body-es", "label": "Body Armours: top Energy Shield", "class": "Body Armours", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour" },
+  { "id": "helmet-es", "label": "Helmets: top Energy Shield", "class": "Helmets", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour" },
+  { "id": "gloves-es", "label": "Gloves: top Energy Shield", "class": "Gloves", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour" },
+  { "id": "boots-es", "label": "Boots: top Energy Shield", "class": "Boots", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour" }
+ ],
+ "styles": {
+  "weapon": {
+   "Rare": ["SetFontSize 45", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 240", "PlayAlertSound 3 300", "PlayEffect Orange", "MinimapIcon 0 Orange Star"],
+   "Magic": ["SetFontSize 42", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 220", "PlayEffect Orange Temp", "MinimapIcon 1 Orange Star"],
+   "Normal": ["SetFontSize 40", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 200", "PlayEffect Orange Temp", "MinimapIcon 2 Orange Star"]
+  },
+  "armour": {
+   "Rare": ["SetFontSize 45", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 240", "PlayAlertSound 5 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"],
+   "Magic": ["SetFontSize 42", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 220", "PlayEffect Cyan Temp", "MinimapIcon 1 Cyan Diamond"],
+   "Normal": ["SetFontSize 40", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 200", "PlayEffect Cyan Temp", "MinimapIcon 2 Cyan Diamond"]
+  }
+ },
+ "rarityTextColor": { "Rare": "255 255 119 255", "Magic": "136 136 255 255", "Normal": "200 200 200 255" }
+}

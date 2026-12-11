@@ -105,6 +105,16 @@ The filter goes to Windows' own Documents folder (read from the registry), so it
 
 **When NeverSink releases an update** (he patches often early in a league): run `Update Loot Filter.cmd`, then reload the filter in game. It says when his master branch already has a newer, untagged version; `Update Loot Filter.cmd --to master` takes that one. With the plain semi-strict base it just takes NeverSink's new semi-strict file. With a FilterBlade export as the base, `tools/update-base-filter.js` downloads the plain NeverSink filter the base was made from and the newest release, works out Tytykiller's changes (16 rules switched off, 56 edited, 95 extra FilterBlade rules) and applies them to the new version, then rebuilds. Where both changed the same line it says so: unique tier lists follow NeverSink, everything else keeps Tytykiller's change. The previous base is kept as `filter/base-<version>.filter`. The 3.29 build uses `filter/base-8.20.0b.filter`.
 
+## PoE2 loot filter
+
+**`SSS-PoE2.filter`** in `Documents\My Games\Path of Exile 2` (in game: Options → Game → Item Filter → SSS-PoE2). Kept in git as `filter-poe2/SSS-PoE2.filter`.
+
+- **Everything except our highlights is NeverSink's newest PoE2 filter at REGULAR** (`strictness` in `filter-poe2/config.json`). Each run takes the newest release from FilterBlade (economy-updated and plain folders) and his GitHub (releases and head); when two have the same release, the economy-updated one wins. The strictness is applied from his rules' tags the way FilterBlade does it.
+- **Top-2 highlights, by area level:** daggers and quarterstaffs with the best physical DPS (orange frame), and the best Evasion/ES-hybrid and pure Energy Shield body armours, helmets, gloves and boots (cyan frame). Normal, magic and rare items are highlighted; rares also get a beam, a sound and a minimap icon. In each zone, the top bases that can drop at that area level light up, so the list moves up as you level. `filter-poe2/highlights.md` lists every band.
+- **Only bases confirmed in game:** a base must be droppable on poe2db.tw and listed in GGG's trade data. Runeforged bases are left out because they are crafted, not dropped.
+- **Daily:** `Schedule PoE2 Filter Update.cmd` (one PC only) adds the task "ExileGuide daily PoE2 filter update" (09:15, or as soon as the PC is on). The task pulls, rebuilds, installs, commits `filter-poe2/` and pushes. `PoE2 Filter Update.cmd` runs the same thing now; on other PCs, `-NoPush` only builds and installs. Log: `user/poe2-filter-update.log`. Reload the filter in game after an update.
+- **Changing it:** ask Claude (skill `.claude/skills/poe2-filter`), or edit `filter-poe2/config.json` and run `node tools/poe2-filter/build.js`.
+
 ## Passive tree
 
 The **Tree** panel (under Links) comes from the build's PoB trees, one per stage, checked against the 3.30 tree (`data/passive-tree.json`, from GGG's [skilltree-export](https://github.com/grindinggear/skilltree-export)).
