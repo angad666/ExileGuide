@@ -4,7 +4,8 @@
 // on the 1.0 launch day both still listed bases GGG had removed and lacked the new ones.
 //
 //   loadGgg()                      -> { classSplits, newItems, renamed, removed, sources }
-//   eligibleBases(bases, ggg)      -> poe2db bases usable in the filter + provisional new bases without stats
+//   eligibleBases(bases, ggg)      -> poe2db bases usable in the filter, with stats from GGG's game data
+//                                     (filter-poe2/gamedata.json) where it has them, + provisional new bases without stats
 //   sanitizeNeverSink(text, ggg)   -> NeverSink's filter with removed names taken out, renamed names renamed and split
 //                                     classes expanded, so the game can load it before he updates (no-op after)
 const fs = require('fs');
@@ -55,14 +56,49 @@ function applyOverride(b, o) {
   return s;
 }
 
+// filter-poe2/gamedata.json (fetch-gamedata.js): exact stats of the live patch from GGG's game files. They win over
+// poe2db and the overrides; which bases exist still comes from poe2db + GGG's posts (the files keep removed bases).
+function loadGameData() {
+  const f = path.join(P.dir, 'gamedata.json');
+  const map = new Map();
+  if (!fs.existsSync(f)) return { patch: null, map, names: null };
+  const d = JSON.parse(fs.readFileSync(f, 'utf8'));
+  // every item name of the same patch: a name not in it does not exist in the game
+  const nf = path.join(P.dir, 'gamedata-names.txt');
+  let names = null;
+  if (fs.existsSync(nf)) {
+    const lines = fs.readFileSync(nf, 'utf8').split(/\r?\n/);
+    if (lines[0] === `# patch ${d.patch}: every item name in GGG's BaseItemTypes (fetch-gamedata.js)`) names = new Set(lines.slice(1).filter(Boolean));
+  }
+  // one row per class|name: the plain droppable base over runeforged / unique-only rows that share its name
+  const rank = (r) => (r.tags.includes('runeforged') ? 2 : 0) + (r.tags.includes('not_for_sale') || /Unique/.test(r.id) ? 1 : 0);
+  for (const r of d.bases) {
+    const k = r.class + '|' + r.name, cur = map.get(k);
+    if (!cur || rank(r) < rank(cur)) map.set(k, r);
+  }
+  return { patch: d.patch, map, names };
+}
+function applyGameData(b, g, patch) {
+  const s = { ...b, statsSource: `game data ${patch}` };
+  for (const k of ['phys', 'aps', 'crit', 'armour', 'evasion', 'es']) if (k in g) s[k] = g[k];
+  const oldDrop = b.detail && b.detail.dropLevel;
+  // poe2db's level requirement equals the drop level for nearly every base; keep its value only while the drop level is unchanged
+  s.reqLevel = b.reqLevel != null && oldDrop === g.dropLevel ? b.reqLevel : g.dropLevel;
+  s.detail = { ...(b.detail || {}), dropLevel: g.dropLevel, tags: [...new Set([...((b.detail && b.detail.tags) || []), ...g.tags])], type: g.id };
+  return s;
+}
+
 function eligibleBases(bases, ggg) {
   const out = [];
   const overrides = loadOverrides();
+  const game = loadGameData();
   const used = new Set();
   bases = bases.map((b) => {
-    const o = overrides[b.class + '|' + b.name];
+    const k = b.class + '|' + b.name, g = game.map.get(k);
+    if (g) return applyGameData(b, g, game.patch);
+    const o = overrides[k];
     if (!o || (o.replacesStatKey !== undefined && o.replacesStatKey !== null && o.replacesStatKey !== b.statKey)) return b;
-    used.add(b.class + '|' + b.name);
+    used.add(k);
     return applyOverride(b, o);
   });
   const plain = bases.filter((b) => b.droppable && !b.runeforged && !b.variant);
@@ -74,7 +110,7 @@ function eligibleBases(bases, ggg) {
     const complete = list.filter((b) => listed.has(ggg.renamed[b.name] || b.name)).length * 2 >= list.length;
     for (const b of list) {
       const name = ggg.renamed[b.name] || b.name;
-      if (ggg.removed.has(name)) continue;
+      if (ggg.removed.has(name) || (game.names && !game.names.has(name))) continue;
       if (complete ? !listed.has(name) : !(b.inTrade !== false || listed.has(name))) continue;
       out.push({ ...b, name, verified: true, why: listed.has(name) ? 'ggg-new' : 'trade' });
     }
@@ -84,6 +120,12 @@ function eligibleBases(bases, ggg) {
   for (const [cls, names] of Object.entries(ggg.newItems)) {
     for (const name of names) {
       if (known.has(cls + '|' + name) || bases.some((b) => b.name === name && b.class === cls)) continue;
+      if (game.names && !game.names.has(name)) continue;
+      const g = game.map.get(cls + '|' + name);
+      if (g) {
+        if (!g.tags.includes('not_for_sale')) out.push({ ...applyGameData({ name, class: cls, droppable: true }, g, game.patch), verified: true, why: 'ggg-new, game data' });
+        continue;
+      }
       const o = overrides[cls + '|' + name];
       if (o && o.replacesStatKey == null) {
         out.push({ ...applyOverride({ name, class: cls, droppable: true }, o), verified: true, why: 'ggg-new, stats override' });
@@ -97,6 +139,16 @@ function eligibleBases(bases, ggg) {
 }
 
 const QUOTED = /"([^"]+)"/g;
+// quoted BaseType names in the filter that the game does not know ("==" exact; plain BaseType matches substrings)
+function unknownNames(text, names) {
+  const all = [...names], bad = new Set();
+  for (const l of text.split(/\r?\n/)) {
+    const m = /^#?\s*BaseType\s*(==)?\s*(.*)$/.exec(l);
+    if (!m) continue;
+    for (const q of m[2].matchAll(QUOTED)) if (m[1] ? !names.has(q[1]) : !all.some((x) => x.includes(q[1]))) bad.add(q[1]);
+  }
+  return bad;
+}
 function sanitizeNeverSink(text, ggg) {
   const lines = text.split(/\r?\n/);
   const stats = { removedNames: 0, renamedNames: 0, splitClasses: 0, rulesOff: 0 };
@@ -131,4 +183,4 @@ function sanitizeNeverSink(text, ggg) {
   return { text: lines.join('\r\n'), stats };
 }
 
-module.exports = { loadGgg, eligibleBases, sanitizeNeverSink };
+module.exports = { loadGgg, loadGameData, eligibleBases, sanitizeNeverSink, unknownNames };

@@ -9,6 +9,7 @@
     "test": "node test/engine.test.js"
   },
   "devDependencies": {
-    "electron": "^38.8.6"
+    "electron": "^38.8.6",
+    "pathofexile-dat": "^16.1.0"
   }
 }

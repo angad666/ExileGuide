@@ -24,8 +24,10 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
    official trade data (`pathofexile.com/api/trade2/data/items`) or official GGG patch notes. **GGG's "Item Filter
    Information" posts override both** (`filter-poe2/ggg/post-*.txt`, fetched automatically, see below): removed bases are out, renamed bases
    renamed, and for a class that is new in the patch (e.g. Daggers in 1.0) only GGG's list counts. New bases GGG
-   lists that poe2db has no stats for yet are highlighted provisionally at every area level ("NEW-UNRANKED" rules)
-   until poe2db has them and they can be ranked. Runeforged /
+   lists that have no stats yet are highlighted provisionally at every area level ("NEW-UNRANKED" rules)
+   until they can be ranked. **Stats come from GGG's own game data** (`filter-poe2/gamedata.json`, read from GGG's
+   patch CDN by `fetch-gamedata.js`) and beat poe2db's; a name that is not in the game's item list
+   (`filter-poe2/gamedata-names.txt`) is never used and is taken out of NeverSink's part. Runeforged /
    Runemastered bases are excluded (crafted from a base + Verisium, not drops; poe2db lists several stat variants).
 6. **Updates once a day**, and **every update is committed and pushed** to git.
 
@@ -43,12 +45,15 @@ Ties for 2nd place are all highlighted (e.g. several endgame robes with the same
 | `filter-poe2/SSS-PoE2.filter` | **the output** (also copied to `Documents\My Games\Path of Exile 2\`) |
 | `filter-poe2/highlights.md` | which bases are highlighted in which area level band: show this to the user |
 | `filter-poe2/ggg/post-<id>.txt` | GGG's item filter posts (class splits, new, renamed, removed items), fetched by `fetch-ggg-posts.js` |
-| `filter-poe2/stats-overrides.json` | base stats from another source while poe2db lacks/has stale data (self-expiring, see its _readme) |
+| `filter-poe2/gamedata.json` | exact stats of every base in our classes for the live patch, from GGG's game files (one base per line) |
+| `filter-poe2/gamedata-names.txt` | every item name in the live patch (BaseItemTypes): the build drops any BaseType not in it |
+| `filter-poe2/stats-overrides.json` | stopgap stats from another source while neither game data nor poe2db has them (see its _readme; empty since 2026-12-11) |
+| `tools/poe2-filter/fetch-gamedata.js` | patch version from `patch.pathofexile2.com:13060` -> `https://patch-poe2.poecdn.com/<ver>/Bundles2/_.index.bin` (~140 MB, cached in `user/poe2-gamedata/<ver>/`) -> only the bundles with BaseItemTypes / WeaponTypes / ArmourTypes / ItemClasses / Tags (~1.5 MB) -> decoded with `pathofexile-dat` (npm devDependency: run `npm install` on a new PC). Re-runs only when the patch changes (`--force` to redo) |
 | `tools/poe2-filter/ggg.js` | applies posts + overrides: base eligibility + cleans NeverSink's part (removed names out, renames, split classes) |
 | `tools/poe2-filter/fetch-bases.js` | poe2db class pages (Daggers, Quarterstaves, Body_Armours, Helmets, Gloves, Boots, Shields, Bucklers, Foci) + detail pages (DropLevel, Tags) + trade data |
 | `tools/poe2-filter/fetch-neversink.js` | picks the newest NeverSink PoE2 filter |
 | `tools/poe2-filter/build.js` | applies strictness (`tools/neversink-strictness.js`, FilterBlade's own tag logic), inserts the `[[SSS]]` block just before NeverSink's `[[0600]]` hiding rules, writes + installs |
-| `tools/poe2-filter/daily.js` | pull -> fetch-bases -> fetch-neversink -> build -> commit `filter-poe2/` -> push; log `user/poe2-filter-update.log` |
+| `tools/poe2-filter/daily.js` | pull -> fetch-ggg-posts -> fetch-gamedata -> fetch-bases -> fetch-neversink -> build -> commit `filter-poe2/` -> push; log `user/poe2-filter-update.log` |
 | `tools/poe2-filter/schedule.ps1`, `Schedule PoE2 Filter Update.cmd` | Windows scheduled task "ExileGuide daily PoE2 filter update" (09:15) |
 | `PoE2 Filter Update.cmd` | run the daily update now (`-NoPush` on a PC that is not the publisher) |
 
@@ -62,12 +67,21 @@ Before a patch GGG posts "Item Filter Information" (class splits, new, renamed, 
   public online filters incl. NeverSink's profile (owner `NeverSink#3349`: 0toosoft=SOFT `LnlDQocB`, 1regular `2gQ1Mofj`,
   2semistr `ER174xSj`, 3strict `XjNoVxsq`, 4verystr `nN3jOauR`, 5uberstr `A2Oe47SM`, 6uberplu `4pQrzmUJ`); the `filter`
   field is the text. fetch-neversink.js uses the SOFT one as source `poe2-profile`.
-- Found by watching the site's requests in Chrome and reading its JS bundle (web.poecdn.com/dist/js). No GGG endpoint
-  has base item stats (no PoE2 item-data page; trade2 `data/items` is names only and lagged 1.0). The PoE2 trade API
-  will have listings once a 1.0 league is live: a normal-rarity, 0-quality listing of a base shows its base stats
-  (a possible fallback if poe2db stays behind). The gem "metadata" in GGG's post is plain text (game file paths), not links.
-- poe2db had no 1.0-only bases on launch day; poe2wiki.net had a few (bot check for scripts, readable in Chrome; its
-  cargo API `/api.php?action=cargoquery` works from a page on the wiki). Such stats go in `stats-overrides.json`.
+- Found by watching the site's requests in Chrome and reading its JS bundle (web.poecdn.com/dist/js). No web API
+  has base item stats (trade2 `data/items` is names only and lagged 1.0). The "metadata" paths in GGG's posts
+  (`Metadata/Items/...`) are the row IDs of the game's data tables: that is what `fetch-gamedata.js` reads.
+- **Game data (the authoritative stats)**: the standalone patch server answers bytes `[1,7]` on
+  `patch.pathofexile2.com:13060` with length-prefixed UTF-16 URLs at an odd offset (`https://patch-poe2.poecdn.com/1.0.0.1/`).
+  It refuses connections while GGG swaps patches (ECONNRESET), then serves the new one. Right after a patch the CDN
+  gives ~100 KB/s per connection: fetch-gamedata downloads in parallel 2 MB ranges. Table layouts are hard-coded from
+  poe-tool-dev/dat-schema; WeaponTypes/ArmourTypes row lengths must match exactly (BaseItemTypes grew 5 bytes at the
+  end in 1.0, fine) or it fails and keeps the last gamedata.json. Speed is ms per attack (aps = 1000/Speed),
+  CritChance is crit x100. The files also keep removed bases (Waxing Quarterstaff) and unique-only bases, so
+  eligibility still comes from poe2db + GGG's posts. GGG's 1.0 preload torrent (`web.poecdn.com/public/tmp/PoE2-1.0.0-Preload.torrent`,
+  one 152.6 GB Content.ggpk + webseed) is the other early source; the CDN is far smaller.
+- poe2wiki.net has 1.0 data too (bot check for scripts, readable in Chrome; its cargo API `/api.php?action=cargoquery`
+  works from a page on the wiki). Its `drop_enabled` said 0 for Arcing, Barbarous, Reaching, Warding Quarterstaff
+  on launch day (poe2db and trade still list them; not acted on).
 
 Why it matters: an unknown BaseType or Class can stop the game loading the filter. On 1.0 launch day (2026-12-11)
 NeverSink's 1.0.0 still named 88 removed items (611 times) and the old "Shields" class (86 times; now Tower Shields,
@@ -105,7 +119,8 @@ If you change code or config by hand instead: run `fetch-bases.js` / `fetch-neve
 
 ## Checks before pushing (build.js enforces the first two)
 
-- Every BaseType we write is `verified` in bases.json (an unknown BaseType or Class stops the game loading the filter).
+- Every BaseType we write is `verified` in bases.json (an unknown BaseType or Class stops the game loading the filter),
+  and every BaseType in a live rule of the whole output is in `gamedata-names.txt` (exact for `==`, substring otherwise).
 - A group with no verified bases fails the build (poe2db layout change -> fix the parser in fetch-bases.js).
 - Outside the `[[SSS]]` block the output must equal NeverSink's filter at the strictness:
   `applyStrictness(neversink-soft.filter, strictness)` from `tools/neversink-strictness.js` vs the output minus
@@ -125,7 +140,10 @@ If you change code or config by hand instead: run `fetch-bases.js` / `fetch-neve
   On launch day it was 0.10.4a.2026.345.5 (economy), so FilterBlade's plain 1.0.0 was still the newest release.
 - **poe2db.tw**: class page = list of base cards; detail page = name/value cards (DropLevel, Tags, Type). poe2db also
   had pre-release 1.0 data on launch day: bases GGG removed (Runner Vest, Waxing Quarterstaff...), pre-release names
-  (Kris Knife, Arcane Dirk) and stale stats (Moon Dagger). GGG's posts override it (ggg.js).
+  (Kris Knife, Arcane Dirk) and stale stats (1.0 retuned many bases, e.g. Mail Breaker 19-44 @1.5 -> 17-35 @1.8).
+  GGG's posts and game data override it (ggg.js). Five bases poe2db + trade still had are not in the 1.0 game at all
+  (Wyrm Quarterstaff, Armoured Vest, Plated Raiment, Armoured Cap, Steeltoe Boots), nor are Fist of Kalguur and
+  Fragments of the Past (NeverSink rules): gamedata-names.txt catches those.
 - **pathofexile2.com/community/post/<id>**: GGG's PoE2 news posts (JSON via internal-api, see above).
 - NeverSink 1.0.0 had no rules for the new 1.0 classes (Daggers, Claws, Flails, One Hand Swords...): unmatched items
   are shown with the game's default look, so our block is the only dagger styling.
