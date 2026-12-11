@@ -54,8 +54,12 @@ function ladder(g, bases) {
     const top = ok.filter((b, i) => i < g.top || score(b) === cut);
     const key = top.map((b) => b.name).sort().join('|');
     const last = bands[bands.length - 1];
-    if (last && last.key === key && last.to === L - 1) last.to = L;
-    else bands.push({ from: L, to: L, key, bases: top });
+    // rank 1 = the best score in this zone (ties share it); everything else in the top N is 2nd best
+    const bestScore = score(top[0]);
+    const best = top.filter((b) => score(b) === bestScore), second = top.filter((b) => score(b) !== bestScore);
+    const rankKey = best.map((b) => b.name).sort().join('|') + '>' + second.map((b) => b.name).sort().join('|');
+    if (last && last.key === key && last.rankKey === rankKey && last.to === L - 1) last.to = L;
+    else bands.push({ from: L, to: L, key, rankKey, bases: top, best, second });
   }
   if (bands.length) bands[bands.length - 1].to = null; // the last band is open-ended
   return { pool, bands, provisional };
@@ -78,21 +82,24 @@ function renderBlock(cfg, results) {
         out.push(`\tBaseType == ${provisional.map((b) => `"${b.name}"`).join(' ')}`);
         out.push(`\tRarity ${rarity}`);
         out.push(`\tSetTextColor ${cfg.rarityTextColor[rarity]}`);
-        for (const l of cfg.styles[g.style][rarity]) out.push(`\t${l}`);
+        for (const l of cfg.styles[g.style].second[rarity]) out.push(`\t${l}`);
         out.push('');
       }
     }
     for (const band of bands) {
-      for (const rarity of cfg.highlightRarities) {
-        out.push(`Show # ${MARK} ${g.id} AL${band.from}${band.to ? '-' + band.to : '+'} ${rarity}`);
-        out.push(`\tAreaLevel >= ${band.from}`);
-        if (band.to) out.push(`\tAreaLevel <= ${band.to}`);
-        out.push(`\tClass == "${g.class}"`);
-        out.push(`\tBaseType == ${band.bases.map((b) => `"${b.name}"`).join(' ')}`);
-        out.push(`\tRarity ${rarity}`);
-        out.push(`\tSetTextColor ${cfg.rarityTextColor[rarity]}`);
-        for (const l of cfg.styles[g.style][rarity]) out.push(`\t${l}`);
-        out.push('');
+      for (const [rank, list] of [['best', band.best], ['second', band.second]]) {
+        if (!list.length) continue;
+        for (const rarity of cfg.highlightRarities) {
+          out.push(`Show # ${MARK} ${g.id} AL${band.from}${band.to ? '-' + band.to : '+'} ${rank === 'best' ? 'BEST' : '2ND'} ${rarity}`);
+          out.push(`\tAreaLevel >= ${band.from}`);
+          if (band.to) out.push(`\tAreaLevel <= ${band.to}`);
+          out.push(`\tClass == "${g.class}"`);
+          out.push(`\tBaseType == ${list.map((b) => `"${b.name}"`).join(' ')}`);
+          out.push(`\tRarity ${rarity}`);
+          out.push(`\tSetTextColor ${cfg.rarityTextColor[rarity]}`);
+          for (const l of cfg.styles[g.style][rank][rarity]) out.push(`\t${l}`);
+          out.push('');
+        }
       }
     }
   }
@@ -108,12 +115,14 @@ function renderReport(cfg, ns, results, gamePatch) {
     'Bases: poe2db.tw, checked against GGG trade data (pathofexile.com/api/trade2/data/items) and overridden by GGG\'s item filter',
     'posts in filter-poe2/ggg/ (removed bases out, renamed bases renamed, new classes = GGG\'s list); Runeforged/crafted variants excluded.',
     'A band is the area level range where those bases are the top picks (base drop level <= area level).',
+    'Best = highest score in the zone (ties share it): loud style + divine drop sound. 2nd best: quieter style.',
     '',
   ];
   for (const { g, bands, provisional } of results) {
-    lines.push(`## ${g.label}`, '', '| Area level | Bases |', '|---|---|');
-    if (provisional.length) lines.push(`| any (provisional) | ${provisional.map((x) => x.name).join(', ')}: new in 1.0, no stats on poe2db yet, highlighted until they can be ranked |`);
-    for (const b of bands) lines.push(`| ${b.from}${b.to ? '-' + b.to : '+'} | ${b.bases.map((x) => `${x.name} (L${x.reqLevel}, ${metricText(g, x)})`).join(', ')} |`);
+    lines.push(`## ${g.label}`, '', '| Area level | Best (divine sound) | 2nd best |', '|---|---|---|');
+    if (provisional.length) lines.push(`| any (provisional) | - | ${provisional.map((x) => x.name).join(', ')}: new, no stats yet, highlighted until they can be ranked |`);
+    const cell = (list) => list.map((x) => `${x.name} (L${x.reqLevel}, ${metricText(g, x)})`).join(', ') || '-';
+    for (const b of bands) lines.push(`| ${b.from}${b.to ? '-' + b.to : '+'} | ${cell(b.best)} | ${cell(b.second)} |`);
     lines.push('');
   }
   return lines.join('\n');

@@ -5,203 +5,204 @@ Stats: GGG's game data for patch 1.0.0.1 (filter-poe2/gamedata.json), poe2db.tw 
 Bases: poe2db.tw, checked against GGG trade data (pathofexile.com/api/trade2/data/items) and overridden by GGG's item filter
 posts in filter-poe2/ggg/ (removed bases out, renamed bases renamed, new classes = GGG's list); Runeforged/crafted variants excluded.
 A band is the area level range where those bases are the top picks (base drop level <= area level).
+Best = highest score in the zone (ties share it): loud style + divine drop sound. 2nd best: quieter style.
 
 ## Daggers: top phys DPS
 
-| Area level | Bases |
-|---|---|
-| 1-4 | Glass Shank (L1, 10.2 pDPS) |
-| 5-9 | Crone Knife (L5, 17.1 pDPS), Glass Shank (L1, 10.2 pDPS) |
-| 10-15 | Simple Dagger (L10, 19.0 pDPS), Crone Knife (L5, 17.1 pDPS) |
-| 16-19 | Skinning Knife (L16, 24.6 pDPS), Simple Dagger (L10, 19.0 pDPS) |
-| 20-26 | Moon Dagger (L20, 26.1 pDPS), Skinning Knife (L16, 24.6 pDPS) |
-| 27-32 | Engraved Knife (L27, 32.8 pDPS), Moon Dagger (L20, 26.1 pDPS) |
-| 33-38 | Obsidian Dagger (L33, 35.1 pDPS), Engraved Knife (L27, 32.8 pDPS) |
-| 39-44 | Bloodletting Dagger (L39, 39.9 pDPS), Obsidian Dagger (L33, 35.1 pDPS) |
-| 45-48 | Mail Breaker (L45, 46.8 pDPS), Bloodletting Dagger (L39, 39.9 pDPS) |
-| 49-53 | Phantom Kris (L49, 49.9 pDPS), Mail Breaker (L45, 46.8 pDPS) |
-| 54-57 | Parrying Dagger (L54, 56.7 pDPS), Phantom Kris (L49, 49.9 pDPS) |
-| 58-66 | Charged Dirk (L58, 71.4 pDPS), Parrying Dagger (L54, 56.7 pDPS) |
-| 67-76 | Hexed Blade (L67, 74.7 pDPS), Charged Dirk (L58, 71.4 pDPS) |
-| 77+ | Storm Dagger (L77, 85.8 pDPS), Hexed Blade (L67, 74.7 pDPS) |
+| Area level | Best (divine sound) | 2nd best |
+|---|---|---|
+| 1-4 | Glass Shank (L1, 10.2 pDPS) | - |
+| 5-9 | Crone Knife (L5, 17.1 pDPS) | Glass Shank (L1, 10.2 pDPS) |
+| 10-15 | Simple Dagger (L10, 19.0 pDPS) | Crone Knife (L5, 17.1 pDPS) |
+| 16-19 | Skinning Knife (L16, 24.6 pDPS) | Simple Dagger (L10, 19.0 pDPS) |
+| 20-26 | Moon Dagger (L20, 26.1 pDPS) | Skinning Knife (L16, 24.6 pDPS) |
+| 27-32 | Engraved Knife (L27, 32.8 pDPS) | Moon Dagger (L20, 26.1 pDPS) |
+| 33-38 | Obsidian Dagger (L33, 35.1 pDPS) | Engraved Knife (L27, 32.8 pDPS) |
+| 39-44 | Bloodletting Dagger (L39, 39.9 pDPS) | Obsidian Dagger (L33, 35.1 pDPS) |
+| 45-48 | Mail Breaker (L45, 46.8 pDPS) | Bloodletting Dagger (L39, 39.9 pDPS) |
+| 49-53 | Phantom Kris (L49, 49.9 pDPS) | Mail Breaker (L45, 46.8 pDPS) |
+| 54-57 | Parrying Dagger (L54, 56.7 pDPS) | Phantom Kris (L49, 49.9 pDPS) |
+| 58-66 | Charged Dirk (L58, 71.4 pDPS) | Parrying Dagger (L54, 56.7 pDPS) |
+| 67-76 | Hexed Blade (L67, 74.7 pDPS) | Charged Dirk (L58, 71.4 pDPS) |
+| 77+ | Storm Dagger (L77, 85.8 pDPS) | Hexed Blade (L67, 74.7 pDPS) |
 
 ## Quarterstaves: top phys DPS
 
-| Area level | Bases |
-|---|---|
-| 1-3 | Wrapped Quarterstaff (L1, 13.3 pDPS) |
-| 4-10 | Long Quarterstaff (L4, 16.9 pDPS), Wrapped Quarterstaff (L1, 13.3 pDPS) |
-| 11-15 | Gothic Quarterstaff (L11, 27.3 pDPS), Long Quarterstaff (L4, 16.9 pDPS) |
-| 16-19 | Gothic Quarterstaff (L11, 27.3 pDPS), Crackling Quarterstaff (L16, 19.6 pDPS) |
-| 20-27 | Crescent Quarterstaff (L20, 39.2 pDPS), Gothic Quarterstaff (L11, 27.3 pDPS) |
-| 28-32 | Steelpoint Quarterstaff (L28, 51.3 pDPS), Crescent Quarterstaff (L20, 39.2 pDPS) |
-| 33-36 | Slicing Quarterstaff (L33, 58.1 pDPS), Steelpoint Quarterstaff (L28, 51.3 pDPS) |
-| 37-44 | Barrier Quarterstaff (L37, 64.4 pDPS), Slicing Quarterstaff (L33, 58.1 pDPS) |
-| 45-47 | Hefty Quarterstaff (L45, 71.9 pDPS), Reaching Quarterstaff (L45, 70.2 pDPS) |
-| 48-48 | Barbarous Quarterstaff (L48, 72.8 pDPS), Hefty Quarterstaff (L45, 71.9 pDPS) |
-| 49-53 | Smooth Quarterstaff (L49, 94.5 pDPS), Barbarous Quarterstaff (L48, 72.8 pDPS) |
-| 54-60 | Smooth Quarterstaff (L49, 94.5 pDPS), Anima Quarterstaff (L54, 81.9 pDPS) |
-| 61-64 | Smooth Quarterstaff (L49, 94.5 pDPS), Aeonic Quarterstaff (L61, 85.2 pDPS) |
-| 65-66 | Smooth Quarterstaff (L49, 94.5 pDPS), Warding Quarterstaff (L65, 87.5 pDPS) |
-| 67-71 | Smooth Quarterstaff (L49, 94.5 pDPS), Sinister Quarterstaff (L67, 93.6 pDPS) |
-| 72-74 | Smooth Quarterstaff (L49, 94.5 pDPS), Lunar Quarterstaff (L72, 94.5 pDPS) |
-| 75-75 | Skullcrusher Quarterstaff (L75, 109.4 pDPS), Smooth Quarterstaff (L49, 94.5 pDPS), Lunar Quarterstaff (L72, 94.5 pDPS) |
-| 76-76 | Skullcrusher Quarterstaff (L75, 109.4 pDPS), Pious Quarterstaff (L76, 102.0 pDPS) |
-| 77-77 | Razor Quarterstaff (L77, 112.1 pDPS), Skullcrusher Quarterstaff (L75, 109.4 pDPS) |
-| 78+ | Dreaming Quarterstaff (L78, 159.6 pDPS), Razor Quarterstaff (L77, 112.1 pDPS) |
+| Area level | Best (divine sound) | 2nd best |
+|---|---|---|
+| 1-3 | Wrapped Quarterstaff (L1, 13.3 pDPS) | - |
+| 4-10 | Long Quarterstaff (L4, 16.9 pDPS) | Wrapped Quarterstaff (L1, 13.3 pDPS) |
+| 11-15 | Gothic Quarterstaff (L11, 27.3 pDPS) | Long Quarterstaff (L4, 16.9 pDPS) |
+| 16-19 | Gothic Quarterstaff (L11, 27.3 pDPS) | Crackling Quarterstaff (L16, 19.6 pDPS) |
+| 20-27 | Crescent Quarterstaff (L20, 39.2 pDPS) | Gothic Quarterstaff (L11, 27.3 pDPS) |
+| 28-32 | Steelpoint Quarterstaff (L28, 51.3 pDPS) | Crescent Quarterstaff (L20, 39.2 pDPS) |
+| 33-36 | Slicing Quarterstaff (L33, 58.1 pDPS) | Steelpoint Quarterstaff (L28, 51.3 pDPS) |
+| 37-44 | Barrier Quarterstaff (L37, 64.4 pDPS) | Slicing Quarterstaff (L33, 58.1 pDPS) |
+| 45-47 | Hefty Quarterstaff (L45, 71.9 pDPS) | Reaching Quarterstaff (L45, 70.2 pDPS) |
+| 48-48 | Barbarous Quarterstaff (L48, 72.8 pDPS) | Hefty Quarterstaff (L45, 71.9 pDPS) |
+| 49-53 | Smooth Quarterstaff (L49, 94.5 pDPS) | Barbarous Quarterstaff (L48, 72.8 pDPS) |
+| 54-60 | Smooth Quarterstaff (L49, 94.5 pDPS) | Anima Quarterstaff (L54, 81.9 pDPS) |
+| 61-64 | Smooth Quarterstaff (L49, 94.5 pDPS) | Aeonic Quarterstaff (L61, 85.2 pDPS) |
+| 65-66 | Smooth Quarterstaff (L49, 94.5 pDPS) | Warding Quarterstaff (L65, 87.5 pDPS) |
+| 67-71 | Smooth Quarterstaff (L49, 94.5 pDPS) | Sinister Quarterstaff (L67, 93.6 pDPS) |
+| 72-74 | Smooth Quarterstaff (L49, 94.5 pDPS), Lunar Quarterstaff (L72, 94.5 pDPS) | - |
+| 75-75 | Skullcrusher Quarterstaff (L75, 109.4 pDPS) | Smooth Quarterstaff (L49, 94.5 pDPS), Lunar Quarterstaff (L72, 94.5 pDPS) |
+| 76-76 | Skullcrusher Quarterstaff (L75, 109.4 pDPS) | Pious Quarterstaff (L76, 102.0 pDPS) |
+| 77-77 | Razor Quarterstaff (L77, 112.1 pDPS) | Skullcrusher Quarterstaff (L75, 109.4 pDPS) |
+| 78+ | Dreaming Quarterstaff (L78, 159.6 pDPS) | Razor Quarterstaff (L77, 112.1 pDPS) |
 
 ## Body Armours: top Evasion/ES hybrid
 
-| Area level | Bases |
-|---|---|
-| 1-10 | Hermit Garb (L1, 16 EV / 16 ES) |
-| 11-15 | Waxed Jacket (L11, 53 EV / 25 ES), Hermit Garb (L1, 16 EV / 16 ES) |
-| 16-27 | Marabout Garb (L16, 71 EV / 30 ES), Waxed Jacket (L11, 53 EV / 25 ES) |
-| 28-32 | Wayfarer Jacket (L28, 114 EV / 41 ES), Marabout Garb (L16, 71 EV / 30 ES) |
-| 33-38 | Anchorite Garb (L33, 132 EV / 46 ES), Wayfarer Jacket (L28, 114 EV / 41 ES) |
-| 39-44 | Scalper's Jacket (L39, 154 EV / 51 ES), Anchorite Garb (L33, 132 EV / 46 ES) |
-| 45-47 | Scoundrel Jacket (L45, 176 EV / 57 ES), Scalper's Jacket (L39, 154 EV / 51 ES) |
-| 48-50 | Oiled Jacket (L48, 187 EV / 60 ES), Scoundrel Jacket (L45, 176 EV / 57 ES) |
-| 51-53 | Evangelist Garb (L51, 197 EV / 63 ES), Oiled Jacket (L48, 187 EV / 60 ES) |
-| 54-57 | Clandestine Jacket (L54, 208 EV / 65 ES), Evangelist Garb (L51, 197 EV / 63 ES) |
-| 58-60 | Monastic Garb (L58, 223 EV / 69 ES), Clandestine Jacket (L54, 208 EV / 65 ES) |
-| 61-64 | Reckoner Jacket (L61, 234 EV / 72 ES), Monastic Garb (L58, 223 EV / 69 ES) |
-| 65-66 | Sleek Jacket (L65, 248 EV / 76 ES), Reckoner Jacket (L61, 234 EV / 72 ES) |
-| 67-69 | Sleek Jacket (L65, 248 EV / 76 ES), Umbral Garb (L67, 248 EV / 76 ES) |
-| 70-72 | Primal Markings (L70, 268 EV / 82 ES), Sleek Jacket (L65, 248 EV / 76 ES), Umbral Garb (L67, 248 EV / 76 ES), Rambler Jacket (L70, 248 EV / 76 ES) |
-| 73+ | Assassin Garb (L73, 285 EV / 87 ES), Primal Markings (L70, 268 EV / 82 ES) |
+| Area level | Best (divine sound) | 2nd best |
+|---|---|---|
+| 1-10 | Hermit Garb (L1, 16 EV / 16 ES) | - |
+| 11-15 | Waxed Jacket (L11, 53 EV / 25 ES) | Hermit Garb (L1, 16 EV / 16 ES) |
+| 16-27 | Marabout Garb (L16, 71 EV / 30 ES) | Waxed Jacket (L11, 53 EV / 25 ES) |
+| 28-32 | Wayfarer Jacket (L28, 114 EV / 41 ES) | Marabout Garb (L16, 71 EV / 30 ES) |
+| 33-38 | Anchorite Garb (L33, 132 EV / 46 ES) | Wayfarer Jacket (L28, 114 EV / 41 ES) |
+| 39-44 | Scalper's Jacket (L39, 154 EV / 51 ES) | Anchorite Garb (L33, 132 EV / 46 ES) |
+| 45-47 | Scoundrel Jacket (L45, 176 EV / 57 ES) | Scalper's Jacket (L39, 154 EV / 51 ES) |
+| 48-50 | Oiled Jacket (L48, 187 EV / 60 ES) | Scoundrel Jacket (L45, 176 EV / 57 ES) |
+| 51-53 | Evangelist Garb (L51, 197 EV / 63 ES) | Oiled Jacket (L48, 187 EV / 60 ES) |
+| 54-57 | Clandestine Jacket (L54, 208 EV / 65 ES) | Evangelist Garb (L51, 197 EV / 63 ES) |
+| 58-60 | Monastic Garb (L58, 223 EV / 69 ES) | Clandestine Jacket (L54, 208 EV / 65 ES) |
+| 61-64 | Reckoner Jacket (L61, 234 EV / 72 ES) | Monastic Garb (L58, 223 EV / 69 ES) |
+| 65-66 | Sleek Jacket (L65, 248 EV / 76 ES) | Reckoner Jacket (L61, 234 EV / 72 ES) |
+| 67-69 | Sleek Jacket (L65, 248 EV / 76 ES), Umbral Garb (L67, 248 EV / 76 ES) | - |
+| 70-72 | Primal Markings (L70, 268 EV / 82 ES) | Sleek Jacket (L65, 248 EV / 76 ES), Umbral Garb (L67, 248 EV / 76 ES), Rambler Jacket (L70, 248 EV / 76 ES) |
+| 73+ | Assassin Garb (L73, 285 EV / 87 ES) | Primal Markings (L70, 268 EV / 82 ES) |
 
 ## Helmets: top Evasion/ES hybrid
 
-| Area level | Bases |
-|---|---|
-| 5-9 | Hewn Mask (L5, 20 EV / 13 ES) |
-| 10-15 | Face Mask (L10, 32 EV / 16 ES), Hewn Mask (L5, 20 EV / 13 ES) |
-| 16-27 | Hooded Mask (L16, 46 EV / 19 ES), Face Mask (L10, 32 EV / 16 ES) |
-| 28-32 | Veiled Mask (L28, 75 EV / 27 ES), Hooded Mask (L16, 46 EV / 19 ES) |
-| 33-44 | Tribal Mask (L33, 87 EV / 30 ES), Veiled Mask (L28, 75 EV / 27 ES) |
-| 45-47 | Oak Mask (L45, 115 EV / 37 ES), Solid Mask (L45, 115 EV / 37 ES) |
-| 48-50 | Bandit Mask (L48, 122 EV / 39 ES), Oak Mask (L45, 115 EV / 37 ES), Solid Mask (L45, 115 EV / 37 ES) |
-| 51-53 | Skulking Mask (L51, 129 EV / 41 ES), Bandit Mask (L48, 122 EV / 39 ES) |
-| 54-60 | Shaded Mask (L54, 137 EV / 43 ES), Skulking Mask (L51, 129 EV / 41 ES) |
-| 61-64 | Death Mask (L61, 153 EV / 47 ES), Shaded Mask (L54, 137 EV / 43 ES) |
-| 65-69 | Brigand Mask (L65, 163 EV / 50 ES), Death Mask (L61, 153 EV / 47 ES) |
-| 70-74 | Faridun Mask (L70, 171 EV / 52 ES), Brigand Mask (L65, 163 EV / 50 ES) |
-| 75-79 | Soaring Mask (L75, 179 EV / 55 ES), Faridun Mask (L70, 171 EV / 52 ES) |
-| 80+ | Grinning Mask (L80, 187 EV / 57 ES), Soaring Mask (L75, 179 EV / 55 ES) |
+| Area level | Best (divine sound) | 2nd best |
+|---|---|---|
+| 5-9 | Hewn Mask (L5, 20 EV / 13 ES) | - |
+| 10-15 | Face Mask (L10, 32 EV / 16 ES) | Hewn Mask (L5, 20 EV / 13 ES) |
+| 16-27 | Hooded Mask (L16, 46 EV / 19 ES) | Face Mask (L10, 32 EV / 16 ES) |
+| 28-32 | Veiled Mask (L28, 75 EV / 27 ES) | Hooded Mask (L16, 46 EV / 19 ES) |
+| 33-44 | Tribal Mask (L33, 87 EV / 30 ES) | Veiled Mask (L28, 75 EV / 27 ES) |
+| 45-47 | Oak Mask (L45, 115 EV / 37 ES), Solid Mask (L45, 115 EV / 37 ES) | - |
+| 48-50 | Bandit Mask (L48, 122 EV / 39 ES) | Oak Mask (L45, 115 EV / 37 ES), Solid Mask (L45, 115 EV / 37 ES) |
+| 51-53 | Skulking Mask (L51, 129 EV / 41 ES) | Bandit Mask (L48, 122 EV / 39 ES) |
+| 54-60 | Shaded Mask (L54, 137 EV / 43 ES) | Skulking Mask (L51, 129 EV / 41 ES) |
+| 61-64 | Death Mask (L61, 153 EV / 47 ES) | Shaded Mask (L54, 137 EV / 43 ES) |
+| 65-69 | Brigand Mask (L65, 163 EV / 50 ES) | Death Mask (L61, 153 EV / 47 ES) |
+| 70-74 | Faridun Mask (L70, 171 EV / 52 ES) | Brigand Mask (L65, 163 EV / 50 ES) |
+| 75-79 | Soaring Mask (L75, 179 EV / 55 ES) | Faridun Mask (L70, 171 EV / 52 ES) |
+| 80+ | Grinning Mask (L80, 187 EV / 57 ES) | Soaring Mask (L75, 179 EV / 55 ES) |
 
 ## Gloves: top Evasion/ES hybrid
 
-| Area level | Bases |
-|---|---|
-| 4-15 | Gauze Wraps (L4, 9 EV / 6 ES) |
-| 16-32 | Linen Wraps (L16, 23 EV / 10 ES), Gauze Wraps (L4, 9 EV / 6 ES) |
-| 33-44 | Spiral Wraps (L33, 43 EV / 15 ES), Linen Wraps (L16, 23 EV / 10 ES) |
-| 45-50 | Bandage Wraps (L45, 58 EV / 19 ES), Buckled Wraps (L45, 58 EV / 19 ES) |
-| 51-53 | Cambric Wraps (L51, 65 EV / 21 ES), Bandage Wraps (L45, 58 EV / 19 ES), Buckled Wraps (L45, 58 EV / 19 ES) |
-| 54-60 | Furtive Wraps (L54, 68 EV / 21 ES), Cambric Wraps (L51, 65 EV / 21 ES) |
-| 61-64 | Utility Wraps (L61, 77 EV / 24 ES), Furtive Wraps (L54, 68 EV / 21 ES) |
-| 65-69 | War Wraps (L65, 94 EV / 29 ES), Utility Wraps (L61, 77 EV / 24 ES) |
-| 70-74 | War Wraps (L65, 94 EV / 29 ES), Elegant Wraps (L70, 85 EV / 26 ES) |
-| 75-79 | War Wraps (L65, 94 EV / 29 ES), Vaal Wraps (L75, 90 EV / 27 ES) |
-| 80+ | War Wraps (L65, 94 EV / 29 ES), Secured Wraps (L80, 94 EV / 29 ES) |
+| Area level | Best (divine sound) | 2nd best |
+|---|---|---|
+| 4-15 | Gauze Wraps (L4, 9 EV / 6 ES) | - |
+| 16-32 | Linen Wraps (L16, 23 EV / 10 ES) | Gauze Wraps (L4, 9 EV / 6 ES) |
+| 33-44 | Spiral Wraps (L33, 43 EV / 15 ES) | Linen Wraps (L16, 23 EV / 10 ES) |
+| 45-50 | Bandage Wraps (L45, 58 EV / 19 ES), Buckled Wraps (L45, 58 EV / 19 ES) | - |
+| 51-53 | Cambric Wraps (L51, 65 EV / 21 ES) | Bandage Wraps (L45, 58 EV / 19 ES), Buckled Wraps (L45, 58 EV / 19 ES) |
+| 54-60 | Furtive Wraps (L54, 68 EV / 21 ES) | Cambric Wraps (L51, 65 EV / 21 ES) |
+| 61-64 | Utility Wraps (L61, 77 EV / 24 ES) | Furtive Wraps (L54, 68 EV / 21 ES) |
+| 65-69 | War Wraps (L65, 94 EV / 29 ES) | Utility Wraps (L61, 77 EV / 24 ES) |
+| 70-74 | War Wraps (L65, 94 EV / 29 ES) | Elegant Wraps (L70, 85 EV / 26 ES) |
+| 75-79 | War Wraps (L65, 94 EV / 29 ES) | Vaal Wraps (L75, 90 EV / 27 ES) |
+| 80+ | War Wraps (L65, 94 EV / 29 ES), Secured Wraps (L80, 94 EV / 29 ES) | - |
 
 ## Boots: top Evasion/ES hybrid
 
-| Area level | Bases |
-|---|---|
-| 5-15 | Frayed Shoes (L5, 15 EV / 10 ES) |
-| 16-32 | Threaded Shoes (L16, 35 EV / 15 ES), Frayed Shoes (L5, 15 EV / 10 ES) |
-| 33-44 | Hunting Shoes (L33, 65 EV / 22 ES), Threaded Shoes (L16, 35 EV / 15 ES) |
-| 45-50 | Steelpoint Shoes (L45, 86 EV / 28 ES), Wayfarer Shoes (L45, 86 EV / 28 ES) |
-| 51-53 | Silverbuckled Shoes (L51, 97 EV / 31 ES), Steelpoint Shoes (L45, 86 EV / 28 ES), Wayfarer Shoes (L45, 86 EV / 28 ES) |
-| 54-60 | Velour Shoes (L54, 102 EV / 32 ES), Silverbuckled Shoes (L51, 97 EV / 31 ES) |
-| 61-64 | Bladed Shoes (L61, 115 EV / 35 ES), Velour Shoes (L54, 102 EV / 32 ES) |
-| 65-69 | Wanderer Shoes (L65, 122 EV / 37 ES), Bladed Shoes (L61, 115 EV / 35 ES) |
-| 70-74 | Charmed Shoes (L70, 128 EV / 39 ES), Wanderer Shoes (L65, 122 EV / 37 ES) |
-| 75-79 | Quickslip Shoes (L75, 134 EV / 41 ES), Charmed Shoes (L70, 128 EV / 39 ES) |
-| 80+ | Daggerfoot Shoes (L80, 140 EV / 43 ES), Quickslip Shoes (L75, 134 EV / 41 ES) |
+| Area level | Best (divine sound) | 2nd best |
+|---|---|---|
+| 5-15 | Frayed Shoes (L5, 15 EV / 10 ES) | - |
+| 16-32 | Threaded Shoes (L16, 35 EV / 15 ES) | Frayed Shoes (L5, 15 EV / 10 ES) |
+| 33-44 | Hunting Shoes (L33, 65 EV / 22 ES) | Threaded Shoes (L16, 35 EV / 15 ES) |
+| 45-50 | Steelpoint Shoes (L45, 86 EV / 28 ES), Wayfarer Shoes (L45, 86 EV / 28 ES) | - |
+| 51-53 | Silverbuckled Shoes (L51, 97 EV / 31 ES) | Steelpoint Shoes (L45, 86 EV / 28 ES), Wayfarer Shoes (L45, 86 EV / 28 ES) |
+| 54-60 | Velour Shoes (L54, 102 EV / 32 ES) | Silverbuckled Shoes (L51, 97 EV / 31 ES) |
+| 61-64 | Bladed Shoes (L61, 115 EV / 35 ES) | Velour Shoes (L54, 102 EV / 32 ES) |
+| 65-69 | Wanderer Shoes (L65, 122 EV / 37 ES) | Bladed Shoes (L61, 115 EV / 35 ES) |
+| 70-74 | Charmed Shoes (L70, 128 EV / 39 ES) | Wanderer Shoes (L65, 122 EV / 37 ES) |
+| 75-79 | Quickslip Shoes (L75, 134 EV / 41 ES) | Charmed Shoes (L70, 128 EV / 39 ES) |
+| 80+ | Daggerfoot Shoes (L80, 140 EV / 43 ES) | Quickslip Shoes (L75, 134 EV / 41 ES) |
 
 ## Body Armours: top Energy Shield
 
-| Area level | Bases |
-|---|---|
-| 1-4 | Tattered Robe (L1, 28 ES) |
-| 5-10 | Feathered Robe (L5, 35 ES), Tattered Robe (L1, 28 ES) |
-| 11-15 | Hexer's Robe (L11, 45 ES), Feathered Robe (L5, 35 ES) |
-| 16-21 | Bone Raiment (L16, 54 ES), Hexer's Robe (L11, 45 ES) |
-| 22-27 | Silk Robe (L22, 64 ES), Bone Raiment (L16, 54 ES) |
-| 28-32 | Keth Raiment (L28, 74 ES), Silk Robe (L22, 64 ES) |
-| 33-39 | Votive Raiment (L33, 83 ES), Keth Raiment (L28, 74 ES) |
-| 40-44 | Altar Robe (L40, 95 ES), Votive Raiment (L33, 83 ES) |
-| 45-47 | Avian Robe (L45, 103 ES), Elementalist Robe (L45, 103 ES) |
-| 48-48 | Cursespeaker's Robe (L48, 109 ES), Avian Robe (L45, 103 ES), Elementalist Robe (L45, 103 ES) |
-| 49-50 | Mystic Raiment (L49, 110 ES), Cursespeaker's Robe (L48, 109 ES) |
-| 51-53 | Luxurious Robe (L51, 114 ES), Mystic Raiment (L49, 110 ES) |
-| 54-57 | Imperial Robe (L54, 119 ES), Luxurious Robe (L51, 114 ES) |
-| 58-60 | Scholar's Raiment (L58, 126 ES), Imperial Robe (L54, 119 ES) |
-| 61-64 | Havoc Raiment (L61, 131 ES), Scholar's Raiment (L58, 126 ES) |
-| 65-66 | Vile Robe (L65, 171 ES), Havoc Raiment (L61, 131 ES) |
-| 67-69 | Vile Robe (L65, 171 ES), Arcane Raiment (L67, 138 ES) |
-| 70-74 | Vile Robe (L65, 171 ES), Flowing Raiment (L70, 153 ES) |
-| 75-79 | Vile Robe (L65, 171 ES), Flowing Raiment (L70, 153 ES), Sacramental Robe (L75, 153 ES) |
-| 80+ | Vile Robe (L65, 171 ES), Flowing Raiment (L70, 153 ES), Sacramental Robe (L75, 153 ES), Feathered Raiment (L80, 153 ES) |
+| Area level | Best (divine sound) | 2nd best |
+|---|---|---|
+| 1-4 | Tattered Robe (L1, 28 ES) | - |
+| 5-10 | Feathered Robe (L5, 35 ES) | Tattered Robe (L1, 28 ES) |
+| 11-15 | Hexer's Robe (L11, 45 ES) | Feathered Robe (L5, 35 ES) |
+| 16-21 | Bone Raiment (L16, 54 ES) | Hexer's Robe (L11, 45 ES) |
+| 22-27 | Silk Robe (L22, 64 ES) | Bone Raiment (L16, 54 ES) |
+| 28-32 | Keth Raiment (L28, 74 ES) | Silk Robe (L22, 64 ES) |
+| 33-39 | Votive Raiment (L33, 83 ES) | Keth Raiment (L28, 74 ES) |
+| 40-44 | Altar Robe (L40, 95 ES) | Votive Raiment (L33, 83 ES) |
+| 45-47 | Avian Robe (L45, 103 ES), Elementalist Robe (L45, 103 ES) | - |
+| 48-48 | Cursespeaker's Robe (L48, 109 ES) | Avian Robe (L45, 103 ES), Elementalist Robe (L45, 103 ES) |
+| 49-50 | Mystic Raiment (L49, 110 ES) | Cursespeaker's Robe (L48, 109 ES) |
+| 51-53 | Luxurious Robe (L51, 114 ES) | Mystic Raiment (L49, 110 ES) |
+| 54-57 | Imperial Robe (L54, 119 ES) | Luxurious Robe (L51, 114 ES) |
+| 58-60 | Scholar's Raiment (L58, 126 ES) | Imperial Robe (L54, 119 ES) |
+| 61-64 | Havoc Raiment (L61, 131 ES) | Scholar's Raiment (L58, 126 ES) |
+| 65-66 | Vile Robe (L65, 171 ES) | Havoc Raiment (L61, 131 ES) |
+| 67-69 | Vile Robe (L65, 171 ES) | Arcane Raiment (L67, 138 ES) |
+| 70-74 | Vile Robe (L65, 171 ES) | Flowing Raiment (L70, 153 ES) |
+| 75-79 | Vile Robe (L65, 171 ES) | Flowing Raiment (L70, 153 ES), Sacramental Robe (L75, 153 ES) |
+| 80+ | Vile Robe (L65, 171 ES) | Flowing Raiment (L70, 153 ES), Sacramental Robe (L75, 153 ES), Feathered Raiment (L80, 153 ES) |
 
 ## Helmets: top Energy Shield
 
-| Area level | Bases |
-|---|---|
-| 1-9 | Twig Circlet (L1, 19 ES) |
-| 10-15 | Wicker Tiara (L10, 29 ES), Twig Circlet (L1, 19 ES) |
-| 16-25 | Beaded Circlet (L16, 35 ES), Wicker Tiara (L10, 29 ES) |
-| 26-32 | Chain Tiara (L26, 47 ES), Beaded Circlet (L16, 35 ES) |
-| 33-39 | Feathered Tiara (L33, 54 ES), Chain Tiara (L26, 47 ES) |
-| 40-44 | Gold Circlet (L40, 62 ES), Feathered Tiara (L33, 54 ES) |
-| 45-47 | Druidic Circlet (L45, 68 ES), Vermeil Circlet (L45, 68 ES) |
-| 48-49 | Avian Tiara (L48, 71 ES), Druidic Circlet (L45, 68 ES), Vermeil Circlet (L45, 68 ES) |
-| 50-50 | Jade Tiara (L50, 73 ES), Avian Tiara (L48, 71 ES) |
-| 51-53 | Desert Circlet (L51, 75 ES), Jade Tiara (L50, 73 ES) |
-| 54-58 | Noble Circlet (L54, 78 ES), Desert Circlet (L51, 75 ES) |
-| 59-60 | Twilight Tiara (L59, 84 ES), Noble Circlet (L54, 78 ES) |
-| 61-64 | Magus Tiara (L61, 86 ES), Twilight Tiara (L59, 84 ES) |
-| 65-69 | Skycrown Tiara (L65, 90 ES), Magus Tiara (L61, 86 ES) |
-| 70-74 | Sorcerous Tiara (L70, 97 ES), Skycrown Tiara (L65, 90 ES) |
-| 75-79 | Kamasan Tiara (L75, 103 ES), Sorcerous Tiara (L70, 97 ES) |
-| 80+ | Ancestral Tiara (L80, 109 ES), Kamasan Tiara (L75, 103 ES) |
+| Area level | Best (divine sound) | 2nd best |
+|---|---|---|
+| 1-9 | Twig Circlet (L1, 19 ES) | - |
+| 10-15 | Wicker Tiara (L10, 29 ES) | Twig Circlet (L1, 19 ES) |
+| 16-25 | Beaded Circlet (L16, 35 ES) | Wicker Tiara (L10, 29 ES) |
+| 26-32 | Chain Tiara (L26, 47 ES) | Beaded Circlet (L16, 35 ES) |
+| 33-39 | Feathered Tiara (L33, 54 ES) | Chain Tiara (L26, 47 ES) |
+| 40-44 | Gold Circlet (L40, 62 ES) | Feathered Tiara (L33, 54 ES) |
+| 45-47 | Druidic Circlet (L45, 68 ES), Vermeil Circlet (L45, 68 ES) | - |
+| 48-49 | Avian Tiara (L48, 71 ES) | Druidic Circlet (L45, 68 ES), Vermeil Circlet (L45, 68 ES) |
+| 50-50 | Jade Tiara (L50, 73 ES) | Avian Tiara (L48, 71 ES) |
+| 51-53 | Desert Circlet (L51, 75 ES) | Jade Tiara (L50, 73 ES) |
+| 54-58 | Noble Circlet (L54, 78 ES) | Desert Circlet (L51, 75 ES) |
+| 59-60 | Twilight Tiara (L59, 84 ES) | Noble Circlet (L54, 78 ES) |
+| 61-64 | Magus Tiara (L61, 86 ES) | Twilight Tiara (L59, 84 ES) |
+| 65-69 | Skycrown Tiara (L65, 90 ES) | Magus Tiara (L61, 86 ES) |
+| 70-74 | Sorcerous Tiara (L70, 97 ES) | Skycrown Tiara (L65, 90 ES) |
+| 75-79 | Kamasan Tiara (L75, 103 ES) | Sorcerous Tiara (L70, 97 ES) |
+| 80+ | Ancestral Tiara (L80, 109 ES) | Kamasan Tiara (L75, 103 ES) |
 
 ## Gloves: top Energy Shield
 
-| Area level | Bases |
-|---|---|
-| 1-11 | Torn Gloves (L1, 9 ES) |
-| 12-15 | Sombre Gloves (L12, 15 ES), Torn Gloves (L1, 9 ES) |
-| 16-25 | Stitched Gloves (L16, 18 ES), Sombre Gloves (L12, 15 ES) |
-| 26-32 | Jewelled Gloves (L26, 23 ES), Stitched Gloves (L16, 18 ES) |
-| 33-44 | Intricate Gloves (L33, 27 ES), Jewelled Gloves (L26, 23 ES) |
-| 45-50 | Ominous Gloves (L45, 34 ES), Pauascale Gloves (L45, 34 ES) |
-| 51-53 | Embellished Gloves (L51, 37 ES), Ominous Gloves (L45, 34 ES), Pauascale Gloves (L45, 34 ES) |
-| 54-60 | Embroidered Gloves (L54, 39 ES), Embellished Gloves (L51, 37 ES) |
-| 61-64 | Adorned Gloves (L61, 43 ES), Embroidered Gloves (L54, 39 ES) |
-| 65-69 | Grim Gloves (L65, 45 ES), Adorned Gloves (L61, 43 ES) |
-| 70-74 | Opulent Gloves (L70, 48 ES), Grim Gloves (L65, 45 ES) |
-| 75-79 | Vaal Gloves (L75, 51 ES), Opulent Gloves (L70, 48 ES) |
-| 80+ | Sirenscale Gloves (L80, 54 ES), Vaal Gloves (L75, 51 ES) |
+| Area level | Best (divine sound) | 2nd best |
+|---|---|---|
+| 1-11 | Torn Gloves (L1, 9 ES) | - |
+| 12-15 | Sombre Gloves (L12, 15 ES) | Torn Gloves (L1, 9 ES) |
+| 16-25 | Stitched Gloves (L16, 18 ES) | Sombre Gloves (L12, 15 ES) |
+| 26-32 | Jewelled Gloves (L26, 23 ES) | Stitched Gloves (L16, 18 ES) |
+| 33-44 | Intricate Gloves (L33, 27 ES) | Jewelled Gloves (L26, 23 ES) |
+| 45-50 | Ominous Gloves (L45, 34 ES), Pauascale Gloves (L45, 34 ES) | - |
+| 51-53 | Embellished Gloves (L51, 37 ES) | Ominous Gloves (L45, 34 ES), Pauascale Gloves (L45, 34 ES) |
+| 54-60 | Embroidered Gloves (L54, 39 ES) | Embellished Gloves (L51, 37 ES) |
+| 61-64 | Adorned Gloves (L61, 43 ES) | Embroidered Gloves (L54, 39 ES) |
+| 65-69 | Grim Gloves (L65, 45 ES) | Adorned Gloves (L61, 43 ES) |
+| 70-74 | Opulent Gloves (L70, 48 ES) | Grim Gloves (L65, 45 ES) |
+| 75-79 | Vaal Gloves (L75, 51 ES) | Opulent Gloves (L70, 48 ES) |
+| 80+ | Sirenscale Gloves (L80, 54 ES) | Vaal Gloves (L75, 51 ES) |
 
 ## Boots: top Energy Shield
 
-| Area level | Bases |
-|---|---|
-| 1-10 | Straw Sandals (L1, 14 ES) |
-| 11-15 | Wrapped Sandals (L11, 22 ES), Straw Sandals (L1, 14 ES) |
-| 16-26 | Lattice Sandals (L16, 27 ES), Wrapped Sandals (L11, 22 ES) |
-| 27-32 | Silk Slippers (L27, 36 ES), Lattice Sandals (L16, 27 ES) |
-| 33-44 | Feathered Sandals (L33, 41 ES), Silk Slippers (L27, 36 ES) |
-| 45-50 | Flax Sandals (L45, 51 ES), Laced Sandals (L45, 51 ES) |
-| 51-53 | Bangled Sandals (L51, 56 ES), Flax Sandals (L45, 51 ES), Laced Sandals (L45, 51 ES) |
-| 54-60 | Studded Sandals (L54, 58 ES), Bangled Sandals (L51, 56 ES) |
-| 61-64 | Elaborate Sandals (L61, 64 ES), Studded Sandals (L54, 58 ES) |
-| 65-69 | Bound Sandals (L65, 68 ES), Elaborate Sandals (L61, 64 ES) |
-| 70-74 | Luxurious Slippers (L70, 73 ES), Bound Sandals (L65, 68 ES) |
-| 75-79 | Sandsworn Sandals (L75, 78 ES), Luxurious Slippers (L70, 73 ES) |
-| 80+ | Sekhema Sandals (L80, 83 ES), Sandsworn Sandals (L75, 78 ES) |
+| Area level | Best (divine sound) | 2nd best |
+|---|---|---|
+| 1-10 | Straw Sandals (L1, 14 ES) | - |
+| 11-15 | Wrapped Sandals (L11, 22 ES) | Straw Sandals (L1, 14 ES) |
+| 16-26 | Lattice Sandals (L16, 27 ES) | Wrapped Sandals (L11, 22 ES) |
+| 27-32 | Silk Slippers (L27, 36 ES) | Lattice Sandals (L16, 27 ES) |
+| 33-44 | Feathered Sandals (L33, 41 ES) | Silk Slippers (L27, 36 ES) |
+| 45-50 | Flax Sandals (L45, 51 ES), Laced Sandals (L45, 51 ES) | - |
+| 51-53 | Bangled Sandals (L51, 56 ES) | Flax Sandals (L45, 51 ES), Laced Sandals (L45, 51 ES) |
+| 54-60 | Studded Sandals (L54, 58 ES) | Bangled Sandals (L51, 56 ES) |
+| 61-64 | Elaborate Sandals (L61, 64 ES) | Studded Sandals (L54, 58 ES) |
+| 65-69 | Bound Sandals (L65, 68 ES) | Elaborate Sandals (L61, 64 ES) |
+| 70-74 | Luxurious Slippers (L70, 73 ES) | Bound Sandals (L65, 68 ES) |
+| 75-79 | Sandsworn Sandals (L75, 78 ES) | Luxurious Slippers (L70, 73 ES) |
+| 80+ | Sekhema Sandals (L80, 83 ES) | Sandsworn Sandals (L75, 78 ES) |
 

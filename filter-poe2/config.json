@@ -5,28 +5,43 @@
  "neversinkEconomy": "tmpstandard",
  "highlightRarities": ["Normal", "Magic", "Rare"],
  "groups": [
-  { "id": "daggers", "label": "Daggers: top phys DPS", "class": "Daggers", "metric": "physDps", "top": 2, "style": "weapon" },
-  { "id": "quarterstaves", "label": "Quarterstaves: top phys DPS", "class": "Quarterstaves", "metric": "physDps", "top": 2, "style": "weapon" },
-  { "id": "body-evasion-es", "label": "Body Armours: top Evasion/ES hybrid", "class": "Body Armours", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour" },
-  { "id": "helmet-evasion-es", "label": "Helmets: top Evasion/ES hybrid", "class": "Helmets", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour" },
-  { "id": "gloves-evasion-es", "label": "Gloves: top Evasion/ES hybrid", "class": "Gloves", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour" },
-  { "id": "boots-evasion-es", "label": "Boots: top Evasion/ES hybrid", "class": "Boots", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour" },
-  { "id": "body-es", "label": "Body Armours: top Energy Shield", "class": "Body Armours", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour" },
-  { "id": "helmet-es", "label": "Helmets: top Energy Shield", "class": "Helmets", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour" },
-  { "id": "gloves-es", "label": "Gloves: top Energy Shield", "class": "Gloves", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour" },
-  { "id": "boots-es", "label": "Boots: top Energy Shield", "class": "Boots", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour" }
+  {"id": "daggers", "label": "Daggers: top phys DPS", "class": "Daggers", "metric": "physDps", "top": 2, "style": "weapon"},
+  {"id": "quarterstaves", "label": "Quarterstaves: top phys DPS", "class": "Quarterstaves", "metric": "physDps", "top": 2, "style": "weapon"},
+  {"id": "body-evasion-es", "label": "Body Armours: top Evasion/ES hybrid", "class": "Body Armours", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour"},
+  {"id": "helmet-evasion-es", "label": "Helmets: top Evasion/ES hybrid", "class": "Helmets", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour"},
+  {"id": "gloves-evasion-es", "label": "Gloves: top Evasion/ES hybrid", "class": "Gloves", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour"},
+  {"id": "boots-evasion-es", "label": "Boots: top Evasion/ES hybrid", "class": "Boots", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour"},
+  {"id": "body-es", "label": "Body Armours: top Energy Shield", "class": "Body Armours", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour"},
+  {"id": "helmet-es", "label": "Helmets: top Energy Shield", "class": "Helmets", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour"},
+  {"id": "gloves-es", "label": "Gloves: top Energy Shield", "class": "Gloves", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour"},
+  {"id": "boots-es", "label": "Boots: top Energy Shield", "class": "Boots", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour"}
  ],
+ "_styles": "styles.<style>.best = the zone's best base (ties share it): PlayAlertSound 6 300 = the same built-in sound NeverSink uses for Divine Orbs, on every rarity (the user's rule, 2026-12-11). styles.<style>.second = 2nd best: smaller, darker, no divine sound.",
  "styles": {
   "weapon": {
-   "Rare": ["SetFontSize 45", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 240", "PlayAlertSound 3 300", "PlayEffect Orange", "MinimapIcon 0 Orange Star"],
-   "Magic": ["SetFontSize 42", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 220", "PlayEffect Orange Temp", "MinimapIcon 1 Orange Star"],
-   "Normal": ["SetFontSize 40", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 200", "PlayEffect Orange Temp", "MinimapIcon 2 Orange Star"]
+   "best": {
+    "Rare": ["SetFontSize 45", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 255", "PlayAlertSound 6 300", "PlayEffect Orange", "MinimapIcon 0 Orange Star"],
+    "Magic": ["SetFontSize 45", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 240", "PlayAlertSound 6 300", "PlayEffect Orange", "MinimapIcon 0 Orange Star"],
+    "Normal": ["SetFontSize 44", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 225", "PlayAlertSound 6 300", "PlayEffect Orange", "MinimapIcon 0 Orange Star"]
+   },
+   "second": {
+    "Rare": ["SetFontSize 40", "SetBorderColor 170 95 0 255", "SetBackgroundColor 40 0 60 220", "PlayAlertSound 3 200", "PlayEffect Orange Temp", "MinimapIcon 1 Orange Circle"],
+    "Magic": ["SetFontSize 38", "SetBorderColor 170 95 0 255", "SetBackgroundColor 40 0 60 200", "MinimapIcon 2 Orange Circle"],
+    "Normal": ["SetFontSize 36", "SetBorderColor 170 95 0 255", "SetBackgroundColor 40 0 60 180", "MinimapIcon 2 Orange Circle"]
+   }
   },
   "armour": {
-   "Rare": ["SetFontSize 45", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 240", "PlayAlertSound 5 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"],
-   "Magic": ["SetFontSize 42", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 220", "PlayEffect Cyan Temp", "MinimapIcon 1 Cyan Diamond"],
-   "Normal": ["SetFontSize 40", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 200", "PlayEffect Cyan Temp", "MinimapIcon 2 Cyan Diamond"]
+   "best": {
+    "Rare": ["SetFontSize 45", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 255", "PlayAlertSound 6 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"],
+    "Magic": ["SetFontSize 45", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 240", "PlayAlertSound 6 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"],
+    "Normal": ["SetFontSize 44", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 225", "PlayAlertSound 6 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"]
+   },
+   "second": {
+    "Rare": ["SetFontSize 40", "SetBorderColor 0 140 170 255", "SetBackgroundColor 0 28 55 220", "PlayAlertSound 5 200", "PlayEffect Cyan Temp", "MinimapIcon 1 Cyan Circle"],
+    "Magic": ["SetFontSize 38", "SetBorderColor 0 140 170 255", "SetBackgroundColor 0 28 55 200", "MinimapIcon 2 Cyan Circle"],
+    "Normal": ["SetFontSize 36", "SetBorderColor 0 140 170 255", "SetBackgroundColor 0 28 55 180", "MinimapIcon 2 Cyan Circle"]
+   }
   }
  },
- "rarityTextColor": { "Rare": "255 255 119 255", "Magic": "136 136 255 255", "Normal": "200 200 200 255" }
+ "rarityTextColor": {"Rare": "255 255 119 255", "Magic": "136 136 255 255", "Normal": "200 200 200 255"}
 }

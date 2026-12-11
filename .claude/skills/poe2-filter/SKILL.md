@@ -12,10 +12,14 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
 ## The user's standing rules (do not change without them asking)
 
 1. **Weapons**: daggers and quarterstaffs with the **top 2 physical DPS** bases available at the character's level
-   get a special highlight (orange border, purple background; rares also get a beam, sound 3 and a star icon).
+   get a special highlight (orange border, purple background, star icon).
 2. **Armour**: the **top 2** bases per slot (body, helmet, gloves, boots) for **Evasion/ES hybrid** (`dex_int_armour`)
-   and for **pure Energy Shield** (`int_armour`) get a highlight (cyan border, dark blue background; rares loudest).
+   and for **pure Energy Shield** (`int_armour`) get a highlight (cyan border, dark blue background, diamond icon).
    Chosen 2026-12-11: hybrid + pure ES only. NOT pure evasion, NOT off-hands (bucklers/foci).
+   **Best vs 2nd best are styled differently** (2026-12-11): the zone's best base (ties share it) is loud, with a beam,
+   a big icon and **the Divine Orb drop sound (`PlayAlertSound 6 300`, the same as NeverSink's divine rule) on every
+   rarity**; the 2nd best is smaller and darker (circle icon, sound 3/5 and a short beam on rares only).
+   `styles.<weapon|armour>.<best|second>.<Rarity>` in config.json; rules are named `... BEST ...` / `... 2ND ...`.
 3. Highlights apply to **Normal, Magic and Rare** items (text keeps the rarity colour). Uniques follow NeverSink.
 4. **Everything else copies NeverSink's most recent PoE2 filter** at the user's strictness: currently **REGULAR**
    (2026-12-11). "Most recent" = newest release across FilterBlade (economy-updated and base folders), his GitHub
