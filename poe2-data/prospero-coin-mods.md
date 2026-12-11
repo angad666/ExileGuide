@@ -1,5 +1,7 @@
 # Prospero's Coin: modifiers (PoE2 1.0.0.1)
 
+![Prospero's Coin modifiers](prospero-coin-mods.png)
+
 Read from GGG's game files for patch 1.0.0.1 (patch-poe2.poecdn.com): the 2 Prospero's Coin bases (class `Coin`, `Metadata/Items/AssassinCoins/AssassinCoin1` and `AssassinCoin2`, Assassin ascendancy) take mods from their own mod domain (40), which only coins use. Text is the game's own English stat descriptions; ranges are the rolls stored in the files.
 
 - **168 mods can roll** (71 prefixes, 97 suffixes), every one with the same spawn weight (1), so each is equally likely within its slot.
