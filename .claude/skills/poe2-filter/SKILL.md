@@ -1,6 +1,6 @@
 ---
 name: poe2-filter
-description: Build, update, change or explain the user's Path of Exile 2 loot filter (SSS-PoE2.filter) - NeverSink's newest PoE2 filter at the user's chosen strictness plus top-2 dagger / Evasion-ES / ES base highlights by area level. Use for any PoE2 filter request ("update my poe2 filter", "change strictness", "highlight X", "why is base Y highlighted", "is the daily update running"), on any PC with this repo. Every update must be committed and pushed.
+description: Build, update, change or explain the user's Path of Exile 2 loot filter (SSS-PoE2.filter) - NeverSink's newest PoE2 filter at the user's chosen strictness plus top-2 dagger / Evasion-ES / ES base highlights by item level. Use for any PoE2 filter request ("update my poe2 filter", "change strictness", "highlight X", "why is base Y highlighted", "is the daily update running"), on any PC with this repo. Every update must be committed and pushed.
 ---
 
 # PoE2 loot filter (ExileGuide repo)
@@ -32,15 +32,17 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
    official trade data (`pathofexile.com/api/trade2/data/items`) or official GGG patch notes. **GGG's "Item Filter
    Information" posts override both** (`filter-poe2/ggg/post-*.txt`, fetched automatically, see below): removed bases are out, renamed bases
    renamed, and for a class that is new in the patch (e.g. Daggers in 1.0) only GGG's list counts. New bases GGG
-   lists that have no stats yet are highlighted provisionally at every area level ("NEW-UNRANKED" rules)
+   lists that have no stats yet are highlighted provisionally at every item level ("NEW-UNRANKED" rules)
    until they can be ranked. **Stats come from GGG's own game data** (`filter-poe2/gamedata.json`, read from GGG's
    patch CDN by `fetch-gamedata.js`) and beat poe2db's; a name that is not in the game's item list
    (`filter-poe2/gamedata-names.txt`) is never used and is taken out of NeverSink's part. Runeforged /
    Runemastered bases are excluded (crafted from a base + Verisium, not drops; poe2db lists several stat variants).
 6. **Updates once a day**, and **every update is committed and pushed** to git.
 
-"At my level" is done with an AreaLevel ladder: for each area level, the top bases whose drop level <= area level
-(a base cannot drop above the area level, and the character is about the area level, so they can equip it).
+"At my level" is done with an **ItemLevel** ladder (since 2026-12-12): for each item level, the top bases whose drop
+level <= item level, i.e. the best bases an item of that level could have rolled. Items drop at about the area level
+(the character is about the area level, so they can equip it), but monsters can drop items a level or more above the
+zone: an AreaLevel ladder missed a Face Mask (drop level 10) that dropped in an area level 9 zone.
 Ties for 2nd place are all highlighted (e.g. several endgame robes with the same ES).
 
 ## Files
@@ -51,7 +53,7 @@ Ties for 2nd place are all highlighted (e.g. several endgame robes with the same
 | `filter-poe2/bases.json` | base data from poe2db + trade check (one base per line), `verified` = usable |
 | `filter-poe2/neversink-soft.filter` + `neversink-source.json` | the NeverSink SOFT filter used, and where it came from |
 | `filter-poe2/SSS-PoE2.filter` | **the output** (also copied to `Documents\My Games\Path of Exile 2\`) |
-| `filter-poe2/highlights.md` | which bases are highlighted in which area level band: show this to the user |
+| `filter-poe2/highlights.md` | which bases are highlighted in which item level band: show this to the user |
 | `filter-poe2/ggg/post-<id>.txt` | GGG's item filter posts (class splits, new, renamed, removed items), fetched by `fetch-ggg-posts.js` |
 | `filter-poe2/gamedata.json` | exact stats of every base in our classes for the live patch, from GGG's game files (one base per line) |
 | `filter-poe2/gamedata-names.txt` | every item name in the live patch (BaseItemTypes): the build drops any BaseType not in it |
