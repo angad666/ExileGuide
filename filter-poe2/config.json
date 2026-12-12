@@ -6,7 +6,6 @@
  "highlightRarities": ["Normal", "Magic", "Rare"],
  "groups": [
   {"id": "daggers", "label": "Daggers: top phys DPS", "class": "Daggers", "metric": "physDps", "top": 2, "style": "weapon"},
-  {"id": "quarterstaves", "label": "Quarterstaves: top phys DPS", "class": "Quarterstaves", "metric": "physDps", "top": 2, "style": "weapon"},
   {"id": "body-evasion-es", "label": "Body Armours: top Evasion/ES hybrid", "class": "Body Armours", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour"},
   {"id": "helmet-evasion-es", "label": "Helmets: top Evasion/ES hybrid", "class": "Helmets", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour"},
   {"id": "gloves-evasion-es", "label": "Gloves: top Evasion/ES hybrid", "class": "Gloves", "tag": "dex_int_armour", "metric": "evasionEs", "top": 2, "style": "armour"},

@@ -26,31 +26,6 @@ Best = highest score in the zone (ties share it): loud style + divine drop sound
 | 67-76 | Hexed Blade (L67, 74.7 pDPS) | Charged Dirk (L58, 71.4 pDPS) |
 | 77+ | Storm Dagger (L77, 85.8 pDPS) | Hexed Blade (L67, 74.7 pDPS) |
 
-## Quarterstaves: top phys DPS
-
-| Area level | Best (divine sound) | 2nd best |
-|---|---|---|
-| 1-3 | Wrapped Quarterstaff (L1, 13.3 pDPS) | - |
-| 4-10 | Long Quarterstaff (L4, 16.9 pDPS) | Wrapped Quarterstaff (L1, 13.3 pDPS) |
-| 11-15 | Gothic Quarterstaff (L11, 27.3 pDPS) | Long Quarterstaff (L4, 16.9 pDPS) |
-| 16-19 | Gothic Quarterstaff (L11, 27.3 pDPS) | Crackling Quarterstaff (L16, 19.6 pDPS) |
-| 20-27 | Crescent Quarterstaff (L20, 39.2 pDPS) | Gothic Quarterstaff (L11, 27.3 pDPS) |
-| 28-32 | Steelpoint Quarterstaff (L28, 51.3 pDPS) | Crescent Quarterstaff (L20, 39.2 pDPS) |
-| 33-36 | Slicing Quarterstaff (L33, 58.1 pDPS) | Steelpoint Quarterstaff (L28, 51.3 pDPS) |
-| 37-44 | Barrier Quarterstaff (L37, 64.4 pDPS) | Slicing Quarterstaff (L33, 58.1 pDPS) |
-| 45-47 | Hefty Quarterstaff (L45, 71.9 pDPS) | Reaching Quarterstaff (L45, 70.2 pDPS) |
-| 48-48 | Barbarous Quarterstaff (L48, 72.8 pDPS) | Hefty Quarterstaff (L45, 71.9 pDPS) |
-| 49-53 | Smooth Quarterstaff (L49, 94.5 pDPS) | Barbarous Quarterstaff (L48, 72.8 pDPS) |
-| 54-60 | Smooth Quarterstaff (L49, 94.5 pDPS) | Anima Quarterstaff (L54, 81.9 pDPS) |
-| 61-64 | Smooth Quarterstaff (L49, 94.5 pDPS) | Aeonic Quarterstaff (L61, 85.2 pDPS) |
-| 65-66 | Smooth Quarterstaff (L49, 94.5 pDPS) | Warding Quarterstaff (L65, 87.5 pDPS) |
-| 67-71 | Smooth Quarterstaff (L49, 94.5 pDPS) | Sinister Quarterstaff (L67, 93.6 pDPS) |
-| 72-74 | Smooth Quarterstaff (L49, 94.5 pDPS), Lunar Quarterstaff (L72, 94.5 pDPS) | - |
-| 75-75 | Skullcrusher Quarterstaff (L75, 109.4 pDPS) | Smooth Quarterstaff (L49, 94.5 pDPS), Lunar Quarterstaff (L72, 94.5 pDPS) |
-| 76-76 | Skullcrusher Quarterstaff (L75, 109.4 pDPS) | Pious Quarterstaff (L76, 102.0 pDPS) |
-| 77-77 | Razor Quarterstaff (L77, 112.1 pDPS) | Skullcrusher Quarterstaff (L75, 109.4 pDPS) |
-| 78+ | Dreaming Quarterstaff (L78, 159.6 pDPS) | Razor Quarterstaff (L77, 112.1 pDPS) |
-
 ## Body Armours: top Evasion/ES hybrid
 
 | Area level | Best (divine sound) | 2nd best |

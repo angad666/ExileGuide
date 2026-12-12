@@ -173,7 +173,7 @@ function main() {
   const top = [
     '#===============================================================================================================',
     `# ${cfg.outputName.replace(/\.filter$/, '')}: NeverSink's PoE2 filter ${ns.version} (${ns.source || 'cached'}) at ${cfg.strictness}`,
-    `# + [[${MARK}]] top dagger / quarterstaff / armour base highlights. Built ${stamp}. Bases from poe2db (${(data.fetched || '').slice(0, 10)})${gamePatch ? `, stats from GGG's game data ${gamePatch}` : ''}.`,
+    `# + [[${MARK}]] top dagger / armour base highlights. Built ${stamp}. Bases from poe2db (${(data.fetched || '').slice(0, 10)})${gamePatch ? `, stats from GGG's game data ${gamePatch}` : ''}.`,
     '# Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.',
   ];
   if (fx.removedNames + fx.renamedNames + fx.splitClasses) top.push(`# GGG patch fixes on NeverSink's part (filter-poe2/ggg): ${fx.removedNames} removed item names taken out, ${fx.renamedNames} renamed, ${fx.splitClasses} "Shields"-style split classes expanded, ${fx.rulesOff} emptied rules off.`);

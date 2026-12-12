@@ -1,6 +1,6 @@
 ---
 name: poe2-filter
-description: Build, update, change or explain the user's Path of Exile 2 loot filter (SSS-PoE2.filter) - NeverSink's newest PoE2 filter at the user's chosen strictness plus top-2 dagger / quarterstaff / Evasion-ES / ES base highlights by area level. Use for any PoE2 filter request ("update my poe2 filter", "change strictness", "highlight X", "why is base Y highlighted", "is the daily update running"), on any PC with this repo. Every update must be committed and pushed.
+description: Build, update, change or explain the user's Path of Exile 2 loot filter (SSS-PoE2.filter) - NeverSink's newest PoE2 filter at the user's chosen strictness plus top-2 dagger / Evasion-ES / ES base highlights by area level. Use for any PoE2 filter request ("update my poe2 filter", "change strictness", "highlight X", "why is base Y highlighted", "is the daily update running"), on any PC with this repo. Every update must be committed and pushed.
 ---
 
 # PoE2 loot filter (ExileGuide repo)
@@ -11,8 +11,8 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
 
 ## The user's standing rules (do not change without them asking)
 
-1. **Weapons**: daggers and quarterstaffs with the **top 2 physical DPS** bases available at the character's level
-   get a special highlight (orange border, purple background, star icon).
+1. **Weapons**: daggers with the **top 2 physical DPS** bases available at the character's level
+   get a special highlight (orange border, purple background, star icon). Quarterstaffs are NOT highlighted (user, 2026-12-12; NeverSink's rules still apply to them).
 2. **Armour**: the **top 2** bases per slot (body, helmet, gloves, boots) for **Evasion/ES hybrid** (`dex_int_armour`)
    and for **pure Energy Shield** (`int_armour`) get a highlight (cyan border, dark blue background, diamond icon).
    Chosen 2026-12-11: hybrid + pure ES only. NOT pure evasion, NOT off-hands (bucklers/foci).
