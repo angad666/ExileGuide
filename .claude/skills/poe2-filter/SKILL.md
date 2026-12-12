@@ -43,6 +43,8 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
 level <= item level, i.e. the best bases an item of that level could have rolled. Items drop at about the area level
 (the character is about the area level, so they can equip it), but monsters can drop items a level or more above the
 zone: an AreaLevel ladder missed a Face Mask (drop level 10) that dropped in an area level 9 zone.
+PoE2 rule (poe2wiki.net/wiki/Item, checked 2026-12-12): drops are at the monster level (= area level), +1 item level
+from rare monsters, +2 from unique monsters; chests at the area level. Do not use PoE1's numbers (magic +1, rare/unique +2).
 Ties for 2nd place are all highlighted (e.g. several endgame robes with the same ES).
 
 ## Files

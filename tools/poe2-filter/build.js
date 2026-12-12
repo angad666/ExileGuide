@@ -10,7 +10,9 @@
 // Highlights: for each config group (a Class, optionally a defence tag, a metric, top N), the bases that are the top N
 // by the metric among those an item of that item level can be (base drop level <= item level), as an ItemLevel ladder.
 // Keyed on the item's own level, not AreaLevel: monsters drop items a level or more above the zone (2026-12-12: a
-// Face Mask, drop level 10, dropped in an area level 9 zone and was missed by the AreaLevel ladder). Character level
+// Face Mask, drop level 10, dropped in an area level 9 zone and was missed by the AreaLevel ladder). poe2wiki.net/wiki/Item:
+// drops are at the monster level (= area level), +1 item level from rare monsters, +2 from unique monsters; chests
+// drop at the area level. Matching ItemLevel covers all of those exactly. Character level
 // tracks area level, so in every zone the best bases the character can find (and equip) light up,
 // and lower ones stop being highlighted as the campaign moves on. Ties for the Nth place are all included.
 // The block goes right before NeverSink's [[0600]] hiding rules: his gold / exotic / exceptional (quality, sockets) /
