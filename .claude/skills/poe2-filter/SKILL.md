@@ -17,10 +17,14 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
    and for **pure Energy Shield** (`int_armour`) get a highlight (cyan border, dark blue background, diamond icon).
    Chosen 2026-12-11: hybrid + pure ES only. NOT pure evasion, NOT off-hands (bucklers/foci).
    **Best vs 2nd best are styled differently** (2026-12-11): the zone's best base (ties share it) is loud, with a beam,
-   a big icon and **the Divine Orb drop sound (`PlayAlertSound 6 300`, the same as NeverSink's divine rule) on every
-   rarity**; the 2nd best is smaller and darker (circle icon, sound 3/5 and a short beam on rares only).
+   a big icon and **NeverSink's lower-tier currency sound (`PlayAlertSound 2 300`, his B/C/D tier: Chaos, Exalted,
+   Regal...) on every rarity** (was the Divine Orb sound 6 until the user dropped it 2026-12-12); the 2nd best is smaller and darker (circle icon, sound 3/5 and a short beam on rares only).
    `styles.<weapon|armour>.<best|second>.<Rarity>` in config.json; rules are named `... BEST ...` / `... 2ND ...`.
 3. Highlights apply to **Normal, Magic and Rare** items (text keeps the rarity colour). Uniques follow NeverSink.
+4. **Untiered uniques** (2026-12-12): unique gear on a base NeverSink's unique tier lists don't have yet (1.0's
+   swords etc.) would hit his pink "unknown item" safety rule; build.js puts one `SSS-UNTIERED-UNIQUE` rule (his tier 3
+   unique look, `untieredUniques` in config.json) right above that rule, for the classes of his final hide rule.
+   This is the only change to NeverSink's part besides GGG's patch fixes.
 4. **Everything else copies NeverSink's most recent PoE2 filter** at the user's strictness: currently **REGULAR**
    (2026-12-11). "Most recent" = newest release across FilterBlade (economy-updated and base folders), his GitHub
    releases/head, and his pathofexile.com profile; tie -> FilterBlade's economy-updated copy.
@@ -54,7 +58,7 @@ Ties for 2nd place are all highlighted (e.g. several endgame robes with the same
 | `filter-poe2/stats-overrides.json` | stopgap stats from another source while neither game data nor poe2db has them (see its _readme; empty since 2026-12-11) |
 | `tools/poe2-filter/fetch-gamedata.js` | patch version from `patch.pathofexile2.com:13060` -> `https://patch-poe2.poecdn.com/<ver>/Bundles2/_.index.bin` (~140 MB, cached in `user/poe2-gamedata/<ver>/`) -> only the bundles with BaseItemTypes / WeaponTypes / ArmourTypes / ItemClasses / Tags (~1.5 MB) -> decoded with `pathofexile-dat` (npm devDependency: run `npm install` on a new PC). Re-runs only when the patch changes (`--force` to redo) |
 | `tools/poe2-filter/ggg.js` | applies posts + overrides: base eligibility + cleans NeverSink's part (removed names out, renames, split classes) |
-| `tools/poe2-filter/fetch-bases.js` | poe2db class pages (Daggers, Quarterstaves, Body_Armours, Helmets, Gloves, Boots, Shields, Bucklers, Foci) + detail pages (DropLevel, Tags) + trade data |
+| `tools/poe2-filter/fetch-bases.js` | poe2db class pages (Daggers, Quarterstaves, Body_Armours, Helmets, Gloves, Boots, Bucklers, Foci; `Shields` dropped 2026-12-12: since 1.0 it is only an index page) + detail pages (DropLevel, Tags) + trade data |
 | `tools/poe2-filter/fetch-neversink.js` | picks the newest NeverSink PoE2 filter |
 | `tools/poe2-filter/build.js` | applies strictness (`tools/neversink-strictness.js`, FilterBlade's own tag logic), inserts the `[[SSS]]` block just before NeverSink's `[[0600]]` hiding rules, writes + installs |
 | `tools/poe2-filter/daily.js` | pull -> fetch-ggg-posts -> fetch-gamedata -> fetch-bases -> fetch-neversink -> build -> commit `filter-poe2/` -> push; log `user/poe2-filter-update.log` |
@@ -126,7 +130,7 @@ If you change code or config by hand instead: run `fetch-bases.js` / `fetch-neve
 - Every BaseType we write is `verified` in bases.json (an unknown BaseType or Class stops the game loading the filter),
   and every BaseType in a live rule of the whole output is in `gamedata-names.txt` (exact for `==`, substring otherwise).
 - A group with no verified bases fails the build (poe2db layout change -> fix the parser in fetch-bases.js).
-- Outside the `[[SSS]]` block the output must equal NeverSink's filter at the strictness:
+- Outside the `[[SSS]]` block and the `SSS-UNTIERED-UNIQUE` rule the output must equal NeverSink's filter at the strictness:
   `applyStrictness(neversink-soft.filter, strictness)` from `tools/neversink-strictness.js` vs the output minus
   its 4 header lines and the block. (Validated 2026-12-11 on 0.10.4a: same rules as GitHub's per-strictness files;
   his GitHub non-SOFT files were older 0.10.4 copies.)

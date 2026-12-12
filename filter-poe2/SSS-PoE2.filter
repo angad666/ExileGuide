@@ -1,12 +1,12 @@
 #===============================================================================================================
-# SSS-PoE2: NeverSink's PoE2 filter 1.0.0a.2026.346.1 (fb-economy) at REGULAR
-# + [[SSS]] top dagger / armour base highlights. Built 2026-12-12T03:46:54Z. Bases from poe2db (2026-12-12), stats from GGG's game data 1.0.0.1.
+# SSS-PoE2: NeverSink's PoE2 filter 1.0.0a.2026.346.9 (fb-economy) at REGULAR
+# + [[SSS]] top dagger / armour base highlights. Built 2026-12-12T10:54:34Z. Bases from poe2db (2026-12-12), stats from GGG's game data 1.0.0.1.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
 # GGG patch fixes on NeverSink's part (filter-poe2/ggg): 2 removed item names taken out, 0 renamed, 0 "Shields"-style split classes expanded, 0 emptied rules off.
 #===============================================================================================================
 # NeverSink's Indepth Loot Filter - for Path of Exile 2
 #===============================================================================================================
-# VERSION:  1.0.0a.2026.346.1
+# VERSION:  1.0.0a.2026.346.9
 # TYPE:     1-REGULAR
 # STYLE:    DEFAULT
 # AUTHOR:   NeverSink
@@ -364,7 +364,7 @@ Show # %D9 $type->exotic->exceptional $tier->chancingoverqual !itemproperty_acha
 	Corrupted False
 	Quality >= 24
 	Rarity Normal
-	BaseType == "Aberrant Sledge" "Abyss Tablet" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Ashbark Talisman" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Chain Tiara" "Cinched Boots" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Desolate Crossbow" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Exquisite Vest" "Fanatic Bow" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Golden Charm" "Grand Spear" "Heartwood Shortbow" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hunting Shoes" "Incense Relic" "Intricate Crest Shield" "Ironclad Vestments" "Irradiated Tablet" "Lattice Sandals" "Loaded Belt" "Morning Star" "Moulded Mitts" "Ornate Belt" "Ornate Gauntlets" "Perching Staff" "Permafrost Staff" "Primal Markings" "Primed Quiver" "Primordial Blade" "Pronged Spear" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Ring" "Ritual Tablet" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Smuggler Coat" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Temple Tablet" "Thawing Charm" "Time-Lost Diamond" "Timeless Jewel" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Utility Wraps" "Vase Relic" "Velvet Cap" "Veridical Chain" "Warding Quarterstaff" "Winged Spear" "Wrapped Quarterstaff"
+	BaseType == "Aberrant Sledge" "Abyss Tablet" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Ashbark Talisman" "Assassin Garb" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Burnished Gauntlets" "Chain Tiara" "Champion Cuirass" "Cinched Boots" "Cleric Vestments" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Desolate Crossbow" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Explorer Armour" "Exquisite Vest" "Fanatic Bow" "Feathered Sandals" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Fire Quiver" "Full Plate" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Gold Circlet" "Golden Charm" "Grand Spear" "Heartwood Shortbow" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hooded Mask" "Hunting Shoes" "Incense Relic" "Intricate Crest Shield" "Iron Greaves" "Ironclad Vestments" "Irradiated Tablet" "Kalguuran Cuffs" "Lattice Sandals" "Loaded Belt" "Magus Tiara" "Morning Star" "Moulded Mitts" "Omen Crest Shield" "Ornate Belt" "Ornate Gauntlets" "Perching Staff" "Permafrost Staff" "Plate Gauntlets" "Primal Markings" "Primed Quiver" "Primordial Blade" "Pronged Spear" "Rampart Tower Shield" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Ring" "Ritual Tablet" "Riveted Mitts" "Rough Greaves" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Secured Leggings" "Shaman Mantle" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Smuggler Coat" "Spined Bracers" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Stone Greaves" "Strider Vest" "Temple Tablet" "Thawing Charm" "Time-Lost Diamond" "Timeless Jewel" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Utility Wraps" "Vase Relic" "Velvet Cap" "Veridical Chain" "Warding Quarterstaff" "Winged Spear" "Wrapped Quarterstaff"
 	SetFontSize 45
 	SetTextColor 125 255 89 255
 	SetBorderColor 125 255 89 255
@@ -378,7 +378,7 @@ Show # %D9 $type->exotic->exceptional $tier->chancingoversocket3 !itemproperty_a
 	Sockets >= 3
 	Rarity Normal
 	Class == "Body Armours" "Bows" "Crossbows" "Quarterstaves" "Staves" "Talismans" "Traps" "Two Hand Maces" "Two Hand Swords"
-	BaseType == "Aberrant Sledge" "Abyss Tablet" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Ashbark Talisman" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Chain Tiara" "Cinched Boots" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Desolate Crossbow" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Exquisite Vest" "Fanatic Bow" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Golden Charm" "Grand Spear" "Heartwood Shortbow" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hunting Shoes" "Incense Relic" "Intricate Crest Shield" "Ironclad Vestments" "Irradiated Tablet" "Lattice Sandals" "Loaded Belt" "Morning Star" "Moulded Mitts" "Ornate Belt" "Ornate Gauntlets" "Perching Staff" "Permafrost Staff" "Primal Markings" "Primed Quiver" "Primordial Blade" "Pronged Spear" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Ring" "Ritual Tablet" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Smuggler Coat" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Temple Tablet" "Thawing Charm" "Time-Lost Diamond" "Timeless Jewel" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Utility Wraps" "Vase Relic" "Velvet Cap" "Veridical Chain" "Warding Quarterstaff" "Winged Spear" "Wrapped Quarterstaff"
+	BaseType == "Aberrant Sledge" "Abyss Tablet" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Ashbark Talisman" "Assassin Garb" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Burnished Gauntlets" "Chain Tiara" "Champion Cuirass" "Cinched Boots" "Cleric Vestments" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Desolate Crossbow" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Explorer Armour" "Exquisite Vest" "Fanatic Bow" "Feathered Sandals" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Fire Quiver" "Full Plate" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Gold Circlet" "Golden Charm" "Grand Spear" "Heartwood Shortbow" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hooded Mask" "Hunting Shoes" "Incense Relic" "Intricate Crest Shield" "Iron Greaves" "Ironclad Vestments" "Irradiated Tablet" "Kalguuran Cuffs" "Lattice Sandals" "Loaded Belt" "Magus Tiara" "Morning Star" "Moulded Mitts" "Omen Crest Shield" "Ornate Belt" "Ornate Gauntlets" "Perching Staff" "Permafrost Staff" "Plate Gauntlets" "Primal Markings" "Primed Quiver" "Primordial Blade" "Pronged Spear" "Rampart Tower Shield" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Ring" "Ritual Tablet" "Riveted Mitts" "Rough Greaves" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Secured Leggings" "Shaman Mantle" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Smuggler Coat" "Spined Bracers" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Stone Greaves" "Strider Vest" "Temple Tablet" "Thawing Charm" "Time-Lost Diamond" "Timeless Jewel" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Utility Wraps" "Vase Relic" "Velvet Cap" "Veridical Chain" "Warding Quarterstaff" "Winged Spear" "Wrapped Quarterstaff"
 	SetFontSize 45
 	SetTextColor 125 255 89 255
 	SetBorderColor 125 255 89 255
@@ -392,7 +392,7 @@ Show # %D9 $type->exotic->exceptional $tier->chancingoversocket2 !itemproperty_a
 	Sockets >= 2
 	Rarity Normal
 	Class == "Boots" "Bucklers" "Crest Shields" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Sceptres" "Spears" "Targes" "Tower Shields" "Wands"
-	BaseType == "Aberrant Sledge" "Abyss Tablet" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Ashbark Talisman" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Chain Tiara" "Cinched Boots" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Desolate Crossbow" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Exquisite Vest" "Fanatic Bow" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Golden Charm" "Grand Spear" "Heartwood Shortbow" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hunting Shoes" "Incense Relic" "Intricate Crest Shield" "Ironclad Vestments" "Irradiated Tablet" "Lattice Sandals" "Loaded Belt" "Morning Star" "Moulded Mitts" "Ornate Belt" "Ornate Gauntlets" "Perching Staff" "Permafrost Staff" "Primal Markings" "Primed Quiver" "Primordial Blade" "Pronged Spear" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Ring" "Ritual Tablet" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Smuggler Coat" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Temple Tablet" "Thawing Charm" "Time-Lost Diamond" "Timeless Jewel" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Utility Wraps" "Vase Relic" "Velvet Cap" "Veridical Chain" "Warding Quarterstaff" "Winged Spear" "Wrapped Quarterstaff"
+	BaseType == "Aberrant Sledge" "Abyss Tablet" "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Ashbark Talisman" "Assassin Garb" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Burnished Gauntlets" "Chain Tiara" "Champion Cuirass" "Cinched Boots" "Cleric Vestments" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Desolate Crossbow" "Diamond" "Embroidered Gloves" "Emerald" "Engraved Bracers" "Explorer Armour" "Exquisite Vest" "Fanatic Bow" "Feathered Sandals" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Fire Quiver" "Full Plate" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Gold Circlet" "Golden Charm" "Grand Spear" "Heartwood Shortbow" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hooded Mask" "Hunting Shoes" "Incense Relic" "Intricate Crest Shield" "Iron Greaves" "Ironclad Vestments" "Irradiated Tablet" "Kalguuran Cuffs" "Lattice Sandals" "Loaded Belt" "Magus Tiara" "Morning Star" "Moulded Mitts" "Omen Crest Shield" "Ornate Belt" "Ornate Gauntlets" "Perching Staff" "Permafrost Staff" "Plate Gauntlets" "Primal Markings" "Primed Quiver" "Primordial Blade" "Pronged Spear" "Rampart Tower Shield" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Ring" "Ritual Tablet" "Riveted Mitts" "Rough Greaves" "Ruby" "Runic Fork" "Sacred Focus" "Sapphire" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Secured Leggings" "Shaman Mantle" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Smuggler Coat" "Spined Bracers" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Stone Greaves" "Strider Vest" "Temple Tablet" "Thawing Charm" "Time-Lost Diamond" "Timeless Jewel" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Unset Ring" "Utility Wraps" "Vase Relic" "Velvet Cap" "Veridical Chain" "Warding Quarterstaff" "Winged Spear" "Wrapped Quarterstaff"
 	SetFontSize 45
 	SetTextColor 125 255 89 255
 	SetBorderColor 125 255 89 255
@@ -711,7 +711,7 @@ Show # SSS daggers AL1-4 BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -725,7 +725,7 @@ Show # SSS daggers AL1-4 BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -739,7 +739,7 @@ Show # SSS daggers AL1-4 BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -753,7 +753,7 @@ Show # SSS daggers AL5-9 BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -767,7 +767,7 @@ Show # SSS daggers AL5-9 BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -781,7 +781,7 @@ Show # SSS daggers AL5-9 BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -833,7 +833,7 @@ Show # SSS daggers AL10-15 BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -847,7 +847,7 @@ Show # SSS daggers AL10-15 BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -861,7 +861,7 @@ Show # SSS daggers AL10-15 BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -913,7 +913,7 @@ Show # SSS daggers AL16-19 BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -927,7 +927,7 @@ Show # SSS daggers AL16-19 BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -941,7 +941,7 @@ Show # SSS daggers AL16-19 BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -993,7 +993,7 @@ Show # SSS daggers AL20-26 BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1007,7 +1007,7 @@ Show # SSS daggers AL20-26 BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1021,7 +1021,7 @@ Show # SSS daggers AL20-26 BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1073,7 +1073,7 @@ Show # SSS daggers AL27-32 BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1087,7 +1087,7 @@ Show # SSS daggers AL27-32 BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1101,7 +1101,7 @@ Show # SSS daggers AL27-32 BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1153,7 +1153,7 @@ Show # SSS daggers AL33-38 BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1167,7 +1167,7 @@ Show # SSS daggers AL33-38 BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1181,7 +1181,7 @@ Show # SSS daggers AL33-38 BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1233,7 +1233,7 @@ Show # SSS daggers AL39-44 BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1247,7 +1247,7 @@ Show # SSS daggers AL39-44 BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1261,7 +1261,7 @@ Show # SSS daggers AL39-44 BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1313,7 +1313,7 @@ Show # SSS daggers AL45-48 BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1327,7 +1327,7 @@ Show # SSS daggers AL45-48 BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1341,7 +1341,7 @@ Show # SSS daggers AL45-48 BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1393,7 +1393,7 @@ Show # SSS daggers AL49-53 BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1407,7 +1407,7 @@ Show # SSS daggers AL49-53 BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1421,7 +1421,7 @@ Show # SSS daggers AL49-53 BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1473,7 +1473,7 @@ Show # SSS daggers AL54-57 BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1487,7 +1487,7 @@ Show # SSS daggers AL54-57 BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1501,7 +1501,7 @@ Show # SSS daggers AL54-57 BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1553,7 +1553,7 @@ Show # SSS daggers AL58-66 BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1567,7 +1567,7 @@ Show # SSS daggers AL58-66 BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1581,7 +1581,7 @@ Show # SSS daggers AL58-66 BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1633,7 +1633,7 @@ Show # SSS daggers AL67-76 BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1647,7 +1647,7 @@ Show # SSS daggers AL67-76 BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1661,7 +1661,7 @@ Show # SSS daggers AL67-76 BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1712,7 +1712,7 @@ Show # SSS daggers AL77+ BEST Normal
 	SetFontSize 44
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1725,7 +1725,7 @@ Show # SSS daggers AL77+ BEST Magic
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1738,7 +1738,7 @@ Show # SSS daggers AL77+ BEST Rare
 	SetFontSize 45
 	SetBorderColor 255 140 0 255
 	SetBackgroundColor 70 0 100 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 
@@ -1788,7 +1788,7 @@ Show # SSS body-evasion-es AL1-10 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -1802,7 +1802,7 @@ Show # SSS body-evasion-es AL1-10 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -1816,7 +1816,7 @@ Show # SSS body-evasion-es AL1-10 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -1830,7 +1830,7 @@ Show # SSS body-evasion-es AL11-15 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -1844,7 +1844,7 @@ Show # SSS body-evasion-es AL11-15 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -1858,7 +1858,7 @@ Show # SSS body-evasion-es AL11-15 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -1910,7 +1910,7 @@ Show # SSS body-evasion-es AL16-27 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -1924,7 +1924,7 @@ Show # SSS body-evasion-es AL16-27 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -1938,7 +1938,7 @@ Show # SSS body-evasion-es AL16-27 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -1990,7 +1990,7 @@ Show # SSS body-evasion-es AL28-32 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2004,7 +2004,7 @@ Show # SSS body-evasion-es AL28-32 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2018,7 +2018,7 @@ Show # SSS body-evasion-es AL28-32 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2070,7 +2070,7 @@ Show # SSS body-evasion-es AL33-38 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2084,7 +2084,7 @@ Show # SSS body-evasion-es AL33-38 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2098,7 +2098,7 @@ Show # SSS body-evasion-es AL33-38 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2150,7 +2150,7 @@ Show # SSS body-evasion-es AL39-44 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2164,7 +2164,7 @@ Show # SSS body-evasion-es AL39-44 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2178,7 +2178,7 @@ Show # SSS body-evasion-es AL39-44 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2230,7 +2230,7 @@ Show # SSS body-evasion-es AL45-47 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2244,7 +2244,7 @@ Show # SSS body-evasion-es AL45-47 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2258,7 +2258,7 @@ Show # SSS body-evasion-es AL45-47 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2310,7 +2310,7 @@ Show # SSS body-evasion-es AL48-50 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2324,7 +2324,7 @@ Show # SSS body-evasion-es AL48-50 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2338,7 +2338,7 @@ Show # SSS body-evasion-es AL48-50 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2390,7 +2390,7 @@ Show # SSS body-evasion-es AL51-53 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2404,7 +2404,7 @@ Show # SSS body-evasion-es AL51-53 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2418,7 +2418,7 @@ Show # SSS body-evasion-es AL51-53 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2470,7 +2470,7 @@ Show # SSS body-evasion-es AL54-57 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2484,7 +2484,7 @@ Show # SSS body-evasion-es AL54-57 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2498,7 +2498,7 @@ Show # SSS body-evasion-es AL54-57 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2550,7 +2550,7 @@ Show # SSS body-evasion-es AL58-60 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2564,7 +2564,7 @@ Show # SSS body-evasion-es AL58-60 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2578,7 +2578,7 @@ Show # SSS body-evasion-es AL58-60 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2630,7 +2630,7 @@ Show # SSS body-evasion-es AL61-64 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2644,7 +2644,7 @@ Show # SSS body-evasion-es AL61-64 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2658,7 +2658,7 @@ Show # SSS body-evasion-es AL61-64 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2710,7 +2710,7 @@ Show # SSS body-evasion-es AL65-66 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2724,7 +2724,7 @@ Show # SSS body-evasion-es AL65-66 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2738,7 +2738,7 @@ Show # SSS body-evasion-es AL65-66 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2790,7 +2790,7 @@ Show # SSS body-evasion-es AL67-69 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2804,7 +2804,7 @@ Show # SSS body-evasion-es AL67-69 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2818,7 +2818,7 @@ Show # SSS body-evasion-es AL67-69 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2832,7 +2832,7 @@ Show # SSS body-evasion-es AL70-72 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2846,7 +2846,7 @@ Show # SSS body-evasion-es AL70-72 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2860,7 +2860,7 @@ Show # SSS body-evasion-es AL70-72 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2911,7 +2911,7 @@ Show # SSS body-evasion-es AL73+ BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2924,7 +2924,7 @@ Show # SSS body-evasion-es AL73+ BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2937,7 +2937,7 @@ Show # SSS body-evasion-es AL73+ BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -2987,7 +2987,7 @@ Show # SSS helmet-evasion-es AL5-9 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3001,7 +3001,7 @@ Show # SSS helmet-evasion-es AL5-9 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3015,7 +3015,7 @@ Show # SSS helmet-evasion-es AL5-9 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3029,7 +3029,7 @@ Show # SSS helmet-evasion-es AL10-15 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3043,7 +3043,7 @@ Show # SSS helmet-evasion-es AL10-15 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3057,7 +3057,7 @@ Show # SSS helmet-evasion-es AL10-15 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3109,7 +3109,7 @@ Show # SSS helmet-evasion-es AL16-27 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3123,7 +3123,7 @@ Show # SSS helmet-evasion-es AL16-27 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3137,7 +3137,7 @@ Show # SSS helmet-evasion-es AL16-27 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3189,7 +3189,7 @@ Show # SSS helmet-evasion-es AL28-32 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3203,7 +3203,7 @@ Show # SSS helmet-evasion-es AL28-32 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3217,7 +3217,7 @@ Show # SSS helmet-evasion-es AL28-32 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3269,7 +3269,7 @@ Show # SSS helmet-evasion-es AL33-44 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3283,7 +3283,7 @@ Show # SSS helmet-evasion-es AL33-44 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3297,7 +3297,7 @@ Show # SSS helmet-evasion-es AL33-44 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3349,7 +3349,7 @@ Show # SSS helmet-evasion-es AL45-47 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3363,7 +3363,7 @@ Show # SSS helmet-evasion-es AL45-47 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3377,7 +3377,7 @@ Show # SSS helmet-evasion-es AL45-47 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3391,7 +3391,7 @@ Show # SSS helmet-evasion-es AL48-50 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3405,7 +3405,7 @@ Show # SSS helmet-evasion-es AL48-50 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3419,7 +3419,7 @@ Show # SSS helmet-evasion-es AL48-50 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3471,7 +3471,7 @@ Show # SSS helmet-evasion-es AL51-53 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3485,7 +3485,7 @@ Show # SSS helmet-evasion-es AL51-53 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3499,7 +3499,7 @@ Show # SSS helmet-evasion-es AL51-53 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3551,7 +3551,7 @@ Show # SSS helmet-evasion-es AL54-60 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3565,7 +3565,7 @@ Show # SSS helmet-evasion-es AL54-60 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3579,7 +3579,7 @@ Show # SSS helmet-evasion-es AL54-60 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3631,7 +3631,7 @@ Show # SSS helmet-evasion-es AL61-64 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3645,7 +3645,7 @@ Show # SSS helmet-evasion-es AL61-64 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3659,7 +3659,7 @@ Show # SSS helmet-evasion-es AL61-64 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3711,7 +3711,7 @@ Show # SSS helmet-evasion-es AL65-69 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3725,7 +3725,7 @@ Show # SSS helmet-evasion-es AL65-69 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3739,7 +3739,7 @@ Show # SSS helmet-evasion-es AL65-69 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3791,7 +3791,7 @@ Show # SSS helmet-evasion-es AL70-74 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3805,7 +3805,7 @@ Show # SSS helmet-evasion-es AL70-74 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3819,7 +3819,7 @@ Show # SSS helmet-evasion-es AL70-74 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3871,7 +3871,7 @@ Show # SSS helmet-evasion-es AL75-79 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3885,7 +3885,7 @@ Show # SSS helmet-evasion-es AL75-79 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3899,7 +3899,7 @@ Show # SSS helmet-evasion-es AL75-79 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3950,7 +3950,7 @@ Show # SSS helmet-evasion-es AL80+ BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3963,7 +3963,7 @@ Show # SSS helmet-evasion-es AL80+ BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -3976,7 +3976,7 @@ Show # SSS helmet-evasion-es AL80+ BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4026,7 +4026,7 @@ Show # SSS gloves-evasion-es AL4-15 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4040,7 +4040,7 @@ Show # SSS gloves-evasion-es AL4-15 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4054,7 +4054,7 @@ Show # SSS gloves-evasion-es AL4-15 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4068,7 +4068,7 @@ Show # SSS gloves-evasion-es AL16-32 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4082,7 +4082,7 @@ Show # SSS gloves-evasion-es AL16-32 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4096,7 +4096,7 @@ Show # SSS gloves-evasion-es AL16-32 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4148,7 +4148,7 @@ Show # SSS gloves-evasion-es AL33-44 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4162,7 +4162,7 @@ Show # SSS gloves-evasion-es AL33-44 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4176,7 +4176,7 @@ Show # SSS gloves-evasion-es AL33-44 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4228,7 +4228,7 @@ Show # SSS gloves-evasion-es AL45-50 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4242,7 +4242,7 @@ Show # SSS gloves-evasion-es AL45-50 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4256,7 +4256,7 @@ Show # SSS gloves-evasion-es AL45-50 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4270,7 +4270,7 @@ Show # SSS gloves-evasion-es AL51-53 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4284,7 +4284,7 @@ Show # SSS gloves-evasion-es AL51-53 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4298,7 +4298,7 @@ Show # SSS gloves-evasion-es AL51-53 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4350,7 +4350,7 @@ Show # SSS gloves-evasion-es AL54-60 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4364,7 +4364,7 @@ Show # SSS gloves-evasion-es AL54-60 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4378,7 +4378,7 @@ Show # SSS gloves-evasion-es AL54-60 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4430,7 +4430,7 @@ Show # SSS gloves-evasion-es AL61-64 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4444,7 +4444,7 @@ Show # SSS gloves-evasion-es AL61-64 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4458,7 +4458,7 @@ Show # SSS gloves-evasion-es AL61-64 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4510,7 +4510,7 @@ Show # SSS gloves-evasion-es AL65-69 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4524,7 +4524,7 @@ Show # SSS gloves-evasion-es AL65-69 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4538,7 +4538,7 @@ Show # SSS gloves-evasion-es AL65-69 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4590,7 +4590,7 @@ Show # SSS gloves-evasion-es AL70-74 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4604,7 +4604,7 @@ Show # SSS gloves-evasion-es AL70-74 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4618,7 +4618,7 @@ Show # SSS gloves-evasion-es AL70-74 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4670,7 +4670,7 @@ Show # SSS gloves-evasion-es AL75-79 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4684,7 +4684,7 @@ Show # SSS gloves-evasion-es AL75-79 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4698,7 +4698,7 @@ Show # SSS gloves-evasion-es AL75-79 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4749,7 +4749,7 @@ Show # SSS gloves-evasion-es AL80+ BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4762,7 +4762,7 @@ Show # SSS gloves-evasion-es AL80+ BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4775,7 +4775,7 @@ Show # SSS gloves-evasion-es AL80+ BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4790,7 +4790,7 @@ Show # SSS boots-evasion-es AL5-15 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4804,7 +4804,7 @@ Show # SSS boots-evasion-es AL5-15 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4818,7 +4818,7 @@ Show # SSS boots-evasion-es AL5-15 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4832,7 +4832,7 @@ Show # SSS boots-evasion-es AL16-32 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4846,7 +4846,7 @@ Show # SSS boots-evasion-es AL16-32 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4860,7 +4860,7 @@ Show # SSS boots-evasion-es AL16-32 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4912,7 +4912,7 @@ Show # SSS boots-evasion-es AL33-44 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4926,7 +4926,7 @@ Show # SSS boots-evasion-es AL33-44 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4940,7 +4940,7 @@ Show # SSS boots-evasion-es AL33-44 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -4992,7 +4992,7 @@ Show # SSS boots-evasion-es AL45-50 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5006,7 +5006,7 @@ Show # SSS boots-evasion-es AL45-50 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5020,7 +5020,7 @@ Show # SSS boots-evasion-es AL45-50 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5034,7 +5034,7 @@ Show # SSS boots-evasion-es AL51-53 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5048,7 +5048,7 @@ Show # SSS boots-evasion-es AL51-53 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5062,7 +5062,7 @@ Show # SSS boots-evasion-es AL51-53 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5114,7 +5114,7 @@ Show # SSS boots-evasion-es AL54-60 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5128,7 +5128,7 @@ Show # SSS boots-evasion-es AL54-60 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5142,7 +5142,7 @@ Show # SSS boots-evasion-es AL54-60 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5194,7 +5194,7 @@ Show # SSS boots-evasion-es AL61-64 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5208,7 +5208,7 @@ Show # SSS boots-evasion-es AL61-64 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5222,7 +5222,7 @@ Show # SSS boots-evasion-es AL61-64 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5274,7 +5274,7 @@ Show # SSS boots-evasion-es AL65-69 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5288,7 +5288,7 @@ Show # SSS boots-evasion-es AL65-69 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5302,7 +5302,7 @@ Show # SSS boots-evasion-es AL65-69 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5354,7 +5354,7 @@ Show # SSS boots-evasion-es AL70-74 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5368,7 +5368,7 @@ Show # SSS boots-evasion-es AL70-74 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5382,7 +5382,7 @@ Show # SSS boots-evasion-es AL70-74 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5434,7 +5434,7 @@ Show # SSS boots-evasion-es AL75-79 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5448,7 +5448,7 @@ Show # SSS boots-evasion-es AL75-79 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5462,7 +5462,7 @@ Show # SSS boots-evasion-es AL75-79 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5513,7 +5513,7 @@ Show # SSS boots-evasion-es AL80+ BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5526,7 +5526,7 @@ Show # SSS boots-evasion-es AL80+ BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5539,7 +5539,7 @@ Show # SSS boots-evasion-es AL80+ BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5589,7 +5589,7 @@ Show # SSS body-es AL1-4 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5603,7 +5603,7 @@ Show # SSS body-es AL1-4 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5617,7 +5617,7 @@ Show # SSS body-es AL1-4 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5631,7 +5631,7 @@ Show # SSS body-es AL5-10 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5645,7 +5645,7 @@ Show # SSS body-es AL5-10 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5659,7 +5659,7 @@ Show # SSS body-es AL5-10 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5711,7 +5711,7 @@ Show # SSS body-es AL11-15 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5725,7 +5725,7 @@ Show # SSS body-es AL11-15 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5739,7 +5739,7 @@ Show # SSS body-es AL11-15 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5791,7 +5791,7 @@ Show # SSS body-es AL16-21 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5805,7 +5805,7 @@ Show # SSS body-es AL16-21 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5819,7 +5819,7 @@ Show # SSS body-es AL16-21 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5871,7 +5871,7 @@ Show # SSS body-es AL22-27 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5885,7 +5885,7 @@ Show # SSS body-es AL22-27 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5899,7 +5899,7 @@ Show # SSS body-es AL22-27 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5951,7 +5951,7 @@ Show # SSS body-es AL28-32 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5965,7 +5965,7 @@ Show # SSS body-es AL28-32 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -5979,7 +5979,7 @@ Show # SSS body-es AL28-32 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6031,7 +6031,7 @@ Show # SSS body-es AL33-39 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6045,7 +6045,7 @@ Show # SSS body-es AL33-39 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6059,7 +6059,7 @@ Show # SSS body-es AL33-39 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6111,7 +6111,7 @@ Show # SSS body-es AL40-44 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6125,7 +6125,7 @@ Show # SSS body-es AL40-44 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6139,7 +6139,7 @@ Show # SSS body-es AL40-44 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6191,7 +6191,7 @@ Show # SSS body-es AL45-47 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6205,7 +6205,7 @@ Show # SSS body-es AL45-47 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6219,7 +6219,7 @@ Show # SSS body-es AL45-47 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6233,7 +6233,7 @@ Show # SSS body-es AL48-48 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6247,7 +6247,7 @@ Show # SSS body-es AL48-48 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6261,7 +6261,7 @@ Show # SSS body-es AL48-48 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6313,7 +6313,7 @@ Show # SSS body-es AL49-50 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6327,7 +6327,7 @@ Show # SSS body-es AL49-50 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6341,7 +6341,7 @@ Show # SSS body-es AL49-50 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6393,7 +6393,7 @@ Show # SSS body-es AL51-53 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6407,7 +6407,7 @@ Show # SSS body-es AL51-53 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6421,7 +6421,7 @@ Show # SSS body-es AL51-53 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6473,7 +6473,7 @@ Show # SSS body-es AL54-57 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6487,7 +6487,7 @@ Show # SSS body-es AL54-57 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6501,7 +6501,7 @@ Show # SSS body-es AL54-57 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6553,7 +6553,7 @@ Show # SSS body-es AL58-60 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6567,7 +6567,7 @@ Show # SSS body-es AL58-60 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6581,7 +6581,7 @@ Show # SSS body-es AL58-60 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6633,7 +6633,7 @@ Show # SSS body-es AL61-64 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6647,7 +6647,7 @@ Show # SSS body-es AL61-64 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6661,7 +6661,7 @@ Show # SSS body-es AL61-64 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6713,7 +6713,7 @@ Show # SSS body-es AL65-66 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6727,7 +6727,7 @@ Show # SSS body-es AL65-66 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6741,7 +6741,7 @@ Show # SSS body-es AL65-66 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6793,7 +6793,7 @@ Show # SSS body-es AL67-69 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6807,7 +6807,7 @@ Show # SSS body-es AL67-69 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6821,7 +6821,7 @@ Show # SSS body-es AL67-69 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6873,7 +6873,7 @@ Show # SSS body-es AL70-74 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6887,7 +6887,7 @@ Show # SSS body-es AL70-74 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6901,7 +6901,7 @@ Show # SSS body-es AL70-74 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6953,7 +6953,7 @@ Show # SSS body-es AL75-79 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6967,7 +6967,7 @@ Show # SSS body-es AL75-79 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -6981,7 +6981,7 @@ Show # SSS body-es AL75-79 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7032,7 +7032,7 @@ Show # SSS body-es AL80+ BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7045,7 +7045,7 @@ Show # SSS body-es AL80+ BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7058,7 +7058,7 @@ Show # SSS body-es AL80+ BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7108,7 +7108,7 @@ Show # SSS helmet-es AL1-9 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7122,7 +7122,7 @@ Show # SSS helmet-es AL1-9 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7136,7 +7136,7 @@ Show # SSS helmet-es AL1-9 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7150,7 +7150,7 @@ Show # SSS helmet-es AL10-15 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7164,7 +7164,7 @@ Show # SSS helmet-es AL10-15 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7178,7 +7178,7 @@ Show # SSS helmet-es AL10-15 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7230,7 +7230,7 @@ Show # SSS helmet-es AL16-25 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7244,7 +7244,7 @@ Show # SSS helmet-es AL16-25 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7258,7 +7258,7 @@ Show # SSS helmet-es AL16-25 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7310,7 +7310,7 @@ Show # SSS helmet-es AL26-32 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7324,7 +7324,7 @@ Show # SSS helmet-es AL26-32 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7338,7 +7338,7 @@ Show # SSS helmet-es AL26-32 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7390,7 +7390,7 @@ Show # SSS helmet-es AL33-39 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7404,7 +7404,7 @@ Show # SSS helmet-es AL33-39 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7418,7 +7418,7 @@ Show # SSS helmet-es AL33-39 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7470,7 +7470,7 @@ Show # SSS helmet-es AL40-44 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7484,7 +7484,7 @@ Show # SSS helmet-es AL40-44 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7498,7 +7498,7 @@ Show # SSS helmet-es AL40-44 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7550,7 +7550,7 @@ Show # SSS helmet-es AL45-47 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7564,7 +7564,7 @@ Show # SSS helmet-es AL45-47 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7578,7 +7578,7 @@ Show # SSS helmet-es AL45-47 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7592,7 +7592,7 @@ Show # SSS helmet-es AL48-49 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7606,7 +7606,7 @@ Show # SSS helmet-es AL48-49 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7620,7 +7620,7 @@ Show # SSS helmet-es AL48-49 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7672,7 +7672,7 @@ Show # SSS helmet-es AL50-50 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7686,7 +7686,7 @@ Show # SSS helmet-es AL50-50 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7700,7 +7700,7 @@ Show # SSS helmet-es AL50-50 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7752,7 +7752,7 @@ Show # SSS helmet-es AL51-53 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7766,7 +7766,7 @@ Show # SSS helmet-es AL51-53 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7780,7 +7780,7 @@ Show # SSS helmet-es AL51-53 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7832,7 +7832,7 @@ Show # SSS helmet-es AL54-58 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7846,7 +7846,7 @@ Show # SSS helmet-es AL54-58 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7860,7 +7860,7 @@ Show # SSS helmet-es AL54-58 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7912,7 +7912,7 @@ Show # SSS helmet-es AL59-60 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7926,7 +7926,7 @@ Show # SSS helmet-es AL59-60 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7940,7 +7940,7 @@ Show # SSS helmet-es AL59-60 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -7992,7 +7992,7 @@ Show # SSS helmet-es AL61-64 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8006,7 +8006,7 @@ Show # SSS helmet-es AL61-64 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8020,7 +8020,7 @@ Show # SSS helmet-es AL61-64 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8072,7 +8072,7 @@ Show # SSS helmet-es AL65-69 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8086,7 +8086,7 @@ Show # SSS helmet-es AL65-69 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8100,7 +8100,7 @@ Show # SSS helmet-es AL65-69 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8152,7 +8152,7 @@ Show # SSS helmet-es AL70-74 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8166,7 +8166,7 @@ Show # SSS helmet-es AL70-74 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8180,7 +8180,7 @@ Show # SSS helmet-es AL70-74 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8232,7 +8232,7 @@ Show # SSS helmet-es AL75-79 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8246,7 +8246,7 @@ Show # SSS helmet-es AL75-79 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8260,7 +8260,7 @@ Show # SSS helmet-es AL75-79 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8311,7 +8311,7 @@ Show # SSS helmet-es AL80+ BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8324,7 +8324,7 @@ Show # SSS helmet-es AL80+ BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8337,7 +8337,7 @@ Show # SSS helmet-es AL80+ BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8387,7 +8387,7 @@ Show # SSS gloves-es AL1-11 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8401,7 +8401,7 @@ Show # SSS gloves-es AL1-11 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8415,7 +8415,7 @@ Show # SSS gloves-es AL1-11 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8429,7 +8429,7 @@ Show # SSS gloves-es AL12-15 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8443,7 +8443,7 @@ Show # SSS gloves-es AL12-15 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8457,7 +8457,7 @@ Show # SSS gloves-es AL12-15 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8509,7 +8509,7 @@ Show # SSS gloves-es AL16-25 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8523,7 +8523,7 @@ Show # SSS gloves-es AL16-25 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8537,7 +8537,7 @@ Show # SSS gloves-es AL16-25 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8589,7 +8589,7 @@ Show # SSS gloves-es AL26-32 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8603,7 +8603,7 @@ Show # SSS gloves-es AL26-32 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8617,7 +8617,7 @@ Show # SSS gloves-es AL26-32 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8669,7 +8669,7 @@ Show # SSS gloves-es AL33-44 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8683,7 +8683,7 @@ Show # SSS gloves-es AL33-44 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8697,7 +8697,7 @@ Show # SSS gloves-es AL33-44 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8749,7 +8749,7 @@ Show # SSS gloves-es AL45-50 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8763,7 +8763,7 @@ Show # SSS gloves-es AL45-50 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8777,7 +8777,7 @@ Show # SSS gloves-es AL45-50 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8791,7 +8791,7 @@ Show # SSS gloves-es AL51-53 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8805,7 +8805,7 @@ Show # SSS gloves-es AL51-53 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8819,7 +8819,7 @@ Show # SSS gloves-es AL51-53 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8871,7 +8871,7 @@ Show # SSS gloves-es AL54-60 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8885,7 +8885,7 @@ Show # SSS gloves-es AL54-60 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8899,7 +8899,7 @@ Show # SSS gloves-es AL54-60 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8951,7 +8951,7 @@ Show # SSS gloves-es AL61-64 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8965,7 +8965,7 @@ Show # SSS gloves-es AL61-64 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -8979,7 +8979,7 @@ Show # SSS gloves-es AL61-64 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9031,7 +9031,7 @@ Show # SSS gloves-es AL65-69 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9045,7 +9045,7 @@ Show # SSS gloves-es AL65-69 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9059,7 +9059,7 @@ Show # SSS gloves-es AL65-69 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9111,7 +9111,7 @@ Show # SSS gloves-es AL70-74 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9125,7 +9125,7 @@ Show # SSS gloves-es AL70-74 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9139,7 +9139,7 @@ Show # SSS gloves-es AL70-74 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9191,7 +9191,7 @@ Show # SSS gloves-es AL75-79 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9205,7 +9205,7 @@ Show # SSS gloves-es AL75-79 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9219,7 +9219,7 @@ Show # SSS gloves-es AL75-79 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9270,7 +9270,7 @@ Show # SSS gloves-es AL80+ BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9283,7 +9283,7 @@ Show # SSS gloves-es AL80+ BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9296,7 +9296,7 @@ Show # SSS gloves-es AL80+ BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9346,7 +9346,7 @@ Show # SSS boots-es AL1-10 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9360,7 +9360,7 @@ Show # SSS boots-es AL1-10 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9374,7 +9374,7 @@ Show # SSS boots-es AL1-10 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9388,7 +9388,7 @@ Show # SSS boots-es AL11-15 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9402,7 +9402,7 @@ Show # SSS boots-es AL11-15 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9416,7 +9416,7 @@ Show # SSS boots-es AL11-15 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9468,7 +9468,7 @@ Show # SSS boots-es AL16-26 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9482,7 +9482,7 @@ Show # SSS boots-es AL16-26 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9496,7 +9496,7 @@ Show # SSS boots-es AL16-26 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9548,7 +9548,7 @@ Show # SSS boots-es AL27-32 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9562,7 +9562,7 @@ Show # SSS boots-es AL27-32 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9576,7 +9576,7 @@ Show # SSS boots-es AL27-32 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9628,7 +9628,7 @@ Show # SSS boots-es AL33-44 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9642,7 +9642,7 @@ Show # SSS boots-es AL33-44 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9656,7 +9656,7 @@ Show # SSS boots-es AL33-44 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9708,7 +9708,7 @@ Show # SSS boots-es AL45-50 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9722,7 +9722,7 @@ Show # SSS boots-es AL45-50 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9736,7 +9736,7 @@ Show # SSS boots-es AL45-50 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9750,7 +9750,7 @@ Show # SSS boots-es AL51-53 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9764,7 +9764,7 @@ Show # SSS boots-es AL51-53 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9778,7 +9778,7 @@ Show # SSS boots-es AL51-53 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9830,7 +9830,7 @@ Show # SSS boots-es AL54-60 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9844,7 +9844,7 @@ Show # SSS boots-es AL54-60 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9858,7 +9858,7 @@ Show # SSS boots-es AL54-60 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9910,7 +9910,7 @@ Show # SSS boots-es AL61-64 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9924,7 +9924,7 @@ Show # SSS boots-es AL61-64 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9938,7 +9938,7 @@ Show # SSS boots-es AL61-64 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -9990,7 +9990,7 @@ Show # SSS boots-es AL65-69 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -10004,7 +10004,7 @@ Show # SSS boots-es AL65-69 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -10018,7 +10018,7 @@ Show # SSS boots-es AL65-69 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -10070,7 +10070,7 @@ Show # SSS boots-es AL70-74 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -10084,7 +10084,7 @@ Show # SSS boots-es AL70-74 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -10098,7 +10098,7 @@ Show # SSS boots-es AL70-74 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -10150,7 +10150,7 @@ Show # SSS boots-es AL75-79 BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -10164,7 +10164,7 @@ Show # SSS boots-es AL75-79 BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -10178,7 +10178,7 @@ Show # SSS boots-es AL75-79 BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -10229,7 +10229,7 @@ Show # SSS boots-es AL80+ BEST Normal
 	SetFontSize 44
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 225
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -10242,7 +10242,7 @@ Show # SSS boots-es AL80+ BEST Magic
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -10255,7 +10255,7 @@ Show # SSS boots-es AL80+ BEST Rare
 	SetFontSize 45
 	SetBorderColor 0 220 255 255
 	SetBackgroundColor 0 45 90 255
-	PlayAlertSound 6 300
+	PlayAlertSound 2 300
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
@@ -12153,7 +12153,7 @@ Show # %D4 $type->sockets->general $tier->socketleveling2 !currency_supply2
 
 Show # $type->sockets->general $tier->s !apex_stier
 	Class == "Augment"
-	BaseType == "Aldur's Legacy" "Astrid's Creativity" "Atziri's Soul Core of Devotion" "Atziri's Soul Core of Vitality" "Cadigan's Epiphany" "Carved Cunning" "Carved Majesty" "Emergent Possibility" "Guatelitzi's Thesis" "Hedgewitch Assandra's Rune of Wisdom" "Jiquani's Soul Core of Severing" "Jiquani's Thesis" "Kolr's Hunt" "Kurgal's Gaze" "Opiloti's Soul Core of Assault" "Perfect Adept Rune" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Stone Rune" "Quipolatl's Thesis" "Raven-Touched Shard" "Serle's Triumph" "Tecrod's Gaze"
+	BaseType == "Aldur's Legacy" "Atziri's Soul Core of Devotion" "Atziri's Soul Core of Vitality" "Cadigan's Epiphany" "Carved Cunning" "Carved Majesty" "Emergent Possibility" "Farrul's Rune of the Chase" "Guatelitzi's Thesis" "Hedgewitch Assandra's Rune of Wisdom" "Jiquani's Soul Core of Severing" "Jiquani's Thesis" "Kolr's Hunt" "Kurgal's Gaze" "Opiloti's Soul Core of Assault" "Perfect Adept Rune" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Stone Rune" "Quipolatl's Thesis" "Raven-Touched Shard" "Serle's Triumph" "Tecrod's Gaze"
 	SetFontSize 45
 	SetTextColor 255 0 0 255
 	SetBorderColor 255 0 0 255
@@ -12164,7 +12164,7 @@ Show # $type->sockets->general $tier->s !apex_stier
 
 Show # %H8 $type->sockets->general $tier->a !currency_a
 	Class == "Augment"
-	BaseType == "Amanamu's Gaze" "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Inoculation" "Breath of Aldur" "Carved Mischief" "Carved Tenacity" "Citaqualotl's Thesis" "Countess Seske's Rune of Archery" "Emergent Instinct" "Emergent Vigour" "Farrul's Rune of the Chase" "Fox Idol" "Greater Rune of Alacrity" "Greater Rune of Leadership" "Greater Rune of Tithing" "Guatelitzi's Soul Core of Endurance" "Idol of Eeshta" "Idol of Eramir" "Idol of Sirrius" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Automation" "Jiquani's Soul Core of Malediction" "Jiquani's Soul Core of Munitions" "Jiquani's Soul Core of Quaking" "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Rallying" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Snares" "Jiquani's Soul Core of Squalls" "Jiquani's Soul Core of Targeting" "Jiquani's Soul Core of Thundering" "Katla's Gloom" "Masterwork Rune" "Medved's Tending" "Perfect Body Rune" "Perfect Charging Rune" "Perfect Desert Rune" "Perfect Glacial Rune" "Perfect Inspiration Rune" "Perfect Iron Rune" "Perfect Resolve Rune" "Perfect Robust Rune" "Perfect Storm Rune" "Perfect Ward Rune" "Quipolatl's Soul Core of Flow" "Rabbit Idol" "Soul Core of Azcapa" "Soul Core of Citaqualotl" "Soul Core of Jiquani" "Soul Core of Quipolatl" "Soul Core of Ticaba" "Soul Core of Vizoma" "Soul Core of Zantipi" "Stag Idol" "Thane Girt's Rune of Wildness" "Tzamoto's Soul Core of Ferocity" "Uhtred's Sidereus" "Ulaman's Gaze" "Vorana's Carnage" "Xopec's Soul Core of Power"
+	BaseType == "Amanamu's Gaze" "Astrid's Creativity" "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Inoculation" "Betrayal of Aldur" "Breath of Aldur" "Carved Mischief" "Carved Tenacity" "Citaqualotl's Thesis" "Countess Seske's Rune of Archery" "Emergent Instinct" "Emergent Vigour" "Fox Idol" "Greater Rune of Alacrity" "Greater Rune of Leadership" "Greater Rune of Tithing" "Guatelitzi's Soul Core of Endurance" "Idol of Eramir" "Idol of Ralakesh" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Automation" "Jiquani's Soul Core of Malediction" "Jiquani's Soul Core of Munitions" "Jiquani's Soul Core of Quaking" "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Rallying" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Snares" "Jiquani's Soul Core of Squalls" "Jiquani's Soul Core of Targeting" "Jiquani's Soul Core of Thundering" "Katla's Gloom" "Masterwork Rune" "Medved's Tending" "Perfect Body Rune" "Perfect Charging Rune" "Perfect Desert Rune" "Perfect Glacial Rune" "Perfect Inspiration Rune" "Perfect Iron Rune" "Perfect Resolve Rune" "Perfect Robust Rune" "Perfect Storm Rune" "Perfect Ward Rune" "Quipolatl's Soul Core of Flow" "Rabbit Idol" "Soul Core of Jiquani" "Soul Core of Ticaba" "Soul Core of Vizoma" "Stag Idol" "Tzamoto's Soul Core of Ferocity" "Uhtred's Sidereus" "Ulaman's Gaze" "Vorana's Carnage" "Xopec's Soul Core of Power"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
@@ -12175,7 +12175,7 @@ Show # %H8 $type->sockets->general $tier->a !currency_a
 
 Show # %H7 $type->sockets->general $tier->b !currency_b
 	Class == "Augment"
-	BaseType == "Ancient Rune of Decay" "Ancient Rune of Detonation" "Ancient Rune of Dueling" "Ancient Rune of Splinters" "Ancient Rune of the Titan" "Atmohua's Soul Core of Retreat" "Bear Idol" "Betrayal of Aldur" "Boar Idol" "Cat Idol" "Cholotl's Soul Core of War" "Citaqualotl's Soul Core of Foulness" "Craiceann's Rune of Recovery" "Craiceann's Rune of Warding" "Emergent Protection" "Estazunti's Soul Core of Convalescence" "Fenumus' Rune of Spinning" "Greater Rune of Nobility" "Greater Ward Rune" "Hawk Idol" "Hayoxi's Soul Core of Heatproofing" "Idol of Grold" "Idol of Oak" "Idol of Ralakesh" "Idol of the Martyr" "Idol of Thruldana" "Ire of Aldur" "Lady Hestra's Rune of Winter" "Owl Idol" "Ox Idol" "Panther Idol" "Passion of Aldur" "Primate Idol" "Rune of Liberation" "Rune of the Prism" "Rune of Vitality" "Saqawal's Rune of Memory" "Saqawal's Rune of the Sky" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Tacati" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Xopec" "Soul Core of Zalatl" "Stoat Idol" "Tacati's Soul Core of Affliction" "Thane Grannell's Rune of Mastery" "Thane Myrk's Rune of Summer" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower" "Thrud's Might" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Warding Rune of Armature" "Warding Rune of Bodyguards" "Warding Rune of Equinox" "Warding Rune of Heart" "Warding Rune of Nourishment" "Warding Rune of Reinforcement" "Wolf Idol" "Xipocado's Soul Core of Dominion" "Zalatl's Soul Core of Insulation"
+	BaseType == "Ancient Rune of Decay" "Ancient Rune of Detonation" "Ancient Rune of Dueling" "Ancient Rune of Splinters" "Ancient Rune of the Horde" "Ancient Rune of the Titan" "Atmohua's Soul Core of Retreat" "Cholotl's Soul Core of War" "Citaqualotl's Soul Core of Foulness" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Warding" "Emergent Protection" "Estazunti's Soul Core of Convalescence" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Spinning" "Greater Rune of Nobility" "Hawk Idol" "Hayoxi's Soul Core of Heatproofing" "Idol of Eeshta" "Idol of Maxarius" "Idol of Oak" "Idol of Sirrius" "Idol of the Martyr" "Idol of Thruldana" "Ire of Aldur" "Lady Hestra's Rune of Winter" "Panther Idol" "Passion of Aldur" "Primate Idol" "Rune of Liberation" "Rune of the Prism" "Rune of Vitality" "Saqawal's Rune of Erosion" "Saqawal's Rune of the Sky" "Soul Core of Atmohua" "Soul Core of Azcapa" "Soul Core of Cholotl" "Soul Core of Citaqualotl" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Quipolatl" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Xopec" "Soul Core of Zalatl" "Soul Core of Zantipi" "Tacati's Soul Core of Affliction" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "Thane Myrk's Rune of Summer" "The Greatwolf's Rune of Willpower" "Thrud's Might" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Warding Rune of Armature" "Warding Rune of Bodyguards" "Warding Rune of Equinox" "Warding Rune of Reinforcement" "Wolf Idol" "Xipocado's Soul Core of Dominion" "Zalatl's Soul Core of Insulation"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -12186,7 +12186,7 @@ Show # %H7 $type->sockets->general $tier->b !currency_b
 
 Show # %H6 $type->sockets->general $tier->c !currency_c
 	Class == "Augment"
-	BaseType == "Ancient Rune of Discovery" "Ancient Rune of the Horde" "Ancient Rune of Witchcraft" "Courtesan Mannan's Rune of Cruelty" "Farrul's Rune of Grace" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Idol of Alira" "Idol of Egrin" "Idol of Greust" "Idol of Kraityn" "Idol of Maxarius" "Idol of Silk" "Idol of the Pharisee" "Idol of the Sycophant" "Idol of Yeena" "Rune of Accumulation" "Rune of Culmination" "Rune of Foundations" "Rune of Renown" "Rune of the Blossom" "Saqawal's Rune of Erosion" "Snake Idol" "Thane Leld's Rune of Spring" "Warding Rune of Glancing" "Warding Rune of Obsession" "Warding Rune of Stability"
+	BaseType == "Ancient Rune of Discovery" "Bear Idol" "Boar Idol" "Cat Idol" "Craiceann's Rune of Recovery" "Farrul's Rune of Grace" "Fenumus' Rune of Draining" "Greater Ward Rune" "Idol of Egrin" "Idol of Greust" "Idol of Grold" "Idol of Kraityn" "Idol of Silk" "Idol of the Pharisee" "Idol of the Sycophant" "Idol of Yeena" "Owl Idol" "Ox Idol" "Rune of Accumulation" "Rune of Culmination" "Rune of Foundations" "Rune of Renown" "Rune of the Blossom" "Saqawal's Rune of Memory" "Snake Idol" "Soul Core of Tacati" "Stoat Idol" "Thane Leld's Rune of Spring" "The Greatwolf's Rune of Claws" "Warding Rune of Glancing" "Warding Rune of Heart" "Warding Rune of Obsession" "Warding Rune of Stability"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -12197,7 +12197,7 @@ Show # %H6 $type->sockets->general $tier->c !currency_c
 
 Show # %H5 $type->sockets->general $tier->d !currency_d
 	Class == "Augment"
-	BaseType == "Ancient Rune of Animosity" "Ancient Rune of Control" "Ancient Rune of Prowess" "Ancient Rune of Retaliation" "Ancient Rune of Shattering" "Greater Adept Rune" "Greater Charging Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Iron Rune" "Greater Resolve Rune" "Greater Robust Rune" "Greater Storm Rune" "Rune of Confrontation" "Rune of Consistency" "Rune of Reach" "Rune of the Hunt" "Rune of Vital Flame" "Warding Rune of Annihilation" "Warding Rune of Courage" "Warding Rune of Desperation" "Warding Rune of Disintegration" "Warding Rune of Hollowing" "Warding Rune of Protection" "Warding Rune of Salvaging" "Warding Rune of Symbiosis"
+	BaseType == "Ancient Rune of Animosity" "Ancient Rune of Control" "Ancient Rune of Mechanism" "Ancient Rune of Prowess" "Ancient Rune of Retaliation" "Ancient Rune of Shattering" "Ancient Rune of Witchcraft" "Greater Adept Rune" "Greater Charging Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Iron Rune" "Greater Resolve Rune" "Greater Robust Rune" "Greater Storm Rune" "Idol of Alira" "Rune of Confrontation" "Rune of Consistency" "Rune of Reach" "Rune of the Hunt" "Rune of Vital Flame" "Warding Rune of Annihilation" "Warding Rune of Courage" "Warding Rune of Desperation" "Warding Rune of Disintegration" "Warding Rune of Hollowing" "Warding Rune of Nourishment" "Warding Rune of Protection" "Warding Rune of Salvaging" "Warding Rune of Symbiosis"
 	SetFontSize 40
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -12224,7 +12224,7 @@ Show # %H3 $type->sockets->general $tier->supplylow !currency_supply2
 
 Hide # $type->sockets->general $tier->exhide !utility_minimize
 	Class == "Augment"
-	BaseType == "Ancient Rune of Animosity" "Ancient Rune of Control" "Ancient Rune of Decay" "Ancient Rune of Detonation" "Ancient Rune of Discovery" "Ancient Rune of Dueling" "Ancient Rune of Prowess" "Ancient Rune of Retaliation" "Ancient Rune of Shattering" "Ancient Rune of Splinters" "Ancient Rune of the Horde" "Ancient Rune of the Titan" "Ancient Rune of Witchcraft" "Atmohua's Soul Core of Retreat" "Bear Idol" "Betrayal of Aldur" "Boar Idol" "Body Rune" "Cat Idol" "Cholotl's Soul Core of War" "Citaqualotl's Soul Core of Foulness" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Recovery" "Craiceann's Rune of Warding" "Emergent Protection" "Estazunti's Soul Core of Convalescence" "Farrul's Rune of Grace" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Greater Body Rune" "Greater Inspiration Rune" "Greater Mind Rune" "Greater Rebirth Rune" "Greater Rune of Nobility" "Greater Stone Rune" "Greater Ward Rune" "Hawk Idol" "Hayoxi's Soul Core of Heatproofing" "Idol of Alira" "Idol of Egrin" "Idol of Greust" "Idol of Grold" "Idol of Kraityn" "Idol of Maxarius" "Idol of Oak" "Idol of Ralakesh" "Idol of Silk" "Idol of the Martyr" "Idol of the Pharisee" "Idol of the Sycophant" "Idol of Thruldana" "Idol of Yeena" "Inspiration Rune" "Ire of Aldur" "Lady Hestra's Rune of Winter" "Lesser Body Rune" "Lesser Inspiration Rune" "Lesser Mind Rune" "Lesser Rebirth Rune" "Lesser Stone Rune" "Mind Rune" "Owl Idol" "Ox Idol" "Panther Idol" "Passion of Aldur" "Primate Idol" "Rebirth Rune" "Rune of Accumulation" "Rune of Confrontation" "Rune of Consistency" "Rune of Culmination" "Rune of Foundations" "Rune of Liberation" "Rune of Reach" "Rune of Renown" "Rune of the Blossom" "Rune of the Hunt" "Rune of the Prism" "Rune of Vital Flame" "Rune of Vitality" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "Saqawal's Rune of the Sky" "Snake Idol" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Tacati" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Xopec" "Soul Core of Zalatl" "Stoat Idol" "Stone Rune" "Tacati's Soul Core of Affliction" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower" "Thrud's Might" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Warding Rune of Annihilation" "Warding Rune of Armature" "Warding Rune of Bodyguards" "Warding Rune of Courage" "Warding Rune of Desperation" "Warding Rune of Disintegration" "Warding Rune of Equinox" "Warding Rune of Glancing" "Warding Rune of Heart" "Warding Rune of Hollowing" "Warding Rune of Nourishment" "Warding Rune of Obsession" "Warding Rune of Protection" "Warding Rune of Reinforcement" "Warding Rune of Salvaging" "Warding Rune of Stability" "Warding Rune of Symbiosis" "Wolf Idol" "Xipocado's Soul Core of Dominion" "Zalatl's Soul Core of Insulation"
+	BaseType == "Ancient Rune of Animosity" "Ancient Rune of Control" "Ancient Rune of Decay" "Ancient Rune of Detonation" "Ancient Rune of Discovery" "Ancient Rune of Dueling" "Ancient Rune of Mechanism" "Ancient Rune of Prowess" "Ancient Rune of Retaliation" "Ancient Rune of Shattering" "Ancient Rune of Splinters" "Ancient Rune of the Horde" "Ancient Rune of the Titan" "Ancient Rune of Witchcraft" "Atmohua's Soul Core of Retreat" "Bear Idol" "Boar Idol" "Body Rune" "Cat Idol" "Cholotl's Soul Core of War" "Citaqualotl's Soul Core of Foulness" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Recovery" "Craiceann's Rune of Warding" "Emergent Protection" "Estazunti's Soul Core of Convalescence" "Farrul's Rune of Grace" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Greater Body Rune" "Greater Inspiration Rune" "Greater Mind Rune" "Greater Rebirth Rune" "Greater Rune of Nobility" "Greater Stone Rune" "Greater Ward Rune" "Hawk Idol" "Hayoxi's Soul Core of Heatproofing" "Idol of Alira" "Idol of Eeshta" "Idol of Egrin" "Idol of Greust" "Idol of Grold" "Idol of Kraityn" "Idol of Maxarius" "Idol of Oak" "Idol of Silk" "Idol of Sirrius" "Idol of the Martyr" "Idol of the Pharisee" "Idol of the Sycophant" "Idol of Thruldana" "Idol of Yeena" "Inspiration Rune" "Ire of Aldur" "Lady Hestra's Rune of Winter" "Lesser Body Rune" "Lesser Inspiration Rune" "Lesser Mind Rune" "Lesser Rebirth Rune" "Lesser Stone Rune" "Mind Rune" "Owl Idol" "Ox Idol" "Panther Idol" "Passion of Aldur" "Primate Idol" "Rebirth Rune" "Rune of Accumulation" "Rune of Confrontation" "Rune of Consistency" "Rune of Culmination" "Rune of Foundations" "Rune of Liberation" "Rune of Reach" "Rune of Renown" "Rune of the Blossom" "Rune of the Hunt" "Rune of the Prism" "Rune of Vital Flame" "Rune of Vitality" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "Saqawal's Rune of the Sky" "Snake Idol" "Soul Core of Atmohua" "Soul Core of Azcapa" "Soul Core of Cholotl" "Soul Core of Citaqualotl" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Quipolatl" "Soul Core of Tacati" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Xopec" "Soul Core of Zalatl" "Soul Core of Zantipi" "Stoat Idol" "Stone Rune" "Tacati's Soul Core of Affliction" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower" "Thrud's Might" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Warding Rune of Annihilation" "Warding Rune of Armature" "Warding Rune of Bodyguards" "Warding Rune of Courage" "Warding Rune of Desperation" "Warding Rune of Disintegration" "Warding Rune of Equinox" "Warding Rune of Glancing" "Warding Rune of Heart" "Warding Rune of Hollowing" "Warding Rune of Nourishment" "Warding Rune of Obsession" "Warding Rune of Protection" "Warding Rune of Reinforcement" "Warding Rune of Salvaging" "Warding Rune of Stability" "Warding Rune of Symbiosis" "Wolf Idol" "Xipocado's Soul Core of Dominion" "Zalatl's Soul Core of Insulation"
 	SetFontSize 18
 	SetBackgroundColor 20 20 0 0
 
@@ -12413,7 +12413,7 @@ Show # $type->relics->generic $tier->relicminimal !utility_minimize
 
 Show # $type->gems->lineage $tier->s !apex_stier
 	Class == "Skill Gems" "Support Gems"
-	BaseType == "Amanamu's Tithe" "Arbiter's Ignition" "Atalui's Bloodletting" "Atziri's Communion" "Breachlord's Amalgam" "Breachlord's Rift" "Dialla's Desire" "Esh's Radiance" "Garukhan's Resolve" "Her Declaration" "Olroth's Conviction" "Olroth's Hubris" "Rakiata's Flow" "Rigwald's Ferocity" "Seraph's Heart" "Tul's Stillness" "Uhtred's Augury" "Uhtred's Exodus" "Uhtred's Omen" "Uul-Netol's Embrace" "Vorana's Siege" "Xoph's Pyre"
+	BaseType == "Arbiter's Ignition" "Atalui's Bloodletting" "Atziri's Communion" "Breachlord's Amalgam" "Breachlord's Rift" "Dialla's Desire" "Esh's Radiance" "Garukhan's Resolve" "Her Declaration" "Olroth's Conviction" "Olroth's Hubris" "Rakiata's Flow" "Rigwald's Ferocity" "Seraph's Heart" "Tul's Stillness" "Uhtred's Augury" "Uhtred's Exodus" "Uhtred's Omen" "Uul-Netol's Embrace" "Vorana's Siege" "Xoph's Pyre"
 	SetFontSize 45
 	SetTextColor 255 0 0 255
 	SetBorderColor 255 0 0 255
@@ -12424,7 +12424,7 @@ Show # $type->gems->lineage $tier->s !apex_stier
 
 Show # %H8 $type->gems->lineage $tier->a !uniques_a
 	Class == "Skill Gems" "Support Gems"
-	BaseType == "Ahn's Citadel" "Ailith's Chimes" "Atziri's Allure" "Atziri's Call" "Bhatair's Vengeance" "Darktongue's Reproach" "Doedre's Undoing" "Dreamer's Knell" "Eonyr's Thunder" "Esh's Prowess" "Greatwolf's Bane" "Hayoxi's Fulmination" "Hyrri's Draw" "Innocence's Ambition" "Ixchel's Torment" "Khatal's Rejuvenation" "Lundara's Gale" "Medved's Felling" "Meginord's Pride" "Mórrigan's Insight" "Ngamahu's Fire" "Ratha's Assault" "Sevira's Devotion" "Sevira's Malice" "Silas' Hunger" "Sin's Lament" "Sione's Temper" "Solerai's Spite" "Styrn's Ferocity" "Tecrod's Revenge" "Uhtred's Constellation" "Uhtred's Rite" "Viridi's Lead" "Zarokh's Revolt" "Zerphi's Infamy"
+	BaseType == "Ahn's Citadel" "Ailith's Chimes" "Amanamu's Tithe" "Atziri's Allure" "Atziri's Call" "Bhatair's Vengeance" "Darktongue's Reproach" "Doedre's Undoing" "Dreamer's Knell" "Eonyr's Thunder" "Esh's Prowess" "Greatwolf's Bane" "Hayoxi's Fulmination" "Hyrri's Draw" "Innocence's Ambition" "Ixchel's Torment" "Kaom's Madness" "Khatal's Rejuvenation" "Lundara's Gale" "Medved's Felling" "Meginord's Pride" "Mórrigan's Insight" "Ngamahu's Fire" "Sevira's Devotion" "Sevira's Malice" "Silas' Hunger" "Sin's Lament" "Solerai's Spite" "Styrn's Ferocity" "Tecrod's Revenge" "Uhtred's Constellation" "Uhtred's Rite" "Viridi's Lead" "Zarokh's Revolt" "Zerphi's Infamy"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
@@ -12435,7 +12435,7 @@ Show # %H8 $type->gems->lineage $tier->a !uniques_a
 
 Show # %H7 $type->gems->lineage $tier->b !uniques_x
 	Class == "Skill Gems" "Support Gems"
-	BaseType == "Arakaali's Lust" "Arbiter's Reach" "Arjun's Medal" "Atziri's Impatience" "Cirel's Cultivation" "Daresso's Passion" "Dominus' Grasp" "Einhar's Beastrite" "Guatelitzi's Ablation" "Kalisa's Crescendo" "Kaom's Madness" "Kulemak's Dominion" "Kurgal's Leash" "Morgana's Tempest" "Oisín's Oath" "Paquate's Pact" "Prototype Seventeen" "Romira's Requital" "Styrn's Mountain" "Tacati's Ire" "Tangmazu's Thurible" "Tasalio's Rhythm" "Tawhoa's Tending" "Trickster's Shard" "Tul's Avalanche" "Uruk's Smelting" "Varashta's Blessing" "Vilenta's Propulsion" "Vruun's Aftermath" "Vruun's Inevitability" "Xibaqua's Rending" "Zarokh's Refrain"
+	BaseType == "Arakaali's Lust" "Arbiter's Reach" "Arjun's Medal" "Atziri's Impatience" "Cirel's Cultivation" "Daresso's Passion" "Dominus' Grasp" "Einhar's Beastrite" "Guatelitzi's Ablation" "Kalisa's Crescendo" "Kulemak's Dominion" "Kurgal's Leash" "Morgana's Tempest" "Oisín's Oath" "Paquate's Pact" "Prototype Seventeen" "Ratha's Assault" "Romira's Requital" "Sione's Temper" "Styrn's Mountain" "Tacati's Ire" "Tangmazu's Thurible" "Tasalio's Rhythm" "Tawhoa's Tending" "Trickster's Shard" "Tul's Avalanche" "Uruk's Smelting" "Varashta's Blessing" "Vilenta's Propulsion" "Vruun's Aftermath" "Vruun's Inevitability" "Xibaqua's Rending" "Zarokh's Refrain"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -13303,7 +13303,7 @@ Show # %D3 $type->currency->leveling $tier->wisdom !currency_supply4
 
 Show # $type->currency $tier->s !apex_stier
 	Class == "Incubators" "Stackable Currency"
-	BaseType == "Albino Rhoa Feather" "Ancient Collarbone" "Ancient Jawbone" "Ancient Rib" "Celestial Alloy" "Divine Orb" "Hinekora's Lock" "Mirror of Kalandra" "Olroth's Crest of the Sun" "Perfect Chaos Orb" "Perfect Exalted Orb" "Perfect Flux" "Perfect Jeweller's Orb" "Thaumaturgic Flux (Level 20)" "The Runebinder's Alloy" "The Runefather's Alloy" "Transcendent Alloy" "Vaal Cultivation Orb"
+	BaseType == "Albino Rhoa Feather" "Ancient Collarbone" "Ancient Jawbone" "Ancient Rib" "Celestial Alloy" "Divine Orb" "Hinekora's Lock" "Mirror of Kalandra" "Olroth's Crest of the Sun" "Perfect Chaos Orb" "Perfect Flux" "Perfect Jeweller's Orb" "Thaumaturgic Flux (Level 20)" "The Runebinder's Alloy" "The Runefather's Alloy" "Transcendent Alloy" "Vaal Cultivation Orb"
 	SetFontSize 45
 	SetTextColor 255 0 0 255
 	SetBorderColor 255 0 0 255
@@ -13314,7 +13314,7 @@ Show # $type->currency $tier->s !apex_stier
 
 Show # %H8 $type->currency $tier->a !currency_a
 	Class == "Incubators" "Stackable Currency"
-	BaseType == "Altered Collarbone" "Ancient Infuser" "Architect's Orb" "Cryptic Key" "Crystallised Corruption" "Fracturing Orb" "Greater Chaos Orb" "Kamasa's Orb of Sacrifice" "Kopec's Orb of Sacrifice" "Liquid Verisium" "Orb of Annulment" "Orb of Extraction" "Perfect Regal Orb" "Preserved Collarbone" "Preserved Cranium" "Shattered Triskelion" "Sovereign Alloy" "Vaal Armourer's Infuser" "Vaal Blacksmith's Infuser" "Vaal Catalysing Infuser" "Veridical Starlit Ore" "Void Flux" "Warding Starlit Ore"
+	BaseType == "Altered Collarbone" "Ancient Infuser" "Architect's Orb" "Cryptic Key" "Crystallised Corruption" "Fracturing Orb" "Greater Chaos Orb" "Kamasa's Orb of Sacrifice" "Kopec's Orb of Sacrifice" "Liquid Verisium" "Orb of Annulment" "Orb of Extraction" "Perfect Exalted Orb" "Perfect Regal Orb" "Preserved Collarbone" "Shattered Triskelion" "Sovereign Alloy" "Vaal Armourer's Infuser" "Vaal Blacksmith's Infuser" "Vaal Catalysing Infuser" "Veridical Starlit Ore" "Void Flux" "Warding Starlit Ore"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
@@ -13325,7 +13325,7 @@ Show # %H8 $type->currency $tier->a !currency_a
 
 Show # %H7 $type->currency $tier->b !currency_b
 	Class == "Incubators" "Stackable Currency"
-	BaseType == "Blazing Flux" "Chaos Orb" "Chilling Flux" "Core Destabiliser" "Crackling Flux" "Gemcutter's Prism" "Gnawed Collarbone" "Greater Jeweller's Orb" "Orb of Chance" "Perfect Orb of Augmentation" "Perfect Orb of Transmutation" "Preserved Jawbone" "Preserved Rib" "Prismatic Alloy" "Protective Alloy" "Starlit Ore" "Thaumaturgic Flux (Level 10)" "Thaumaturgic Flux (Level 11)" "Thaumaturgic Flux (Level 14)" "Thaumaturgic Flux (Level 8)" "Thaumaturgic Flux (Level 9)" "Vaal Arcanist's Infuser" "Vaal Siphoner" "Yaomac's Orb of Sacrifice" "Yugul's Orb of Sacrifice"
+	BaseType == "Blazing Flux" "Chaos Orb" "Chilling Flux" "Core Destabiliser" "Crackling Flux" "Gemcutter's Prism" "Gnawed Collarbone" "Greater Exalted Orb" "Greater Jeweller's Orb" "Orb of Chance" "Perfect Orb of Augmentation" "Preserved Cranium" "Preserved Jawbone" "Preserved Rib" "Prismatic Alloy" "Protective Alloy" "Starlit Ore" "Thaumaturgic Flux (Level 10)" "Thaumaturgic Flux (Level 11)" "Thaumaturgic Flux (Level 14)" "Thaumaturgic Flux (Level 8)" "Thaumaturgic Flux (Level 9)" "Vaal Arcanist's Infuser" "Vaal Siphoner" "Yaomac's Orb of Sacrifice" "Yugul's Orb of Sacrifice"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -13336,7 +13336,7 @@ Show # %H7 $type->currency $tier->b !currency_b
 
 Show # %H6 $type->currency $tier->c !currency_c
 	Class == "Incubators" "Stackable Currency"
-	BaseType == "Adaptive Alloy" "Cyclonic Alloy" "Exalted Orb" "Exceptional Verisium" "Greater Exalted Orb" "Greater Orb of Augmentation" "Greater Regal Orb" "Mystic Alloy" "Revered Starlit Ore" "Swift Alloy" "Thaumaturgic Flux (Level 1)" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 19)" "Thaumaturgic Flux (Level 2)" "Thaumaturgic Flux (Level 3)" "Thaumaturgic Flux (Level 4)" "Thaumaturgic Flux (Level 5)" "Thaumaturgic Flux (Level 6)" "Thaumaturgic Flux (Level 7)" "Uhtred's Crest of the Chalice" "Venerable Starlit Ore"
+	BaseType == "Adaptive Alloy" "Cyclonic Alloy" "Exalted Orb" "Exceptional Verisium" "Greater Regal Orb" "Mystic Alloy" "Perfect Orb of Transmutation" "Revered Starlit Ore" "Swift Alloy" "Thaumaturgic Flux (Level 1)" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 19)" "Thaumaturgic Flux (Level 2)" "Thaumaturgic Flux (Level 3)" "Thaumaturgic Flux (Level 4)" "Thaumaturgic Flux (Level 5)" "Thaumaturgic Flux (Level 6)" "Thaumaturgic Flux (Level 7)" "Uhtred's Crest of the Chalice" "Venerable Starlit Ore"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -13347,7 +13347,7 @@ Show # %H6 $type->currency $tier->c !currency_c
 
 Show # %H5 $type->currency $tier->d !currency_d
 	Class == "Incubators" "Stackable Currency"
-	BaseType == "Arcanist's Etcher" "Armourer's Scrap" "Artificer's Orb" "Blacksmith's Whetstone" "Chance Shard" "Expansive Alloy" "Glassblower's Bauble" "Gnawed Jawbone" "Gnawed Rib" "Greater Orb of Transmutation" "Lesser Jeweller's Orb" "Medved's Crest of the Circle" "Orb of Alchemy" "Regal Orb" "Runic Alloy" "Thaumaturgic Flux (Level 12)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 18)" "Vaal Orb" "Vorana's Crest of the Scythe"
+	BaseType == "Arcanist's Etcher" "Armourer's Scrap" "Artificer's Orb" "Blacksmith's Whetstone" "Chance Shard" "Expansive Alloy" "Glassblower's Bauble" "Gnawed Jawbone" "Gnawed Rib" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Lesser Jeweller's Orb" "Medved's Crest of the Circle" "Orb of Alchemy" "Regal Orb" "Runic Alloy" "Thaumaturgic Flux (Level 12)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 18)" "Vaal Orb" "Vorana's Crest of the Scythe"
 	SetFontSize 40
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -13380,7 +13380,7 @@ Show # %H1 $type->currency $tier->supplieslow !currency_supply4
 
 Hide # $type->currency $tier->exhide !utility_minimize
 	Class == "Incubators" "Stackable Currency"
-	BaseType == "Adaptive Alloy" "Alchemy Shard" "Arcanist's Etcher" "Armourer's Scrap" "Artificer's Orb" "Artificer's Shard" "Blacksmith's Whetstone" "Blazing Flux" "Chance Shard" "Chaos Orb" "Chilling Flux" "Core Destabiliser" "Crackling Flux" "Cyclonic Alloy" "Exalted Orb" "Exceptional Verisium" "Expansive Alloy" "Gemcutter's Prism" "Glassblower's Bauble" "Gnawed Collarbone" "Gnawed Jawbone" "Gnawed Rib" "Greater Exalted Orb" "Greater Jeweller's Orb" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Greater Regal Orb" "Lesser Jeweller's Orb" "Medved's Crest of the Circle" "Mystic Alloy" "Orb of Alchemy" "Orb of Augmentation" "Orb of Chance" "Orb of Transmutation" "Perfect Orb of Augmentation" "Perfect Orb of Transmutation" "Preserved Jawbone" "Preserved Rib" "Prismatic Alloy" "Protective Alloy" "Regal Orb" "Regal Shard" "Revered Starlit Ore" "Runic Alloy" "Scroll of Wisdom" "Starlit Ore" "Swift Alloy" "Thaumaturgic Flux (Level 1)" "Thaumaturgic Flux (Level 10)" "Thaumaturgic Flux (Level 11)" "Thaumaturgic Flux (Level 12)" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 14)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 18)" "Thaumaturgic Flux (Level 19)" "Thaumaturgic Flux (Level 2)" "Thaumaturgic Flux (Level 3)" "Thaumaturgic Flux (Level 4)" "Thaumaturgic Flux (Level 5)" "Thaumaturgic Flux (Level 6)" "Thaumaturgic Flux (Level 7)" "Thaumaturgic Flux (Level 8)" "Thaumaturgic Flux (Level 9)" "Transmutation Shard" "Uhtred's Crest of the Chalice" "Vaal Arcanist's Infuser" "Vaal Orb" "Vaal Siphoner" "Venerable Starlit Ore" "Vorana's Crest of the Scythe" "Yaomac's Orb of Sacrifice" "Yugul's Orb of Sacrifice"
+	BaseType == "Adaptive Alloy" "Alchemy Shard" "Arcanist's Etcher" "Armourer's Scrap" "Artificer's Orb" "Artificer's Shard" "Blacksmith's Whetstone" "Blazing Flux" "Chance Shard" "Chaos Orb" "Chilling Flux" "Core Destabiliser" "Crackling Flux" "Cyclonic Alloy" "Exalted Orb" "Exceptional Verisium" "Expansive Alloy" "Gemcutter's Prism" "Glassblower's Bauble" "Gnawed Collarbone" "Gnawed Jawbone" "Gnawed Rib" "Greater Exalted Orb" "Greater Jeweller's Orb" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Greater Regal Orb" "Lesser Jeweller's Orb" "Medved's Crest of the Circle" "Mystic Alloy" "Orb of Alchemy" "Orb of Augmentation" "Orb of Chance" "Orb of Transmutation" "Perfect Orb of Augmentation" "Perfect Orb of Transmutation" "Preserved Cranium" "Preserved Jawbone" "Preserved Rib" "Prismatic Alloy" "Protective Alloy" "Regal Orb" "Regal Shard" "Revered Starlit Ore" "Runic Alloy" "Scroll of Wisdom" "Starlit Ore" "Swift Alloy" "Thaumaturgic Flux (Level 1)" "Thaumaturgic Flux (Level 10)" "Thaumaturgic Flux (Level 11)" "Thaumaturgic Flux (Level 12)" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 14)" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 18)" "Thaumaturgic Flux (Level 19)" "Thaumaturgic Flux (Level 2)" "Thaumaturgic Flux (Level 3)" "Thaumaturgic Flux (Level 4)" "Thaumaturgic Flux (Level 5)" "Thaumaturgic Flux (Level 6)" "Thaumaturgic Flux (Level 7)" "Thaumaturgic Flux (Level 8)" "Thaumaturgic Flux (Level 9)" "Transmutation Shard" "Uhtred's Crest of the Chalice" "Vaal Arcanist's Infuser" "Vaal Orb" "Vaal Siphoner" "Venerable Starlit Ore" "Vorana's Crest of the Scythe" "Yaomac's Orb of Sacrifice" "Yugul's Orb of Sacrifice"
 	SetFontSize 18
 	SetBackgroundColor 20 20 0 0
 
@@ -13416,7 +13416,7 @@ Show # %H8 $type->currency->emotions $tier->a !currency_a
 
 Show # %H7 $type->currency->emotions $tier->b !currency_b
 	Class == "Stackable Currency"
-	BaseType == "Ancient Concentrated Liquid Isolation" "Liquid Despair" "Liquid Disgust"
+	BaseType == "Ancient Concentrated Liquid Isolation" "Diluted Liquid Greed" "Liquid Despair" "Liquid Disgust" "Liquid Paranoia"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -13438,7 +13438,7 @@ Show # %H6 $type->currency->emotions $tier->c !currency_c
 
 Show # %H5 $type->currency->emotions $tier->d !currency_d
 	Class == "Stackable Currency"
-	BaseType == "Ancient Diluted Liquid Greed" "Ancient Diluted Liquid Guilt" "Ancient Liquid Despair" "Ancient Liquid Disgust" "Ancient Liquid Envy" "Ancient Liquid Paranoia" "Diluted Liquid Greed" "Diluted Liquid Guilt" "Liquid Envy" "Liquid Paranoia"
+	BaseType == "Ancient Diluted Liquid Greed" "Ancient Diluted Liquid Guilt" "Ancient Liquid Despair" "Ancient Liquid Disgust" "Ancient Liquid Envy" "Ancient Liquid Paranoia" "Diluted Liquid Guilt" "Diluted Liquid Ire" "Liquid Envy"
 	SetFontSize 40
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -13447,14 +13447,13 @@ Show # %H5 $type->currency->emotions $tier->d !currency_d
 	PlayEffect White
 	MinimapIcon 2 White Circle
 
-Show # %H4 $type->currency->emotions $tier->e !currency_e
-	Class == "Stackable Currency"
-	BaseType == "Diluted Liquid Ire"
-	SetFontSize 40
-	SetTextColor 240 207 132
-	SetBorderColor 240 207 132
-	PlayEffect White Temp
-	MinimapIcon 2 Grey Circle
+#Show # %H4 $type->currency->emotions $tier->e !currency_e
+#	Class == "Stackable Currency"
+#	SetFontSize 40
+#	SetTextColor 240 207 132
+#	SetBorderColor 240 207 132
+#	PlayEffect White Temp
+#	MinimapIcon 2 Grey Circle
 
 Hide # $type->currency->emotions $tier->exhide !utility_minimize
 	Class == "Stackable Currency"
@@ -13574,7 +13573,7 @@ Show # $type->currency->catalysts $tier->restex !utility_unknownitem
 
 Show # %H8 $type->currency->essence $tier->a !currency_a
 	Class == "Stackable Currency"
-	BaseType == "Essence of Horror" "Essence of Hysteria" "Essence of Insanity" "Essence of the Breach" "Perfect Essence of Electricity" "Perfect Essence of Haste"
+	BaseType == "Essence of Horror" "Essence of Insanity" "Essence of the Breach" "Perfect Essence of Battle" "Perfect Essence of Electricity" "Perfect Essence of Haste" "Perfect Essence of Opulence"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
@@ -13585,7 +13584,7 @@ Show # %H8 $type->currency->essence $tier->a !currency_a
 
 Show # %H7 $type->currency->essence $tier->b !currency_b
 	Class == "Stackable Currency"
-	BaseType == "Essence of Delirium" "Essence of Enhancement" "Essence of the Abyss" "Greater Essence of Opulence" "Perfect Essence of Abrasion" "Perfect Essence of Alacrity" "Perfect Essence of Battle" "Perfect Essence of Command" "Perfect Essence of Enhancement" "Perfect Essence of Flames" "Perfect Essence of Grounding" "Perfect Essence of Ice" "Perfect Essence of Insulation" "Perfect Essence of Opulence" "Perfect Essence of Ruin" "Perfect Essence of Seeking" "Perfect Essence of Sorcery" "Perfect Essence of Thawing" "Perfect Essence of the Body" "Perfect Essence of the Infinite" "Perfect Essence of the Mind"
+	BaseType == "Essence of Delirium" "Essence of Hysteria" "Greater Essence of Opulence" "Perfect Essence of Abrasion" "Perfect Essence of Alacrity" "Perfect Essence of Command" "Perfect Essence of Enhancement" "Perfect Essence of Flames" "Perfect Essence of Grounding" "Perfect Essence of Ice" "Perfect Essence of Insulation" "Perfect Essence of Ruin" "Perfect Essence of Seeking" "Perfect Essence of Sorcery" "Perfect Essence of Thawing" "Perfect Essence of the Body" "Perfect Essence of the Infinite" "Perfect Essence of the Mind"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -13596,7 +13595,7 @@ Show # %H7 $type->currency->essence $tier->b !currency_b
 
 Show # %H6 $type->currency->essence $tier->c !currency_c
 	Class == "Stackable Currency"
-	BaseType == "Essence of Abrasion" "Essence of Alacrity" "Essence of Battle" "Essence of Command" "Essence of Electricity" "Essence of Flames" "Essence of Grounding" "Essence of Haste" "Essence of Ice" "Essence of Insulation" "Essence of Opulence" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Body" "Essence of the Infinite" "Essence of the Mind" "Greater Essence of Abrasion" "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Haste" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Ruin" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Essence of the Mind"
+	BaseType == "Essence of Abrasion" "Essence of Alacrity" "Essence of Battle" "Essence of Command" "Essence of Electricity" "Essence of Enhancement" "Essence of Flames" "Essence of Grounding" "Essence of Haste" "Essence of Ice" "Essence of Insulation" "Essence of Opulence" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Abyss" "Essence of the Body" "Essence of the Infinite" "Essence of the Mind" "Greater Essence of Abrasion" "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Haste" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Ruin" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Essence of the Mind"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -13626,7 +13625,7 @@ Show # %H5 $type->currency->essence $tier->d !currency_d
 
 Hide # $type->currency->essence $tier->exhide !utility_minimize
 	Class == "Stackable Currency"
-	BaseType == "Essence of Abrasion" "Essence of Alacrity" "Essence of Battle" "Essence of Command" "Essence of Delirium" "Essence of Electricity" "Essence of Enhancement" "Essence of Flames" "Essence of Grounding" "Essence of Haste" "Essence of Ice" "Essence of Insulation" "Essence of Opulence" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Abyss" "Essence of the Body" "Essence of the Infinite" "Essence of the Mind" "Greater Essence of Abrasion" "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Haste" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Opulence" "Greater Essence of Ruin" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Essence of the Mind" "Lesser Essence of Abrasion" "Lesser Essence of Alacrity" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Opulence" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Essence of the Mind" "Perfect Essence of Abrasion" "Perfect Essence of Alacrity" "Perfect Essence of Battle" "Perfect Essence of Command" "Perfect Essence of Enhancement" "Perfect Essence of Flames" "Perfect Essence of Grounding" "Perfect Essence of Ice" "Perfect Essence of Insulation" "Perfect Essence of Opulence" "Perfect Essence of Ruin" "Perfect Essence of Seeking" "Perfect Essence of Sorcery" "Perfect Essence of Thawing" "Perfect Essence of the Body" "Perfect Essence of the Infinite" "Perfect Essence of the Mind"
+	BaseType == "Essence of Abrasion" "Essence of Alacrity" "Essence of Battle" "Essence of Command" "Essence of Delirium" "Essence of Electricity" "Essence of Enhancement" "Essence of Flames" "Essence of Grounding" "Essence of Haste" "Essence of Hysteria" "Essence of Ice" "Essence of Insulation" "Essence of Opulence" "Essence of Ruin" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Abyss" "Essence of the Body" "Essence of the Infinite" "Essence of the Mind" "Greater Essence of Abrasion" "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Haste" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Opulence" "Greater Essence of Ruin" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Essence of the Mind" "Lesser Essence of Abrasion" "Lesser Essence of Alacrity" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Opulence" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Essence of the Mind" "Perfect Essence of Abrasion" "Perfect Essence of Alacrity" "Perfect Essence of Command" "Perfect Essence of Enhancement" "Perfect Essence of Flames" "Perfect Essence of Grounding" "Perfect Essence of Ice" "Perfect Essence of Insulation" "Perfect Essence of Ruin" "Perfect Essence of Seeking" "Perfect Essence of Sorcery" "Perfect Essence of Thawing" "Perfect Essence of the Body" "Perfect Essence of the Infinite" "Perfect Essence of the Mind"
 	SetFontSize 18
 	SetBackgroundColor 20 20 0 0
 
@@ -13648,7 +13647,7 @@ Show # $type->currency->essence $tier->restex !utility_unknownitem
 
 Show # $type->currency->omen $tier->s !apex_stier
 	Class == "Omen"
-	BaseType == "Aldur's Saga" "Head of the King" "Omen of Chance" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Light" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling"
+	BaseType == "Aldur's Saga" "Head of the King" "Omen of Chance" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling"
 	SetFontSize 45
 	SetTextColor 255 0 0 255
 	SetBorderColor 255 0 0 255
@@ -13659,7 +13658,7 @@ Show # $type->currency->omen $tier->s !apex_stier
 
 Show # %H8 $type->currency->omen $tier->a !currency_a
 	Class == "Omen"
-	BaseType == "Olroth's Saga" "Omen of Abyssal Echoes" "Omen of Corruption" "Omen of Dextral Crystallisation" "Omen of Putrefaction" "Omen of Sanctification" "Omen of Sinistral Crystallisation" "Uhtred's Saga"
+	BaseType == "Olroth's Saga" "Omen of Abyssal Echoes" "Omen of Corruption" "Omen of Dextral Crystallisation" "Omen of Light" "Omen of Putrefaction" "Omen of Sanctification" "Omen of Sinistral Crystallisation" "Uhtred's Saga"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
@@ -13799,7 +13798,7 @@ Show # $type->uniques $tier->sekhemaring !uniques_a
 
 Show # $type->uniques $tier->t1 !apex_stier
 	Rarity Unique
-	BaseType == "Aberrant Sledge" "Abyss Tablet" "Emerald" "Fierce Greathelm" "Golden Charm" "Grand Spear" "Heraldric Tower Shield" "Incense Relic" "Ornate Gauntlets" "Primed Quiver" "Ring" "Ruby" "Runic Fork" "Sapphire" "Time-Lost Diamond" "Timeless Jewel" "Unset Ring"
+	BaseType == "Aberrant Sledge" "Abyss Tablet" "Burnished Gauntlets" "Champion Cuirass" "Cleric Vestments" "Conqueror Plate" "Crucible Tower Shield" "Emerald" "Golden Charm" "Grand Spear" "Heraldric Tower Shield" "Incense Relic" "Ornate Gauntlets" "Primed Quiver" "Ring" "Riveted Mitts" "Ruby" "Runic Fork" "Sapphire" "Shaman Mantle" "Time-Lost Diamond" "Timeless Jewel" "Unset Ring"
 	SetFontSize 45
 	SetTextColor 255 0 0 255
 	SetBorderColor 255 0 0 255
@@ -13810,7 +13809,7 @@ Show # $type->uniques $tier->t1 !apex_stier
 
 Show # %H8 $type->uniques $tier->t2 !uniques_a
 	Rarity Unique
-	BaseType == "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Ashbark Talisman" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Chain Tiara" "Cinched Boots" "Conqueror Plate" "Covert Hood" "Crucible Tower Shield" "Decorated Helm" "Desolate Crossbow" "Diamond" "Embroidered Gloves" "Engraved Bracers" "Exquisite Vest" "Fanatic Bow" "Felt Cap" "Fine Bracers" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Heartwood Shortbow" "Heavy Bow" "Heroic Armour" "Hunting Shoes" "Intricate Crest Shield" "Ironclad Vestments" "Irradiated Tablet" "Lattice Sandals" "Loaded Belt" "Morning Star" "Moulded Mitts" "Ornate Belt" "Perching Staff" "Permafrost Staff" "Primal Markings" "Primordial Blade" "Pronged Spear" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Ritual Tablet" "Sacred Focus" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Smuggler Coat" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Temple Tablet" "Thawing Charm" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Utility Wraps" "Vase Relic" "Velvet Cap" "Veridical Chain" "Warding Quarterstaff" "Winged Spear" "Wrapped Quarterstaff"
+	BaseType == "Altar Robe" "Amethyst Charm" "Ancient Leggings" "Anemic Flask" "Ashbark Talisman" "Assassin Garb" "Blacksteel Tower Shield" "Breach Tablet" "Brimmed Helm" "Chain Tiara" "Cinched Boots" "Covert Hood" "Decorated Helm" "Desolate Crossbow" "Diamond" "Embroidered Gloves" "Engraved Bracers" "Explorer Armour" "Exquisite Vest" "Fanatic Bow" "Feathered Sandals" "Felt Cap" "Fierce Greathelm" "Fine Bracers" "Fire Quiver" "Full Plate" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Gilded Vestments" "Glacial Fortress" "Gold Circlet" "Heartwood Shortbow" "Heavy Bow" "Heroic Armour" "Hooded Mask" "Hunting Shoes" "Intricate Crest Shield" "Iron Greaves" "Ironclad Vestments" "Irradiated Tablet" "Kalguuran Cuffs" "Lattice Sandals" "Loaded Belt" "Magus Tiara" "Morning Star" "Moulded Mitts" "Omen Crest Shield" "Ornate Belt" "Perching Staff" "Permafrost Staff" "Plate Gauntlets" "Primal Markings" "Primordial Blade" "Pronged Spear" "Rampart Tower Shield" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Ritual Tablet" "Rough Greaves" "Sacred Focus" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Secured Leggings" "Shrine Sceptre" "Silver Charm" "Siphoning Wand" "Smuggler Coat" "Spined Bracers" "Spiral Wraps" "Spiritbone Crown" "Stocky Mitts" "Stoic Sceptre" "Stone Charm" "Stone Greaves" "Strider Vest" "Temple Tablet" "Thawing Charm" "Torment Club" "Totemic Greatclub" "Trarthan Cannon" "Tribal Mask" "Trimmed Greaves" "Twisted Wand" "Two-Stone Ring" "Ultimate Mana Flask" "Utility Wraps" "Vase Relic" "Velvet Cap" "Veridical Chain" "Warding Quarterstaff" "Winged Spear" "Wrapped Quarterstaff"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
@@ -13893,7 +13892,7 @@ Show # %D5 $type->uniques $tier->oversocketuniques2 !uniques_exceptional
 
 Show # $type->uniques $tier->multispecial !uniques_x
 	Rarity Unique
-	BaseType == "Array Buckler" "Bloodstone Amulet" "Crude Bow" "Dualstring Bow" "Furtive Wraps" "Gold Ring" "Lazuli Ring" "Pearl Ring" "Sapphire Ring" "Solar Amulet"
+	BaseType == "Array Buckler" "Bloodstone Amulet" "Crude Bow" "Dualstring Bow" "Furtive Wraps" "Gold Ring" "Knight Armour" "Lazuli Ring" "Pearl Ring" "Sapphire Ring" "Solar Amulet" "Sombre Gloves"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -13909,7 +13908,7 @@ Show # $type->uniques $tier->multispecial !uniques_x
 
 Show # %H6 $type->uniques $tier->earlyleague !uniques_b
 	Rarity Unique
-	BaseType == "Amber Amulet" "Ancestral Mail" "Anchorite Garb" "Antidote Charm" "Azure Amulet" "Burnished Gauntlets" "Champion Cuirass" "Corsair Cap" "Corvus Mantle" "Crimson Amulet" "Death Mask" "Dousing Charm" "Emerald Ring" "Enlightened Robe" "Face Mask" "Feathered Sandals" "Fine Belt" "Gargantuan Life Flask" "Gauze Wraps" "Gold Circlet" "Goldcast Cuffs" "Grounding Charm" "Iron Crown" "Jewelled Gloves" "Lace Hood" "Layered Gauntlets" "Leatherbound Hood" "Lunar Amulet" "Marabout Garb" "Pilgrim Vestments" "Prismatic Ring" "Rhoahide Coat" "Riveted Mitts" "Ruby Charm" "Sacrificial Mantle" "Sapphire Charm" "Sectioned Bracers" "Spired Greathelm" "Staunching Charm" "Stone Greaves" "Tattered Robe" "Topaz Charm" "Vaal Tower Shield" "Vermeil Circlet" "Viper Cap" "Waxed Jacket"
+	BaseType == "Amber Amulet" "Ancestral Mail" "Anchorite Garb" "Antidote Charm" "Azure Amulet" "Corsair Cap" "Corvus Mantle" "Crimson Amulet" "Death Mask" "Dousing Charm" "Emerald Ring" "Enlightened Robe" "Face Mask" "Fine Belt" "Gargantuan Life Flask" "Gauze Wraps" "Goldcast Cuffs" "Grounding Charm" "Iron Crown" "Jewelled Gloves" "Lace Hood" "Layered Gauntlets" "Leatherbound Hood" "Lunar Amulet" "Marabout Garb" "Pilgrim Vestments" "Prismatic Ring" "Rhoahide Coat" "Ruby Charm" "Sacrificial Mantle" "Sapphire Charm" "Sectioned Bracers" "Spired Greathelm" "Staunching Charm" "Tattered Robe" "Topaz Charm" "Vaal Tower Shield" "Vermeil Circlet" "Viper Cap" "Waxed Jacket"
 	SetFontSize 42
 	SetTextColor 188 96 37 255
 	SetBorderColor 188 96 37 255
@@ -13959,7 +13958,7 @@ Show # %D5 $type->uniques $tier->vaaltypeuniques !uniques_b
 
 Show # %H5 $type->uniques $tier->t3boss !uniques_xbossdrop
 	Rarity Unique
-	BaseType == "Abyssal Signet" "Chiming Staff" "Closed Helm" "Explorer Armour" "Grand Cuisses" "Grand Manchettes" "Grand Visage" "Lapis Amulet" "Omen Crest Shield" "Penetrating Quiver" "Silk Robe" "Ultimate Life Flask" "Venerable Defender" "Visceral Quiver" "Wide Belt"
+	BaseType == "Abyssal Signet" "Chiming Staff" "Closed Helm" "Grand Cuisses" "Grand Manchettes" "Grand Visage" "Lapis Amulet" "Penetrating Quiver" "Silk Robe" "Threaded Shoes" "Ultimate Life Flask" "Venerable Defender" "Visceral Quiver" "Wayfarer Jacket" "Wide Belt"
 	SetFontSize 42
 	SetTextColor 188 96 37 255
 	SetBorderColor 188 96 37 255
@@ -13970,7 +13969,7 @@ Show # %H5 $type->uniques $tier->t3boss !uniques_xbossdrop
 
 Show # %H5 $type->uniques $tier->t3 !uniques_b
 	Rarity Unique
-	BaseType == "Amethyst Ring" "Amphora Relic" "Ancient Mail" "Antler Focus" "Artillery Bow" "Barbed Spear" "Barricade Tower Shield" "Bolstered Mitts" "Broadhead Quiver" "Bronze Greaves" "Coffer Relic" "Composite Bow" "Crescent Quarterstaff" "Delirium Tablet" "Double Belt" "Doubled Gauntlets" "Emblem Crest Shield" "Execratus Hammer" "Forked Spear" "Full Plate" "Gold Amulet" "Havoc Raiment" "Heavy Crown" "Helix Spear" "Hermit Garb" "Hooded Mask" "Hunter Hood" "Iron Buckler" "Iron Cuirass" "Iron Greaves" "Iron Ring" "Jade Tiara" "Leaden Greathammer" "Leather Vest" "Linen Belt" "Long Belt" "Magus Tiara" "Mail Belt" "Mail Sabatons" "Mail Vestments" "Maraketh Cuirass" "Martyr Crown" "Overseer Tablet" "Pathfinder Coat" "Pauascale Gloves" "Pelage Targe" "Plate Belt" "Plated Mace" "Pointed Maul" "Rampart Tower Shield" "Rawhide Belt" "Rope Cuffs" "Ruby Ring" "Sacral Quiver" "Seal Relic" "Secured Leggings" "Serpentscale Coat" "Shaman Mantle" "Shortbow" "Shrouded Vest" "Solid Mask" "Sombre Gloves" "Spiked Club" "Spined Bracers" "Stacked Sabatons" "Stone Tower Shield" "Strider Vest" "Studded Vest" "Tapestry Relic" "Tempered Mitts" "Tenebrous Crown" "Titan Mitts" "Topaz Ring" "Torn Gloves" "Transcendent Mana Flask" "Vaal Cuirass" "Volatile Wand" "Voodoo Focus" "Warrior Greathelm" "Wayfarer Jacket" "Wrapped Greathelm" "Wrapped Sandals"
+	BaseType == "Amethyst Ring" "Amphora Relic" "Ancient Mail" "Antler Focus" "Artillery Bow" "Barbed Spear" "Barricade Tower Shield" "Bolstered Mitts" "Broadhead Quiver" "Bronze Greaves" "Coffer Relic" "Composite Bow" "Crescent Quarterstaff" "Delirium Tablet" "Double Belt" "Doubled Gauntlets" "Elite Greathelm" "Emblem Crest Shield" "Execratus Hammer" "Forked Spear" "Gold Amulet" "Havoc Raiment" "Heavy Crown" "Helix Spear" "Hermit Garb" "Hunter Hood" "Intricate Gloves" "Iron Buckler" "Iron Cuirass" "Iron Ring" "Jade Tiara" "Keth Raiment" "Leaden Greathammer" "Leather Vest" "Linen Belt" "Long Belt" "Mail Belt" "Mail Sabatons" "Mail Vestments" "Maraketh Cuirass" "Martyr Crown" "Overseer Tablet" "Pathfinder Coat" "Pauascale Gloves" "Pelage Targe" "Plate Belt" "Plated Mace" "Pointed Maul" "Quilted Vest" "Rawhide Belt" "Rogue Armour" "Rope Cuffs" "Ruby Ring" "Sacral Quiver" "Seal Relic" "Serpentscale Coat" "Shortbow" "Shrouded Vest" "Solid Mask" "Spiked Club" "Stacked Sabatons" "Stone Tower Shield" "Studded Vest" "Tapestry Relic" "Tempered Mitts" "Tenebrous Crown" "Tideseer Mantle" "Titan Mitts" "Topaz Ring" "Torn Gloves" "Toxic Quiver" "Transcendent Mana Flask" "Vaal Cuirass" "Volatile Wand" "Voodoo Focus" "Warrior Greathelm" "Wrapped Greathelm" "Wrapped Sandals"
 	SetFontSize 42
 	SetTextColor 188 96 37 255
 	SetBorderColor 188 96 37 255
@@ -13985,12 +13984,23 @@ Show # %H5 $type->uniques $tier->t3 !uniques_b
 
 Show # %H4 $type->uniques $tier->hideable !uniques_c
 	Rarity Unique
-	BaseType == "Acrid Wand" "Aged Cuffs" "Ancient Visor" "Ashen Staff" "Assassin Garb" "Attuned Wand" "Beaded Circlet" "Blazon Crest Shield" "Blunt Quiver" "Bone Raiment" "Bone Wand" "Braced Sabatons" "Braced Tower Shield" "Chain Mail" "Changeling Talisman" "Cleric Vestments" "Cloaked Mail" "Covered Sabatons" "Cowled Helm" "Crescent Targe" "Crumbling Maul" "Crystal Focus" "Cultist Crown" "Cultist Greathammer" "Dyad Crossbow" "Effigial Tower Shield" "Elementalist Robe" "Elite Greathelm" "Embossed Boots" "Engraved Focus" "Familial Talisman" "Feathered Robe" "Feathered Tiara" "Felled Greatclub" "Fire Quiver" "Firm Bracers" "Flanged Mace" "Forge Maul" "Fur Plate" "Gelid Staff" "Gothic Quarterstaff" "Guarded Helm" "Hardwood Spear" "Hardwood Targe" "Hewn Mask" "Hexer's Robe" "Horned Crown" "Hunting Spear" "Intricate Gloves" "Ironhead Spear" "Jingling Crest Shield" "Kalguuran Cuffs" "Kalguuran Forgehammer" "Keth Raiment" "Knight Armour" "Laced Boots" "Leather Buckler" "Linen Wraps" "Lizardscale Boots" "Long Quarterstaff" "Lumbering Talisman" "Makeshift Crossbow" "Nettle Talisman" "Oak Greathammer" "Omen Sceptre" "Ornate Buckler" "Painted Tower Shield" "Plate Gauntlets" "Plated Buckler" "Pyrophyte Staff" "Quilted Vest" "Raider Plate" "Rattling Sceptre" "Recurve Bow" "Ridged Buckler" "Ringmail Gauntlets" "Rogue Armour" "Rough Greaves" "Rusted Cuirass" "Rusted Greathelm" "Scout's Vest" "Shabby Hood" "Shielded Helm" "Sigil Crest Shield" "Silk Slippers" "Slim Mace" "Smithing Hammer" "Soldier Greathelm" "Spiked Buckler" "Splintered Tower Shield" "Steel Plate" "Steelpoint Quarterstaff" "Stitched Gloves" "Straw Sandals" "Studded Greatclub" "Suede Bracers" "Temple Maul" "Tense Crossbow" "Threaded Shoes" "Tideseer Mantle" "Tonal Focus" "Toxic Quiver" "Twig Circlet" "Twig Focus" "Vagabond Armour" "Veiled Mask" "Velour Shoes" "Vicious Talisman" "Visored Helm" "Voltaic Staff" "Votive Raiment" "War Spear" "Warden Bow" "Warpick" "Wicker Tiara" "Withered Wand" "Wooden Buckler" "Wooden Club" "Woven Focus" "Zealot Bow"
+	BaseType == "Acrid Wand" "Aged Cuffs" "Ancient Visor" "Ashen Staff" "Attuned Wand" "Beaded Circlet" "Blazon Crest Shield" "Blunt Quiver" "Bone Raiment" "Bone Wand" "Braced Sabatons" "Braced Tower Shield" "Chain Mail" "Changeling Talisman" "Cloaked Mail" "Covered Sabatons" "Cowled Helm" "Crescent Targe" "Crumbling Maul" "Crystal Focus" "Cultist Crown" "Cultist Greathammer" "Dyad Crossbow" "Effigial Tower Shield" "Elementalist Robe" "Embossed Boots" "Engraved Focus" "Familial Talisman" "Feathered Robe" "Feathered Tiara" "Felled Greatclub" "Firm Bracers" "Flanged Mace" "Forge Maul" "Fur Plate" "Gelid Staff" "Gothic Quarterstaff" "Guarded Helm" "Hardwood Spear" "Hardwood Targe" "Hewn Mask" "Hexer's Robe" "Horned Crown" "Hunting Spear" "Ironhead Spear" "Jingling Crest Shield" "Kalguuran Forgehammer" "Laced Boots" "Leather Buckler" "Linen Wraps" "Lizardscale Boots" "Long Quarterstaff" "Lumbering Talisman" "Makeshift Crossbow" "Nettle Talisman" "Oak Greathammer" "Omen Sceptre" "Ornate Buckler" "Painted Tower Shield" "Plated Buckler" "Pyrophyte Staff" "Raider Plate" "Rattling Sceptre" "Recurve Bow" "Ridged Buckler" "Ringmail Gauntlets" "Rusted Cuirass" "Rusted Greathelm" "Scout's Vest" "Shabby Hood" "Shielded Helm" "Sigil Crest Shield" "Silk Slippers" "Slim Mace" "Smithing Hammer" "Soldier Greathelm" "Spiked Buckler" "Splintered Tower Shield" "Steel Plate" "Steelpoint Quarterstaff" "Stitched Gloves" "Straw Sandals" "Studded Greatclub" "Suede Bracers" "Temple Maul" "Tense Crossbow" "Tonal Focus" "Twig Circlet" "Twig Focus" "Vagabond Armour" "Veiled Mask" "Velour Shoes" "Vicious Talisman" "Visored Helm" "Voltaic Staff" "Votive Raiment" "War Spear" "Warden Bow" "Warpick" "Wicker Tiara" "Withered Wand" "Wooden Buckler" "Wooden Club" "Woven Focus" "Zealot Bow"
 	SetFontSize 40
 	SetTextColor 188 96 37 255
 	PlayAlertSound 3 300
 	PlayEffect Brown
 	MinimapIcon 2 Brown Star
+
+Show # SSS-UNTIERED-UNIQUE (unique gear on a base NeverSink's unique tiers don't list yet)
+	Rarity Unique
+	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "Jewels" "Life Flasks" "Mana Flasks" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+	SetFontSize 42
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 3 300
+	PlayEffect Brown
+	MinimapIcon 1 Brown Star
 
 Show # $type->uniques $tier->restex !utility_unknownitem
 	Rarity Unique

@@ -15,13 +15,15 @@
   {"id": "gloves-es", "label": "Gloves: top Energy Shield", "class": "Gloves", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour"},
   {"id": "boots-es", "label": "Boots: top Energy Shield", "class": "Boots", "tag": "int_armour", "metric": "es", "top": 2, "style": "armour"}
  ],
- "_styles": "styles.<style>.best = the zone's best base (ties share it): PlayAlertSound 6 300 = the same built-in sound NeverSink uses for Divine Orbs, on every rarity (the user's rule, 2026-12-11). styles.<style>.second = 2nd best: smaller, darker, no divine sound.",
+ "_styles": "styles.<style>.best = the zone's best base (ties share it): PlayAlertSound 2 300 = the sound NeverSink uses for B/C/D currency (Chaos, Exalted, Regal...), on every rarity; the user dropped the Divine Orb sound (6) on 2026-12-12. styles.<style>.second = 2nd best: smaller, darker, quieter.",
+ "_untieredUniques": "Unique gear whose base NeverSink's unique tier lists do not have yet (new 1.0 bases: swords etc.) would hit his pink 'unknown item' safety rule. build.js puts this rule right before it, for the gear classes of his final hide rule (user, 2026-12-12). Style = his tier 3 unique look. enabled:false to drop it.",
+ "untieredUniques": {"enabled": true, "style": ["SetFontSize 42", "SetTextColor 188 96 37 255", "SetBorderColor 188 96 37 255", "SetBackgroundColor 53 13 13 255", "PlayAlertSound 3 300", "PlayEffect Brown", "MinimapIcon 1 Brown Star"]},
  "styles": {
   "weapon": {
    "best": {
-    "Rare": ["SetFontSize 45", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 255", "PlayAlertSound 6 300", "PlayEffect Orange", "MinimapIcon 0 Orange Star"],
-    "Magic": ["SetFontSize 45", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 240", "PlayAlertSound 6 300", "PlayEffect Orange", "MinimapIcon 0 Orange Star"],
-    "Normal": ["SetFontSize 44", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 225", "PlayAlertSound 6 300", "PlayEffect Orange", "MinimapIcon 0 Orange Star"]
+    "Rare": ["SetFontSize 45", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 255", "PlayAlertSound 2 300", "PlayEffect Orange", "MinimapIcon 0 Orange Star"],
+    "Magic": ["SetFontSize 45", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 240", "PlayAlertSound 2 300", "PlayEffect Orange", "MinimapIcon 0 Orange Star"],
+    "Normal": ["SetFontSize 44", "SetBorderColor 255 140 0 255", "SetBackgroundColor 70 0 100 225", "PlayAlertSound 2 300", "PlayEffect Orange", "MinimapIcon 0 Orange Star"]
    },
    "second": {
     "Rare": ["SetFontSize 40", "SetBorderColor 170 95 0 255", "SetBackgroundColor 40 0 60 220", "PlayAlertSound 3 200", "PlayEffect Orange Temp", "MinimapIcon 1 Orange Circle"],
@@ -31,9 +33,9 @@
   },
   "armour": {
    "best": {
-    "Rare": ["SetFontSize 45", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 255", "PlayAlertSound 6 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"],
-    "Magic": ["SetFontSize 45", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 240", "PlayAlertSound 6 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"],
-    "Normal": ["SetFontSize 44", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 225", "PlayAlertSound 6 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"]
+    "Rare": ["SetFontSize 45", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 255", "PlayAlertSound 2 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"],
+    "Magic": ["SetFontSize 45", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 240", "PlayAlertSound 2 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"],
+    "Normal": ["SetFontSize 44", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 225", "PlayAlertSound 2 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"]
    },
    "second": {
     "Rare": ["SetFontSize 40", "SetBorderColor 0 140 170 255", "SetBackgroundColor 0 28 55 220", "PlayAlertSound 5 200", "PlayEffect Cyan Temp", "MinimapIcon 1 Cyan Circle"],

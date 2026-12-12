@@ -28,7 +28,6 @@ const CLASSES = {
   Helmets: 'Helmets',
   Gloves: 'Gloves',
   Boots: 'Boots',
-  Shields: 'Shields',
   Bucklers: 'Bucklers',
   Foci: 'Foci',
 };

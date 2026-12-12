@@ -115,11 +115,11 @@ function renderReport(cfg, ns, results, gamePatch) {
     'Bases: poe2db.tw, checked against GGG trade data (pathofexile.com/api/trade2/data/items) and overridden by GGG\'s item filter',
     'posts in filter-poe2/ggg/ (removed bases out, renamed bases renamed, new classes = GGG\'s list); Runeforged/crafted variants excluded.',
     'A band is the area level range where those bases are the top picks (base drop level <= area level).',
-    'Best = highest score in the zone (ties share it): loud style + divine drop sound. 2nd best: quieter style.',
+    'Best = highest score in the zone (ties share it): loud style + currency drop sound (Chaos/Exalted tier). 2nd best: quieter style.',
     '',
   ];
   for (const { g, bands, provisional } of results) {
-    lines.push(`## ${g.label}`, '', '| Area level | Best (divine sound) | 2nd best |', '|---|---|---|');
+    lines.push(`## ${g.label}`, '', '| Area level | Best (loud) | 2nd best |', '|---|---|---|');
     if (provisional.length) lines.push(`| any (provisional) | - | ${provisional.map((x) => x.name).join(', ')}: new, no stats yet, highlighted until they can be ranked |`);
     const cell = (list) => list.map((x) => `${x.name} (L${x.reqLevel}, ${metricText(g, x)})`).join(', ') || '-';
     for (const b of bands) lines.push(`| ${b.from}${b.to ? '-' + b.to : '+'} | ${cell(b.best)} | ${cell(b.second)} |`);
@@ -167,6 +167,17 @@ function main() {
   else {
     at = lines.findIndex((l) => /^#?(Show|Hide|Minimal)\b/.test(l));
     console.log('WARNING: NeverSink [[0600]] section not found, highlights go above his first rule');
+  }
+  // unique gear on a base NeverSink's unique tier lists don't know yet (new bases of a patch) would land on his pink
+  // "unknown item" safety rule: give it his tier 3 unique look instead, just above that rule
+  const uq = cfg.untieredUniques;
+  if (uq && uq.enabled) {
+    const fin = lines.findIndex((l) => /^Hide # \$type->hidelayer \$tier->final\b/.test(l));
+    const cls = fin >= 0 ? lines.slice(fin + 1, fin + 6).find((l) => /^\s*Class\b/.test(l)) : null;
+    const pink = lines.findIndex((l) => /^Show # \$type->uniques \$tier->restex\b/.test(l));
+    if (!cls || pink < 0) console.log('WARNING: NeverSink final hide rule or unknown-unique rule not found: untiered uniques not styled');
+    else lines.splice(pink, 0, `Show # ${MARK}-UNTIERED-UNIQUE (unique gear on a base NeverSink's unique tiers don't list yet)`,
+      '\tRarity Unique', `\t${cls.trim()}`, ...uq.style.map((l) => `\t${l}`), '');
   }
   lines.splice(at, 0, ...renderBlock(cfg, results));
   const stamp = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
