@@ -15,7 +15,8 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
    get a special highlight (orange border, purple background, star icon). Quarterstaffs are NOT highlighted (user, 2026-12-12; NeverSink's rules still apply to them).
 2. **Armour**: the **top 2** bases per slot (body, helmet, gloves, boots) for **Evasion/ES hybrid** (`dex_int_armour`)
    and for **pure Energy Shield** (`int_armour`) get a highlight (cyan border, dark blue background, diamond icon).
-   Chosen 2026-12-11: hybrid + pure ES only. NOT pure evasion, NOT off-hands (bucklers/foci).
+   Chosen 2026-12-11: hybrid + pure ES only, NOT off-hands (bucklers/foci). **Body armours** (2026-12-13): pure
+   **Evasion** (`dex_armour`, metric `evasion`, group `body-evasion`) instead of pure ES; helmets/gloves/boots keep pure ES.
    **Best vs 2nd best are styled differently** (2026-12-11): the zone's best base (ties share it) is loud, with a beam,
    a big icon and **NeverSink's lower-tier currency sound (`PlayAlertSound 2 300`, his B/C/D tier: Chaos, Exalted,
    Regal...) on every rarity** (was the Divine Orb sound 6 until the user dropped it 2026-12-12); the 2nd best is smaller and darker (circle icon, sound 3/5 and a short beam on rares only).
@@ -28,8 +29,8 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
    swords etc.) would hit his pink "unknown item" safety rule; build.js puts one `SSS-UNTIERED-UNIQUE` rule (his tier 3
    unique look, `untieredUniques` in config.json) right above that rule, for the classes of his final hide rule.
    This is the only change to NeverSink's part besides GGG's patch fixes.
-4. **Everything else copies NeverSink's most recent PoE2 filter** at the user's strictness: currently **REGULAR**
-   (2026-12-11). "Most recent" = newest release across FilterBlade (economy-updated and base folders), his GitHub
+4. **Everything else copies NeverSink's most recent PoE2 filter** at the user's strictness: currently **SEMI-STRICT**
+   (2026-12-13; was REGULAR from 2026-12-11). "Most recent" = newest release across FilterBlade (economy-updated and base folders), his GitHub
    releases/head, and his pathofexile.com profile; tie -> FilterBlade's economy-updated copy.
 5. **Only bases verified in game**: listed on poe2db.tw as droppable (no `not_for_sale` etc.) AND present in GGG's
    official trade data (`pathofexile.com/api/trade2/data/items`) or official GGG patch notes. **GGG's "Item Filter

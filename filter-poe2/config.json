@@ -1,7 +1,7 @@
 {
   "_readme": "The user's PoE2 filter rules. Edit here, then run tools/poe2-filter/build.js (or the poe2-filter skill). See .claude/skills/poe2-filter/SKILL.md.",
   "outputName": "SSS-PoE2.filter",
-  "strictness": "REGULAR",
+  "strictness": "SEMI-STRICT",
   "neversinkEconomy": "tmpstandard",
   "highlightRarities": [
     "Normal",
@@ -54,11 +54,11 @@
       "style": "armour"
     },
     {
-      "id": "body-es",
-      "label": "Body Armours: top Energy Shield",
+      "id": "body-evasion",
+      "label": "Body Armours: top Evasion",
       "class": "Body Armours",
-      "tag": "int_armour",
-      "metric": "es",
+      "tag": "dex_armour",
+      "metric": "evasion",
       "top": 2,
       "style": "armour"
     },

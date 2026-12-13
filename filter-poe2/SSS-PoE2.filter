@@ -1,13 +1,13 @@
 #===============================================================================================================
-# SSS-PoE2: NeverSink's PoE2 filter 1.0.0a.2026.347.1 (fb-economy) at REGULAR
-# + [[SSS]] top dagger / armour base highlights. Built 2026-12-13T11:51:03Z. Bases from poe2db (2026-12-13), stats from GGG's game data 1.0.0.1.
+# SSS-PoE2: NeverSink's PoE2 filter 1.0.0a.2026.347.1 (fb-economy) at SEMI-STRICT
+# + [[SSS]] top dagger / armour base highlights. Built 2026-12-13T17:52:08Z. Bases from poe2db (2026-12-13), stats from GGG's game data 1.0.0.1.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
 # GGG patch fixes on NeverSink's part (filter-poe2/ggg): 2 removed item names taken out, 0 renamed, 0 "Shields"-style split classes expanded, 0 emptied rules off.
 #===============================================================================================================
 # NeverSink's Indepth Loot Filter - for Path of Exile 2
 #===============================================================================================================
 # VERSION:  1.0.0a.2026.347.1
-# TYPE:     1-REGULAR
+# TYPE:     2-SEMI-STRICT
 # STYLE:    DEFAULT
 # AUTHOR:   NeverSink
 # BUILDNOTES: Filter generated with NeverSink's FilterpolishZ and the domainlanguage Exo.
@@ -5578,12 +5578,12 @@ Show # SSS boots-evasion-es IL80+ 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-# Body Armours: top Energy Shield
-Show # SSS body-es IL1-4 BEST Normal
+# Body Armours: top Evasion
+Show # SSS body-evasion IL1-3 BEST Normal
 	ItemLevel >= 1
-	ItemLevel <= 4
+	ItemLevel <= 3
 	Class == "Body Armours"
-	BaseType == "Tattered Robe"
+	BaseType == "Leather Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -5593,11 +5593,11 @@ Show # SSS body-es IL1-4 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL1-4 BEST Magic
+Show # SSS body-evasion IL1-3 BEST Magic
 	ItemLevel >= 1
-	ItemLevel <= 4
+	ItemLevel <= 3
 	Class == "Body Armours"
-	BaseType == "Tattered Robe"
+	BaseType == "Leather Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -5607,11 +5607,11 @@ Show # SSS body-es IL1-4 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL1-4 BEST Rare
+Show # SSS body-evasion IL1-3 BEST Rare
 	ItemLevel >= 1
-	ItemLevel <= 4
+	ItemLevel <= 3
 	Class == "Body Armours"
-	BaseType == "Tattered Robe"
+	BaseType == "Leather Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -5621,11 +5621,11 @@ Show # SSS body-es IL1-4 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL5-10 BEST Normal
-	ItemLevel >= 5
+Show # SSS body-evasion IL4-10 BEST Normal
+	ItemLevel >= 4
 	ItemLevel <= 10
 	Class == "Body Armours"
-	BaseType == "Feathered Robe"
+	BaseType == "Quilted Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -5635,11 +5635,11 @@ Show # SSS body-es IL5-10 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL5-10 BEST Magic
-	ItemLevel >= 5
+Show # SSS body-evasion IL4-10 BEST Magic
+	ItemLevel >= 4
 	ItemLevel <= 10
 	Class == "Body Armours"
-	BaseType == "Feathered Robe"
+	BaseType == "Quilted Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -5649,11 +5649,11 @@ Show # SSS body-es IL5-10 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL5-10 BEST Rare
-	ItemLevel >= 5
+Show # SSS body-evasion IL4-10 BEST Rare
+	ItemLevel >= 4
 	ItemLevel <= 10
 	Class == "Body Armours"
-	BaseType == "Feathered Robe"
+	BaseType == "Quilted Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -5663,11 +5663,11 @@ Show # SSS body-es IL5-10 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL5-10 2ND Normal
-	ItemLevel >= 5
+Show # SSS body-evasion IL4-10 2ND Normal
+	ItemLevel >= 4
 	ItemLevel <= 10
 	Class == "Body Armours"
-	BaseType == "Tattered Robe"
+	BaseType == "Leather Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -5675,11 +5675,11 @@ Show # SSS body-es IL5-10 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL5-10 2ND Magic
-	ItemLevel >= 5
+Show # SSS body-evasion IL4-10 2ND Magic
+	ItemLevel >= 4
 	ItemLevel <= 10
 	Class == "Body Armours"
-	BaseType == "Tattered Robe"
+	BaseType == "Leather Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -5687,11 +5687,11 @@ Show # SSS body-es IL5-10 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL5-10 2ND Rare
-	ItemLevel >= 5
+Show # SSS body-evasion IL4-10 2ND Rare
+	ItemLevel >= 4
 	ItemLevel <= 10
 	Class == "Body Armours"
-	BaseType == "Tattered Robe"
+	BaseType == "Leather Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -5701,11 +5701,11 @@ Show # SSS body-es IL5-10 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL11-15 BEST Normal
+Show # SSS body-evasion IL11-15 BEST Normal
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Body Armours"
-	BaseType == "Hexer's Robe"
+	BaseType == "Pathfinder Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -5715,11 +5715,11 @@ Show # SSS body-es IL11-15 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL11-15 BEST Magic
+Show # SSS body-evasion IL11-15 BEST Magic
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Body Armours"
-	BaseType == "Hexer's Robe"
+	BaseType == "Pathfinder Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -5729,11 +5729,11 @@ Show # SSS body-es IL11-15 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL11-15 BEST Rare
+Show # SSS body-evasion IL11-15 BEST Rare
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Body Armours"
-	BaseType == "Hexer's Robe"
+	BaseType == "Pathfinder Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -5743,11 +5743,11 @@ Show # SSS body-es IL11-15 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL11-15 2ND Normal
+Show # SSS body-evasion IL11-15 2ND Normal
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Body Armours"
-	BaseType == "Feathered Robe"
+	BaseType == "Quilted Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -5755,11 +5755,11 @@ Show # SSS body-es IL11-15 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL11-15 2ND Magic
+Show # SSS body-evasion IL11-15 2ND Magic
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Body Armours"
-	BaseType == "Feathered Robe"
+	BaseType == "Quilted Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -5767,11 +5767,11 @@ Show # SSS body-es IL11-15 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL11-15 2ND Rare
+Show # SSS body-evasion IL11-15 2ND Rare
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Body Armours"
-	BaseType == "Feathered Robe"
+	BaseType == "Quilted Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -5781,11 +5781,11 @@ Show # SSS body-es IL11-15 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL16-21 BEST Normal
+Show # SSS body-evasion IL16-21 BEST Normal
 	ItemLevel >= 16
 	ItemLevel <= 21
 	Class == "Body Armours"
-	BaseType == "Bone Raiment"
+	BaseType == "Shrouded Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -5795,11 +5795,11 @@ Show # SSS body-es IL16-21 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL16-21 BEST Magic
+Show # SSS body-evasion IL16-21 BEST Magic
 	ItemLevel >= 16
 	ItemLevel <= 21
 	Class == "Body Armours"
-	BaseType == "Bone Raiment"
+	BaseType == "Shrouded Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -5809,11 +5809,11 @@ Show # SSS body-es IL16-21 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL16-21 BEST Rare
+Show # SSS body-evasion IL16-21 BEST Rare
 	ItemLevel >= 16
 	ItemLevel <= 21
 	Class == "Body Armours"
-	BaseType == "Bone Raiment"
+	BaseType == "Shrouded Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -5823,11 +5823,11 @@ Show # SSS body-es IL16-21 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL16-21 2ND Normal
+Show # SSS body-evasion IL16-21 2ND Normal
 	ItemLevel >= 16
 	ItemLevel <= 21
 	Class == "Body Armours"
-	BaseType == "Hexer's Robe"
+	BaseType == "Pathfinder Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -5835,11 +5835,11 @@ Show # SSS body-es IL16-21 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL16-21 2ND Magic
+Show # SSS body-evasion IL16-21 2ND Magic
 	ItemLevel >= 16
 	ItemLevel <= 21
 	Class == "Body Armours"
-	BaseType == "Hexer's Robe"
+	BaseType == "Pathfinder Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -5847,11 +5847,11 @@ Show # SSS body-es IL16-21 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL16-21 2ND Rare
+Show # SSS body-evasion IL16-21 2ND Rare
 	ItemLevel >= 16
 	ItemLevel <= 21
 	Class == "Body Armours"
-	BaseType == "Hexer's Robe"
+	BaseType == "Pathfinder Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -5861,11 +5861,11 @@ Show # SSS body-es IL16-21 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL22-27 BEST Normal
+Show # SSS body-evasion IL22-25 BEST Normal
 	ItemLevel >= 22
-	ItemLevel <= 27
+	ItemLevel <= 25
 	Class == "Body Armours"
-	BaseType == "Silk Robe"
+	BaseType == "Rhoahide Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -5875,11 +5875,11 @@ Show # SSS body-es IL22-27 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL22-27 BEST Magic
+Show # SSS body-evasion IL22-25 BEST Magic
 	ItemLevel >= 22
-	ItemLevel <= 27
+	ItemLevel <= 25
 	Class == "Body Armours"
-	BaseType == "Silk Robe"
+	BaseType == "Rhoahide Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -5889,11 +5889,11 @@ Show # SSS body-es IL22-27 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL22-27 BEST Rare
+Show # SSS body-evasion IL22-25 BEST Rare
 	ItemLevel >= 22
-	ItemLevel <= 27
+	ItemLevel <= 25
 	Class == "Body Armours"
-	BaseType == "Silk Robe"
+	BaseType == "Rhoahide Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -5903,11 +5903,11 @@ Show # SSS body-es IL22-27 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL22-27 2ND Normal
+Show # SSS body-evasion IL22-25 2ND Normal
 	ItemLevel >= 22
-	ItemLevel <= 27
+	ItemLevel <= 25
 	Class == "Body Armours"
-	BaseType == "Bone Raiment"
+	BaseType == "Shrouded Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -5915,11 +5915,11 @@ Show # SSS body-es IL22-27 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL22-27 2ND Magic
+Show # SSS body-evasion IL22-25 2ND Magic
 	ItemLevel >= 22
-	ItemLevel <= 27
+	ItemLevel <= 25
 	Class == "Body Armours"
-	BaseType == "Bone Raiment"
+	BaseType == "Shrouded Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -5927,11 +5927,11 @@ Show # SSS body-es IL22-27 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL22-27 2ND Rare
+Show # SSS body-evasion IL22-25 2ND Rare
 	ItemLevel >= 22
-	ItemLevel <= 27
+	ItemLevel <= 25
 	Class == "Body Armours"
-	BaseType == "Bone Raiment"
+	BaseType == "Shrouded Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -5941,11 +5941,11 @@ Show # SSS body-es IL22-27 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL28-32 BEST Normal
-	ItemLevel >= 28
+Show # SSS body-evasion IL26-32 BEST Normal
+	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Body Armours"
-	BaseType == "Keth Raiment"
+	BaseType == "Studded Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -5955,11 +5955,11 @@ Show # SSS body-es IL28-32 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL28-32 BEST Magic
-	ItemLevel >= 28
+Show # SSS body-evasion IL26-32 BEST Magic
+	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Body Armours"
-	BaseType == "Keth Raiment"
+	BaseType == "Studded Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -5969,11 +5969,11 @@ Show # SSS body-es IL28-32 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL28-32 BEST Rare
-	ItemLevel >= 28
+Show # SSS body-evasion IL26-32 BEST Rare
+	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Body Armours"
-	BaseType == "Keth Raiment"
+	BaseType == "Studded Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -5983,11 +5983,11 @@ Show # SSS body-es IL28-32 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL28-32 2ND Normal
-	ItemLevel >= 28
+Show # SSS body-evasion IL26-32 2ND Normal
+	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Body Armours"
-	BaseType == "Silk Robe"
+	BaseType == "Rhoahide Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -5995,11 +5995,11 @@ Show # SSS body-es IL28-32 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL28-32 2ND Magic
-	ItemLevel >= 28
+Show # SSS body-evasion IL26-32 2ND Magic
+	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Body Armours"
-	BaseType == "Silk Robe"
+	BaseType == "Rhoahide Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -6007,11 +6007,11 @@ Show # SSS body-es IL28-32 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL28-32 2ND Rare
-	ItemLevel >= 28
+Show # SSS body-evasion IL26-32 2ND Rare
+	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Body Armours"
-	BaseType == "Silk Robe"
+	BaseType == "Rhoahide Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -6021,11 +6021,11 @@ Show # SSS body-es IL28-32 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL33-39 BEST Normal
+Show # SSS body-evasion IL33-35 BEST Normal
 	ItemLevel >= 33
-	ItemLevel <= 39
+	ItemLevel <= 35
 	Class == "Body Armours"
-	BaseType == "Votive Raiment"
+	BaseType == "Scout's Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -6035,11 +6035,11 @@ Show # SSS body-es IL33-39 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL33-39 BEST Magic
+Show # SSS body-evasion IL33-35 BEST Magic
 	ItemLevel >= 33
-	ItemLevel <= 39
+	ItemLevel <= 35
 	Class == "Body Armours"
-	BaseType == "Votive Raiment"
+	BaseType == "Scout's Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -6049,11 +6049,11 @@ Show # SSS body-es IL33-39 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL33-39 BEST Rare
+Show # SSS body-evasion IL33-35 BEST Rare
 	ItemLevel >= 33
-	ItemLevel <= 39
+	ItemLevel <= 35
 	Class == "Body Armours"
-	BaseType == "Votive Raiment"
+	BaseType == "Scout's Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -6063,11 +6063,11 @@ Show # SSS body-es IL33-39 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL33-39 2ND Normal
+Show # SSS body-evasion IL33-35 2ND Normal
 	ItemLevel >= 33
-	ItemLevel <= 39
+	ItemLevel <= 35
 	Class == "Body Armours"
-	BaseType == "Keth Raiment"
+	BaseType == "Studded Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -6075,11 +6075,11 @@ Show # SSS body-es IL33-39 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL33-39 2ND Magic
+Show # SSS body-evasion IL33-35 2ND Magic
 	ItemLevel >= 33
-	ItemLevel <= 39
+	ItemLevel <= 35
 	Class == "Body Armours"
-	BaseType == "Keth Raiment"
+	BaseType == "Studded Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -6087,11 +6087,11 @@ Show # SSS body-es IL33-39 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL33-39 2ND Rare
+Show # SSS body-evasion IL33-35 2ND Rare
 	ItemLevel >= 33
-	ItemLevel <= 39
+	ItemLevel <= 35
 	Class == "Body Armours"
-	BaseType == "Keth Raiment"
+	BaseType == "Studded Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -6101,11 +6101,11 @@ Show # SSS body-es IL33-39 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL40-44 BEST Normal
-	ItemLevel >= 40
+Show # SSS body-evasion IL36-44 BEST Normal
+	ItemLevel >= 36
 	ItemLevel <= 44
 	Class == "Body Armours"
-	BaseType == "Altar Robe"
+	BaseType == "Serpentscale Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -6115,11 +6115,11 @@ Show # SSS body-es IL40-44 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL40-44 BEST Magic
-	ItemLevel >= 40
+Show # SSS body-evasion IL36-44 BEST Magic
+	ItemLevel >= 36
 	ItemLevel <= 44
 	Class == "Body Armours"
-	BaseType == "Altar Robe"
+	BaseType == "Serpentscale Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -6129,11 +6129,11 @@ Show # SSS body-es IL40-44 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL40-44 BEST Rare
-	ItemLevel >= 40
+Show # SSS body-evasion IL36-44 BEST Rare
+	ItemLevel >= 36
 	ItemLevel <= 44
 	Class == "Body Armours"
-	BaseType == "Altar Robe"
+	BaseType == "Serpentscale Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -6143,11 +6143,11 @@ Show # SSS body-es IL40-44 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL40-44 2ND Normal
-	ItemLevel >= 40
+Show # SSS body-evasion IL36-44 2ND Normal
+	ItemLevel >= 36
 	ItemLevel <= 44
 	Class == "Body Armours"
-	BaseType == "Votive Raiment"
+	BaseType == "Scout's Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -6155,11 +6155,11 @@ Show # SSS body-es IL40-44 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL40-44 2ND Magic
-	ItemLevel >= 40
+Show # SSS body-evasion IL36-44 2ND Magic
+	ItemLevel >= 36
 	ItemLevel <= 44
 	Class == "Body Armours"
-	BaseType == "Votive Raiment"
+	BaseType == "Scout's Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -6167,11 +6167,11 @@ Show # SSS body-es IL40-44 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL40-44 2ND Rare
-	ItemLevel >= 40
+Show # SSS body-evasion IL36-44 2ND Rare
+	ItemLevel >= 36
 	ItemLevel <= 44
 	Class == "Body Armours"
-	BaseType == "Votive Raiment"
+	BaseType == "Scout's Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -6181,11 +6181,11 @@ Show # SSS body-es IL40-44 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL45-47 BEST Normal
+Show # SSS body-evasion IL45-47 BEST Normal
 	ItemLevel >= 45
 	ItemLevel <= 47
 	Class == "Body Armours"
-	BaseType == "Avian Robe" "Elementalist Robe"
+	BaseType == "Corsair Vest" "Patchwork Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -6195,11 +6195,11 @@ Show # SSS body-es IL45-47 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL45-47 BEST Magic
+Show # SSS body-evasion IL45-47 BEST Magic
 	ItemLevel >= 45
 	ItemLevel <= 47
 	Class == "Body Armours"
-	BaseType == "Avian Robe" "Elementalist Robe"
+	BaseType == "Corsair Vest" "Patchwork Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -6209,11 +6209,11 @@ Show # SSS body-es IL45-47 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL45-47 BEST Rare
+Show # SSS body-evasion IL45-47 BEST Rare
 	ItemLevel >= 45
 	ItemLevel <= 47
 	Class == "Body Armours"
-	BaseType == "Avian Robe" "Elementalist Robe"
+	BaseType == "Corsair Vest" "Patchwork Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -6223,11 +6223,11 @@ Show # SSS body-es IL45-47 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL48-48 BEST Normal
+Show # SSS body-evasion IL48-50 BEST Normal
 	ItemLevel >= 48
-	ItemLevel <= 48
+	ItemLevel <= 50
 	Class == "Body Armours"
-	BaseType == "Cursespeaker's Robe"
+	BaseType == "Hunting Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -6237,11 +6237,11 @@ Show # SSS body-es IL48-48 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL48-48 BEST Magic
+Show # SSS body-evasion IL48-50 BEST Magic
 	ItemLevel >= 48
-	ItemLevel <= 48
+	ItemLevel <= 50
 	Class == "Body Armours"
-	BaseType == "Cursespeaker's Robe"
+	BaseType == "Hunting Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -6251,11 +6251,11 @@ Show # SSS body-es IL48-48 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL48-48 BEST Rare
+Show # SSS body-evasion IL48-50 BEST Rare
 	ItemLevel >= 48
-	ItemLevel <= 48
+	ItemLevel <= 50
 	Class == "Body Armours"
-	BaseType == "Cursespeaker's Robe"
+	BaseType == "Hunting Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -6265,11 +6265,11 @@ Show # SSS body-es IL48-48 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL48-48 2ND Normal
+Show # SSS body-evasion IL48-50 2ND Normal
 	ItemLevel >= 48
-	ItemLevel <= 48
+	ItemLevel <= 50
 	Class == "Body Armours"
-	BaseType == "Avian Robe" "Elementalist Robe"
+	BaseType == "Corsair Vest" "Patchwork Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -6277,11 +6277,11 @@ Show # SSS body-es IL48-48 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL48-48 2ND Magic
+Show # SSS body-evasion IL48-50 2ND Magic
 	ItemLevel >= 48
-	ItemLevel <= 48
+	ItemLevel <= 50
 	Class == "Body Armours"
-	BaseType == "Avian Robe" "Elementalist Robe"
+	BaseType == "Corsair Vest" "Patchwork Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -6289,11 +6289,11 @@ Show # SSS body-es IL48-48 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL48-48 2ND Rare
+Show # SSS body-evasion IL48-50 2ND Rare
 	ItemLevel >= 48
-	ItemLevel <= 48
+	ItemLevel <= 50
 	Class == "Body Armours"
-	BaseType == "Avian Robe" "Elementalist Robe"
+	BaseType == "Corsair Vest" "Patchwork Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -6303,91 +6303,11 @@ Show # SSS body-es IL48-48 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL49-50 BEST Normal
-	ItemLevel >= 49
-	ItemLevel <= 50
-	Class == "Body Armours"
-	BaseType == "Mystic Raiment"
-	Rarity Normal
-	SetTextColor 200 200 200 255
-	SetFontSize 40
-	SetBorderColor 0 180 210 255
-	SetBackgroundColor 0 45 90 180
-	PlayAlertSound 2 200
-	PlayEffect Cyan Temp
-	MinimapIcon 1 Cyan Diamond
-
-Show # SSS body-es IL49-50 BEST Magic
-	ItemLevel >= 49
-	ItemLevel <= 50
-	Class == "Body Armours"
-	BaseType == "Mystic Raiment"
-	Rarity Magic
-	SetTextColor 136 136 255 255
-	SetFontSize 45
-	SetBorderColor 0 220 255 255
-	SetBackgroundColor 0 45 90 240
-	PlayAlertSound 2 300
-	PlayEffect Cyan
-	MinimapIcon 0 Cyan Diamond
-
-Show # SSS body-es IL49-50 BEST Rare
-	ItemLevel >= 49
-	ItemLevel <= 50
-	Class == "Body Armours"
-	BaseType == "Mystic Raiment"
-	Rarity Rare
-	SetTextColor 255 255 119 255
-	SetFontSize 45
-	SetBorderColor 80 240 255 255
-	SetBackgroundColor 0 70 140 255
-	PlayAlertSound 2 300
-	PlayEffect Cyan
-	MinimapIcon 0 Cyan Diamond
-
-Show # SSS body-es IL49-50 2ND Normal
-	ItemLevel >= 49
-	ItemLevel <= 50
-	Class == "Body Armours"
-	BaseType == "Cursespeaker's Robe"
-	Rarity Normal
-	SetTextColor 200 200 200 255
-	SetFontSize 33
-	SetBorderColor 0 110 135 255
-	SetBackgroundColor 0 28 55 140
-	MinimapIcon 2 Cyan Circle
-
-Show # SSS body-es IL49-50 2ND Magic
-	ItemLevel >= 49
-	ItemLevel <= 50
-	Class == "Body Armours"
-	BaseType == "Cursespeaker's Robe"
-	Rarity Magic
-	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 0 140 170 255
-	SetBackgroundColor 0 28 55 200
-	MinimapIcon 2 Cyan Circle
-
-Show # SSS body-es IL49-50 2ND Rare
-	ItemLevel >= 49
-	ItemLevel <= 50
-	Class == "Body Armours"
-	BaseType == "Cursespeaker's Robe"
-	Rarity Rare
-	SetTextColor 255 255 119 255
-	SetFontSize 42
-	SetBorderColor 0 180 215 255
-	SetBackgroundColor 0 38 75 240
-	PlayAlertSound 5 300
-	PlayEffect Cyan
-	MinimapIcon 1 Cyan Diamond
-
-Show # SSS body-es IL51-53 BEST Normal
+Show # SSS body-evasion IL51-53 BEST Normal
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Body Armours"
-	BaseType == "Luxurious Robe"
+	BaseType == "Riding Coat" "Smuggler Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -6397,11 +6317,11 @@ Show # SSS body-es IL51-53 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL51-53 BEST Magic
+Show # SSS body-evasion IL51-53 BEST Magic
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Body Armours"
-	BaseType == "Luxurious Robe"
+	BaseType == "Riding Coat" "Smuggler Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -6411,11 +6331,11 @@ Show # SSS body-es IL51-53 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL51-53 BEST Rare
+Show # SSS body-evasion IL51-53 BEST Rare
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Body Armours"
-	BaseType == "Luxurious Robe"
+	BaseType == "Riding Coat" "Smuggler Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -6425,49 +6345,11 @@ Show # SSS body-es IL51-53 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL51-53 2ND Normal
-	ItemLevel >= 51
-	ItemLevel <= 53
-	Class == "Body Armours"
-	BaseType == "Mystic Raiment"
-	Rarity Normal
-	SetTextColor 200 200 200 255
-	SetFontSize 33
-	SetBorderColor 0 110 135 255
-	SetBackgroundColor 0 28 55 140
-	MinimapIcon 2 Cyan Circle
-
-Show # SSS body-es IL51-53 2ND Magic
-	ItemLevel >= 51
-	ItemLevel <= 53
-	Class == "Body Armours"
-	BaseType == "Mystic Raiment"
-	Rarity Magic
-	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 0 140 170 255
-	SetBackgroundColor 0 28 55 200
-	MinimapIcon 2 Cyan Circle
-
-Show # SSS body-es IL51-53 2ND Rare
-	ItemLevel >= 51
-	ItemLevel <= 53
-	Class == "Body Armours"
-	BaseType == "Mystic Raiment"
-	Rarity Rare
-	SetTextColor 255 255 119 255
-	SetFontSize 42
-	SetBorderColor 0 180 215 255
-	SetBackgroundColor 0 38 75 240
-	PlayAlertSound 5 300
-	PlayEffect Cyan
-	MinimapIcon 1 Cyan Diamond
-
-Show # SSS body-es IL54-57 BEST Normal
+Show # SSS body-evasion IL54-57 BEST Normal
 	ItemLevel >= 54
 	ItemLevel <= 57
 	Class == "Body Armours"
-	BaseType == "Imperial Robe"
+	BaseType == "Strider Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -6477,11 +6359,11 @@ Show # SSS body-es IL54-57 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL54-57 BEST Magic
+Show # SSS body-evasion IL54-57 BEST Magic
 	ItemLevel >= 54
 	ItemLevel <= 57
 	Class == "Body Armours"
-	BaseType == "Imperial Robe"
+	BaseType == "Strider Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -6491,11 +6373,11 @@ Show # SSS body-es IL54-57 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL54-57 BEST Rare
+Show # SSS body-evasion IL54-57 BEST Rare
 	ItemLevel >= 54
 	ItemLevel <= 57
 	Class == "Body Armours"
-	BaseType == "Imperial Robe"
+	BaseType == "Strider Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -6505,11 +6387,11 @@ Show # SSS body-es IL54-57 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL54-57 2ND Normal
+Show # SSS body-evasion IL54-57 2ND Normal
 	ItemLevel >= 54
 	ItemLevel <= 57
 	Class == "Body Armours"
-	BaseType == "Luxurious Robe"
+	BaseType == "Riding Coat" "Smuggler Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -6517,11 +6399,11 @@ Show # SSS body-es IL54-57 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL54-57 2ND Magic
+Show # SSS body-evasion IL54-57 2ND Magic
 	ItemLevel >= 54
 	ItemLevel <= 57
 	Class == "Body Armours"
-	BaseType == "Luxurious Robe"
+	BaseType == "Riding Coat" "Smuggler Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -6529,11 +6411,11 @@ Show # SSS body-es IL54-57 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL54-57 2ND Rare
+Show # SSS body-evasion IL54-57 2ND Rare
 	ItemLevel >= 54
 	ItemLevel <= 57
 	Class == "Body Armours"
-	BaseType == "Luxurious Robe"
+	BaseType == "Riding Coat" "Smuggler Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -6543,11 +6425,11 @@ Show # SSS body-es IL54-57 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL58-60 BEST Normal
+Show # SSS body-evasion IL58-60 BEST Normal
 	ItemLevel >= 58
 	ItemLevel <= 60
 	Class == "Body Armours"
-	BaseType == "Scholar's Raiment"
+	BaseType == "Hardleather Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -6557,11 +6439,11 @@ Show # SSS body-es IL58-60 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL58-60 BEST Magic
+Show # SSS body-evasion IL58-60 BEST Magic
 	ItemLevel >= 58
 	ItemLevel <= 60
 	Class == "Body Armours"
-	BaseType == "Scholar's Raiment"
+	BaseType == "Hardleather Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -6571,11 +6453,11 @@ Show # SSS body-es IL58-60 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL58-60 BEST Rare
+Show # SSS body-evasion IL58-60 BEST Rare
 	ItemLevel >= 58
 	ItemLevel <= 60
 	Class == "Body Armours"
-	BaseType == "Scholar's Raiment"
+	BaseType == "Hardleather Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -6585,11 +6467,11 @@ Show # SSS body-es IL58-60 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL58-60 2ND Normal
+Show # SSS body-evasion IL58-60 2ND Normal
 	ItemLevel >= 58
 	ItemLevel <= 60
 	Class == "Body Armours"
-	BaseType == "Imperial Robe"
+	BaseType == "Strider Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -6597,11 +6479,11 @@ Show # SSS body-es IL58-60 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL58-60 2ND Magic
+Show # SSS body-evasion IL58-60 2ND Magic
 	ItemLevel >= 58
 	ItemLevel <= 60
 	Class == "Body Armours"
-	BaseType == "Imperial Robe"
+	BaseType == "Strider Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -6609,11 +6491,11 @@ Show # SSS body-es IL58-60 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL58-60 2ND Rare
+Show # SSS body-evasion IL58-60 2ND Rare
 	ItemLevel >= 58
 	ItemLevel <= 60
 	Class == "Body Armours"
-	BaseType == "Imperial Robe"
+	BaseType == "Strider Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -6623,11 +6505,11 @@ Show # SSS body-es IL58-60 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL61-64 BEST Normal
+Show # SSS body-evasion IL61-64 BEST Normal
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Body Armours"
-	BaseType == "Havoc Raiment"
+	BaseType == "Exquisite Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -6637,11 +6519,11 @@ Show # SSS body-es IL61-64 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL61-64 BEST Magic
+Show # SSS body-evasion IL61-64 BEST Magic
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Body Armours"
-	BaseType == "Havoc Raiment"
+	BaseType == "Exquisite Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -6651,11 +6533,11 @@ Show # SSS body-es IL61-64 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL61-64 BEST Rare
+Show # SSS body-evasion IL61-64 BEST Rare
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Body Armours"
-	BaseType == "Havoc Raiment"
+	BaseType == "Exquisite Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -6665,11 +6547,11 @@ Show # SSS body-es IL61-64 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL61-64 2ND Normal
+Show # SSS body-evasion IL61-64 2ND Normal
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Body Armours"
-	BaseType == "Scholar's Raiment"
+	BaseType == "Hardleather Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -6677,11 +6559,11 @@ Show # SSS body-es IL61-64 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL61-64 2ND Magic
+Show # SSS body-evasion IL61-64 2ND Magic
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Body Armours"
-	BaseType == "Scholar's Raiment"
+	BaseType == "Hardleather Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -6689,11 +6571,11 @@ Show # SSS body-es IL61-64 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL61-64 2ND Rare
+Show # SSS body-evasion IL61-64 2ND Rare
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Body Armours"
-	BaseType == "Scholar's Raiment"
+	BaseType == "Hardleather Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -6703,11 +6585,11 @@ Show # SSS body-es IL61-64 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL65-66 BEST Normal
+Show # SSS body-evasion IL65-66 BEST Normal
 	ItemLevel >= 65
 	ItemLevel <= 66
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Swiftstalker Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -6717,11 +6599,11 @@ Show # SSS body-es IL65-66 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL65-66 BEST Magic
+Show # SSS body-evasion IL65-66 BEST Magic
 	ItemLevel >= 65
 	ItemLevel <= 66
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Swiftstalker Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -6731,11 +6613,11 @@ Show # SSS body-es IL65-66 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL65-66 BEST Rare
+Show # SSS body-evasion IL65-66 BEST Rare
 	ItemLevel >= 65
 	ItemLevel <= 66
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Swiftstalker Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -6745,11 +6627,11 @@ Show # SSS body-es IL65-66 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL65-66 2ND Normal
+Show # SSS body-evasion IL65-66 2ND Normal
 	ItemLevel >= 65
 	ItemLevel <= 66
 	Class == "Body Armours"
-	BaseType == "Havoc Raiment"
+	BaseType == "Exquisite Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -6757,11 +6639,11 @@ Show # SSS body-es IL65-66 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL65-66 2ND Magic
+Show # SSS body-evasion IL65-66 2ND Magic
 	ItemLevel >= 65
 	ItemLevel <= 66
 	Class == "Body Armours"
-	BaseType == "Havoc Raiment"
+	BaseType == "Exquisite Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -6769,11 +6651,11 @@ Show # SSS body-es IL65-66 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL65-66 2ND Rare
+Show # SSS body-evasion IL65-66 2ND Rare
 	ItemLevel >= 65
 	ItemLevel <= 66
 	Class == "Body Armours"
-	BaseType == "Havoc Raiment"
+	BaseType == "Exquisite Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -6783,11 +6665,11 @@ Show # SSS body-es IL65-66 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL67-69 BEST Normal
+Show # SSS body-evasion IL67-69 BEST Normal
 	ItemLevel >= 67
 	ItemLevel <= 69
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Swiftstalker Coat" "Belted Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -6797,11 +6679,11 @@ Show # SSS body-es IL67-69 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL67-69 BEST Magic
+Show # SSS body-evasion IL67-69 BEST Magic
 	ItemLevel >= 67
 	ItemLevel <= 69
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Swiftstalker Coat" "Belted Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -6811,11 +6693,11 @@ Show # SSS body-es IL67-69 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL67-69 BEST Rare
+Show # SSS body-evasion IL67-69 BEST Rare
 	ItemLevel >= 67
 	ItemLevel <= 69
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Swiftstalker Coat" "Belted Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -6825,11 +6707,53 @@ Show # SSS body-es IL67-69 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL67-69 2ND Normal
-	ItemLevel >= 67
-	ItemLevel <= 69
+Show # SSS body-evasion IL70-72 BEST Normal
+	ItemLevel >= 70
+	ItemLevel <= 72
 	Class == "Body Armours"
-	BaseType == "Arcane Raiment"
+	BaseType == "Slipstrike Vest"
+	Rarity Normal
+	SetTextColor 200 200 200 255
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
+
+Show # SSS body-evasion IL70-72 BEST Magic
+	ItemLevel >= 70
+	ItemLevel <= 72
+	Class == "Body Armours"
+	BaseType == "Slipstrike Vest"
+	Rarity Magic
+	SetTextColor 136 136 255 255
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
+
+Show # SSS body-evasion IL70-72 BEST Rare
+	ItemLevel >= 70
+	ItemLevel <= 72
+	Class == "Body Armours"
+	BaseType == "Slipstrike Vest"
+	Rarity Rare
+	SetTextColor 255 255 119 255
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
+
+Show # SSS body-evasion IL70-72 2ND Normal
+	ItemLevel >= 70
+	ItemLevel <= 72
+	Class == "Body Armours"
+	BaseType == "Swiftstalker Coat" "Belted Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -6837,11 +6761,11 @@ Show # SSS body-es IL67-69 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL67-69 2ND Magic
-	ItemLevel >= 67
-	ItemLevel <= 69
+Show # SSS body-evasion IL70-72 2ND Magic
+	ItemLevel >= 70
+	ItemLevel <= 72
 	Class == "Body Armours"
-	BaseType == "Arcane Raiment"
+	BaseType == "Swiftstalker Coat" "Belted Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -6849,11 +6773,11 @@ Show # SSS body-es IL67-69 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL67-69 2ND Rare
-	ItemLevel >= 67
-	ItemLevel <= 69
+Show # SSS body-evasion IL70-72 2ND Rare
+	ItemLevel >= 70
+	ItemLevel <= 72
 	Class == "Body Armours"
-	BaseType == "Arcane Raiment"
+	BaseType == "Swiftstalker Coat" "Belted Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -6863,11 +6787,11 @@ Show # SSS body-es IL67-69 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL70-74 BEST Normal
-	ItemLevel >= 70
+Show # SSS body-evasion IL73-74 BEST Normal
+	ItemLevel >= 73
 	ItemLevel <= 74
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Slipstrike Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -6877,11 +6801,11 @@ Show # SSS body-es IL70-74 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL70-74 BEST Magic
-	ItemLevel >= 70
+Show # SSS body-evasion IL73-74 BEST Magic
+	ItemLevel >= 73
 	ItemLevel <= 74
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Slipstrike Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -6891,11 +6815,11 @@ Show # SSS body-es IL70-74 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL70-74 BEST Rare
-	ItemLevel >= 70
+Show # SSS body-evasion IL73-74 BEST Rare
+	ItemLevel >= 73
 	ItemLevel <= 74
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Slipstrike Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -6905,11 +6829,11 @@ Show # SSS body-es IL70-74 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL70-74 2ND Normal
-	ItemLevel >= 70
+Show # SSS body-evasion IL73-74 2ND Normal
+	ItemLevel >= 73
 	ItemLevel <= 74
 	Class == "Body Armours"
-	BaseType == "Flowing Raiment"
+	BaseType == "Swiftstalker Coat" "Belted Coat" "Adorned Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -6917,11 +6841,11 @@ Show # SSS body-es IL70-74 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL70-74 2ND Magic
-	ItemLevel >= 70
+Show # SSS body-evasion IL73-74 2ND Magic
+	ItemLevel >= 73
 	ItemLevel <= 74
 	Class == "Body Armours"
-	BaseType == "Flowing Raiment"
+	BaseType == "Swiftstalker Coat" "Belted Coat" "Adorned Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -6929,11 +6853,11 @@ Show # SSS body-es IL70-74 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL70-74 2ND Rare
-	ItemLevel >= 70
+Show # SSS body-evasion IL73-74 2ND Rare
+	ItemLevel >= 73
 	ItemLevel <= 74
 	Class == "Body Armours"
-	BaseType == "Flowing Raiment"
+	BaseType == "Swiftstalker Coat" "Belted Coat" "Adorned Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -6943,11 +6867,11 @@ Show # SSS body-es IL70-74 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL75-79 BEST Normal
+Show # SSS body-evasion IL75-79 BEST Normal
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Slipstrike Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -6957,11 +6881,11 @@ Show # SSS body-es IL75-79 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL75-79 BEST Magic
+Show # SSS body-evasion IL75-79 BEST Magic
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Slipstrike Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -6971,11 +6895,11 @@ Show # SSS body-es IL75-79 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL75-79 BEST Rare
+Show # SSS body-evasion IL75-79 BEST Rare
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Slipstrike Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -6985,11 +6909,11 @@ Show # SSS body-es IL75-79 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL75-79 2ND Normal
+Show # SSS body-evasion IL75-79 2ND Normal
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Body Armours"
-	BaseType == "Flowing Raiment" "Sacramental Robe"
+	BaseType == "Swiftstalker Coat" "Belted Coat" "Adorned Coat" "Wyrmscale Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -6997,11 +6921,11 @@ Show # SSS body-es IL75-79 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL75-79 2ND Magic
+Show # SSS body-evasion IL75-79 2ND Magic
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Body Armours"
-	BaseType == "Flowing Raiment" "Sacramental Robe"
+	BaseType == "Swiftstalker Coat" "Belted Coat" "Adorned Coat" "Wyrmscale Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -7009,11 +6933,11 @@ Show # SSS body-es IL75-79 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL75-79 2ND Rare
+Show # SSS body-evasion IL75-79 2ND Rare
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Body Armours"
-	BaseType == "Flowing Raiment" "Sacramental Robe"
+	BaseType == "Swiftstalker Coat" "Belted Coat" "Adorned Coat" "Wyrmscale Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -7023,10 +6947,10 @@ Show # SSS body-es IL75-79 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL80+ BEST Normal
+Show # SSS body-evasion IL80+ BEST Normal
 	ItemLevel >= 80
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Slipstrike Vest"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7036,10 +6960,10 @@ Show # SSS body-es IL80+ BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS body-es IL80+ BEST Magic
+Show # SSS body-evasion IL80+ BEST Magic
 	ItemLevel >= 80
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Slipstrike Vest"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7049,10 +6973,10 @@ Show # SSS body-es IL80+ BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL80+ BEST Rare
+Show # SSS body-evasion IL80+ BEST Rare
 	ItemLevel >= 80
 	Class == "Body Armours"
-	BaseType == "Vile Robe"
+	BaseType == "Slipstrike Vest"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7062,10 +6986,10 @@ Show # SSS body-es IL80+ BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS body-es IL80+ 2ND Normal
+Show # SSS body-evasion IL80+ 2ND Normal
 	ItemLevel >= 80
 	Class == "Body Armours"
-	BaseType == "Flowing Raiment" "Sacramental Robe" "Feathered Raiment"
+	BaseType == "Swiftstalker Coat" "Belted Coat" "Adorned Coat" "Wyrmscale Coat" "Corsair Coat"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -7073,10 +6997,10 @@ Show # SSS body-es IL80+ 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL80+ 2ND Magic
+Show # SSS body-evasion IL80+ 2ND Magic
 	ItemLevel >= 80
 	Class == "Body Armours"
-	BaseType == "Flowing Raiment" "Sacramental Robe" "Feathered Raiment"
+	BaseType == "Swiftstalker Coat" "Belted Coat" "Adorned Coat" "Wyrmscale Coat" "Corsair Coat"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -7084,10 +7008,10 @@ Show # SSS body-es IL80+ 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS body-es IL80+ 2ND Rare
+Show # SSS body-evasion IL80+ 2ND Rare
 	ItemLevel >= 80
 	Class == "Body Armours"
-	BaseType == "Flowing Raiment" "Sacramental Robe" "Feathered Raiment"
+	BaseType == "Swiftstalker Coat" "Belted Coat" "Adorned Coat" "Wyrmscale Coat" "Corsair Coat"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -11183,18 +11107,18 @@ Show # %D5 $type->endgame->flasks $tier->toplevelflasks
 	SetBorderColor 245 175 0
 	SetBackgroundColor 10 60 40
 
-Show # %D1 $type->endgame->flasks $tier->earlymappinglifemana !typebased_flaskcharms
-	Mirrored False
-	Corrupted False
-	Quality 0
-	ItemLevel >= 65
-	Rarity Normal Magic
-	BaseType == "Ultimate Life Flask" "Ultimate Mana Flask"
-	AreaLevel >= 65
-	AreaLevel <= 67
-	SetFontSize 40
-	SetBorderColor 100 100 100
-	SetBackgroundColor 10 60 40
+#Show # %D1 $type->endgame->flasks $tier->earlymappinglifemana !typebased_flaskcharms
+#	Mirrored False
+#	Corrupted False
+#	Quality 0
+#	ItemLevel >= 65
+#	Rarity Normal Magic
+#	BaseType == "Ultimate Life Flask" "Ultimate Mana Flask"
+#	AreaLevel >= 65
+#	AreaLevel <= 67
+#	SetFontSize 40
+#	SetBorderColor 100 100 100
+#	SetBackgroundColor 10 60 40
 
 #===============================================================================================================
 # [[1000]] Endgame Charms
@@ -11632,14 +11556,14 @@ Show # %D2 $type->endgame->salvagable $tier->socketssmall2 !itemproperty_salvage
 	SetFontSize 35
 	SetBorderColor 127 127 127
 
-Show # %D1 $type->endgame->salvagable $tier->socketsothers !itemproperty_salvage2
-	Sockets > 0
-	UnidentifiedItemTier <= 2
-	Rarity Normal Magic
-	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
-	AreaLevel >= 65
-	SetFontSize 35
-	SetBorderColor 127 127 127
+#Show # %D1 $type->endgame->salvagable $tier->socketsothers !itemproperty_salvage2
+#	Sockets > 0
+#	UnidentifiedItemTier <= 2
+#	Rarity Normal Magic
+#	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+#	AreaLevel >= 65
+#	SetFontSize 35
+#	SetBorderColor 127 127 127
 
 Show # $type->special->alwaysshow $tier->any !exotics_dtier
 	AlwaysShow True
@@ -11855,12 +11779,12 @@ Show # %D4 $type->rr $tier->t3_other !gear_highlightedsize
 
 # !! Waypoint c6.rare.t4.all : "Rare Endgame Items - T4 (55ish+ gear), no tier" : "Rares"
 
-Show # %D1 $type->rr $tier->t4_a1 !gear_weakrare2
-	ItemLevel >= 75
-	Rarity Rare
-	BaseType == "Anima Quarterstaff" "Attuned Focus" "Aureate Targe" "Blunt Quiver" "Buckled Wraps" "Burnished Gauntlets" "Cavalry Bow" "Charged Dirk" "Cinquedea" "Clockwork Trap" "Closed Helm" "Conscripted Instrument" "Corsair Cap" "Covered Sabatons" "Cursed Blade" "Dark Blade" "Decorated Helm" "Defiant Tower Shield" "Deified Crest Shield" "Detailed Mitts" "Edged Buckler" "Embroidered Gloves" "Empyreal Crest Shield" "Esoteric Crossbow" "Execratus Hammer" "Exquisite Vest" "Fierce Greathelm" "Fine Bracers" "Flamberge" "Flared Boots" "Flax Sandals" "Flexile Sabatons" "Furtive Wraps" "Giant Maul" "Gilded Vestments" "Gilt Leggings" "Gladiator Armour" "Glorious Plate" "Goldcast Cuffs" "Gothic Sword" "Graceful Quarterstaff" "Hardleather Coat" "Havoc Raiment" "Heavy Bow" "Helix Spear" "Hexed Blade" "Hungering Longsword" "Hunting Shoes" "Intricate Gloves" "Ironwood Shortbow" "Jade Tiara" "Jaw Trap" "Kalguuran Cuffs" "Lamellar Mail" "Laminate Buckler" "Lavish Crown" "Leatherbound Hood" "Lizardscale Boots" "Lumbering Talisman" "Lumen Mace" "Monastic Garb" "Mortuary Sword" "Mosaic Targe" "Noble Circlet" "Pauascale Gloves" "Phalanx Tower Shield" "Plate Gauntlets" "Precise Greathammer" "Radiant Focus" "Reckoner Jacket" "Reefsteel Greaves" "Refined Trap" "Revered Vestments" "Roaring Talisman" "Sentinel Greathelm" "Serrated Quiver" "Shaded Mask" "Smooth Quarterstaff" "Solid Mask" "Spined Bracers" "Spiral Wraps" "Steelpoint Shoes" "Strider Vest" "Striking Spear" "Studded Sandals" "Titan Mitts" "Torment Club" "Twilight Tiara" "Velour Shoes" "Velvet Cap" "Weaver Leggings" "Wingbeat Talisman"
-	SetFontSize 32
-	SetBackgroundColor 80 80 80 190
+#Show # %D1 $type->rr $tier->t4_a1 !gear_weakrare2
+#	ItemLevel >= 75
+#	Rarity Rare
+#	BaseType == "Anima Quarterstaff" "Attuned Focus" "Aureate Targe" "Blunt Quiver" "Buckled Wraps" "Burnished Gauntlets" "Cavalry Bow" "Charged Dirk" "Cinquedea" "Clockwork Trap" "Closed Helm" "Conscripted Instrument" "Corsair Cap" "Covered Sabatons" "Cursed Blade" "Dark Blade" "Decorated Helm" "Defiant Tower Shield" "Deified Crest Shield" "Detailed Mitts" "Edged Buckler" "Embroidered Gloves" "Empyreal Crest Shield" "Esoteric Crossbow" "Execratus Hammer" "Exquisite Vest" "Fierce Greathelm" "Fine Bracers" "Flamberge" "Flared Boots" "Flax Sandals" "Flexile Sabatons" "Furtive Wraps" "Giant Maul" "Gilded Vestments" "Gilt Leggings" "Gladiator Armour" "Glorious Plate" "Goldcast Cuffs" "Gothic Sword" "Graceful Quarterstaff" "Hardleather Coat" "Havoc Raiment" "Heavy Bow" "Helix Spear" "Hexed Blade" "Hungering Longsword" "Hunting Shoes" "Intricate Gloves" "Ironwood Shortbow" "Jade Tiara" "Jaw Trap" "Kalguuran Cuffs" "Lamellar Mail" "Laminate Buckler" "Lavish Crown" "Leatherbound Hood" "Lizardscale Boots" "Lumbering Talisman" "Lumen Mace" "Monastic Garb" "Mortuary Sword" "Mosaic Targe" "Noble Circlet" "Pauascale Gloves" "Phalanx Tower Shield" "Plate Gauntlets" "Precise Greathammer" "Radiant Focus" "Reckoner Jacket" "Reefsteel Greaves" "Refined Trap" "Revered Vestments" "Roaring Talisman" "Sentinel Greathelm" "Serrated Quiver" "Shaded Mask" "Smooth Quarterstaff" "Solid Mask" "Spined Bracers" "Spiral Wraps" "Steelpoint Shoes" "Strider Vest" "Striking Spear" "Studded Sandals" "Titan Mitts" "Torment Club" "Twilight Tiara" "Velour Shoes" "Velvet Cap" "Weaver Leggings" "Wingbeat Talisman"
+#	SetFontSize 32
+#	SetBackgroundColor 80 80 80 190
 
 Show # %D2 $type->rr $tier->t4_a2 !gear_weakrare1
 	ItemLevel >= 70
@@ -11880,12 +11804,12 @@ Show # %D3 $type->rr $tier->t4_other !gear_weakrare1
 
 # !! Waypoint c6.rare.t5.all : "Rare Endgame Items - T5 (lower), no tier" : "Rares"
 
-Show # %D1 $type->rr $tier->t5_a1 !gear_weakrare2
-	ItemLevel >= 75
-	Rarity Rare
-	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
-	SetFontSize 32
-	SetBackgroundColor 80 80 80 190
+#Show # %D1 $type->rr $tier->t5_a1 !gear_weakrare2
+#	ItemLevel >= 75
+#	Rarity Rare
+#	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+#	SetFontSize 32
+#	SetBackgroundColor 80 80 80 190
 
 Show # %D2 $type->rr $tier->t5_a2 !gear_weakrare2
 	ItemLevel >= 70
@@ -11982,13 +11906,13 @@ Show # %D2 $type->rare->salvagable $tier->socketssmall2 !itemproperty_salvage2
 	SetFontSize 35
 	SetBorderColor 127 127 127
 
-Show # %D1 $type->rare->salvagable $tier->socketsothers !itemproperty_salvage2
-	Sockets > 0
-	ItemLevel >= 65
-	Rarity Rare
-	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
-	SetFontSize 35
-	SetBorderColor 127 127 127
+#Show # %D1 $type->rare->salvagable $tier->socketsothers !itemproperty_salvage2
+#	Sockets > 0
+#	ItemLevel >= 65
+#	Rarity Rare
+#	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
+#	SetFontSize 35
+#	SetBorderColor 127 127 127
 
 #===============================================================================================================
 # [[1700]] Hide Layer 2 - Rare Gear
@@ -13372,7 +13296,7 @@ Show # %H2 $type->currency $tier->supplymagic !currency_supply2
 	SetTextColor 220 175 132
 	SetBorderColor 220 175 132
 
-Show # %H1 $type->currency $tier->supplieslow !currency_supply4
+Hide # %H1 $type->currency $tier->supplieslow !currency_supply4
 	Class == "Incubators" "Stackable Currency"
 	BaseType == "Scroll of Wisdom" "Transmutation Shard"
 	SetFontSize 35
@@ -14960,53 +14884,53 @@ Show # %D5 $type->leveling->firstlevelsmagic $tier->any !gear_highlight4
 	AreaLevel <= 3
 	SetFontSize 38
 
-#Hide # %RH1 $type->leveling->progressivehide $tier->normal1 !utility_minimize
-#	DropLevel < 8
-#	Rarity Normal
-#	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords"
-#	AreaLevel >= 22
-#	SetFontSize 18
-#	SetBackgroundColor 20 20 0 0
+Hide # %RH1 $type->leveling->progressivehide $tier->normal1 !utility_minimize
+	DropLevel < 8
+	Rarity Normal
+	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords"
+	AreaLevel >= 22
+	SetFontSize 18
+	SetBackgroundColor 20 20 0 0
 
-#Hide # %RH1 $type->leveling->progressivehide $tier->normal2 !utility_minimize
-#	DropLevel < 16
-#	Rarity Normal
-#	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords"
-#	AreaLevel >= 30
-#	SetFontSize 18
-#	SetBackgroundColor 20 20 0 0
+Hide # %RH1 $type->leveling->progressivehide $tier->normal2 !utility_minimize
+	DropLevel < 16
+	Rarity Normal
+	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords"
+	AreaLevel >= 30
+	SetFontSize 18
+	SetBackgroundColor 20 20 0 0
 
-#Hide # %RH1 $type->leveling->progressivehide $tier->normal3 !utility_minimize
-#	DropLevel < 24
-#	Rarity Normal
-#	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords"
-#	AreaLevel >= 40
-#	SetFontSize 18
-#	SetBackgroundColor 20 20 0 0
+Hide # %RH1 $type->leveling->progressivehide $tier->normal3 !utility_minimize
+	DropLevel < 24
+	Rarity Normal
+	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords"
+	AreaLevel >= 40
+	SetFontSize 18
+	SetBackgroundColor 20 20 0 0
 
-#Hide # %RH1 $type->leveling->progressivehide $tier->normal4 !utility_minimize
-#	DropLevel < 32
-#	Rarity Normal
-#	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords"
-#	AreaLevel >= 48
-#	SetFontSize 18
-#	SetBackgroundColor 20 20 0 0
+Hide # %RH1 $type->leveling->progressivehide $tier->normal4 !utility_minimize
+	DropLevel < 32
+	Rarity Normal
+	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords"
+	AreaLevel >= 48
+	SetFontSize 18
+	SetBackgroundColor 20 20 0 0
 
-#Hide # %RH1 $type->leveling->progressivehide $tier->normal5 !utility_minimize
-#	DropLevel < 40
-#	Rarity Normal
-#	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords"
-#	AreaLevel >= 56
-#	SetFontSize 18
-#	SetBackgroundColor 20 20 0 0
+Hide # %RH1 $type->leveling->progressivehide $tier->normal5 !utility_minimize
+	DropLevel < 40
+	Rarity Normal
+	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords"
+	AreaLevel >= 56
+	SetFontSize 18
+	SetBackgroundColor 20 20 0 0
 
-#Hide # %RH1 $type->leveling->progressivehide $tier->normal6 !utility_minimize
-#	DropLevel < 44
-#	Rarity Normal
-#	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords"
-#	AreaLevel >= 60
-#	SetFontSize 18
-#	SetBackgroundColor 20 20 0 0
+Hide # %RH1 $type->leveling->progressivehide $tier->normal6 !utility_minimize
+	DropLevel < 44
+	Rarity Normal
+	Class == "Body Armours" "Boots" "Bows" "Bucklers" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords"
+	AreaLevel >= 60
+	SetFontSize 18
+	SetBackgroundColor 20 20 0 0
 
 #Hide # %RH2 $type->leveling->progressivehide $tier->magic1 !utility_minimize
 #	DropLevel < 8
