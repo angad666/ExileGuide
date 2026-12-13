@@ -14,9 +14,9 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
 1. **Weapons**: daggers with the **top 2 physical DPS** bases available at the character's level
    get a special highlight (orange border, purple background, star icon). Quarterstaffs are NOT highlighted (user, 2026-12-12; NeverSink's rules still apply to them).
 2. **Armour**: the **top 2** bases per slot (body, helmet, gloves, boots) for **Evasion/ES hybrid** (`dex_int_armour`)
-   and for **pure Evasion** (`dex_armour`; pure Energy Shield until 2026-12-13) get a highlight (cyan border, dark blue background, diamond icon).
-   Chosen 2026-12-11: hybrid + pure ES only, NOT off-hands (bucklers/foci). **Since 2026-12-13: Evasion/ES hybrid +
-   pure Evasion** (`dex_armour`, metric `evasion`, groups `<slot>-evasion`) in all four slots; **no pure ES** anywhere.
+   and for **pure Energy Shield** (`int_armour`) get a highlight (cyan border, dark blue background, diamond icon).
+   Chosen 2026-12-11: hybrid + pure ES only, NOT off-hands (bucklers/foci). **Body armours** (2026-12-13): pure
+   **Evasion** (`dex_armour`, metric `evasion`, group `body-evasion`) instead of pure ES; helmets/gloves/boots keep pure ES.
    **Best vs 2nd best are styled differently** (2026-12-11): the zone's best base (ties share it) is loud, with a beam,
    a big icon and **NeverSink's lower-tier currency sound (`PlayAlertSound 2 300`, his B/C/D tier: Chaos, Exalted,
    Regal...) on every rarity** (was the Divine Orb sound 6 until the user dropped it 2026-12-12); the 2nd best is smaller and darker (circle icon, sound 3/5 and a short beam on rares only).

@@ -63,29 +63,29 @@
       "style": "armour"
     },
     {
-      "id": "helmet-evasion",
-      "label": "Helmets: top Evasion",
+      "id": "helmet-es",
+      "label": "Helmets: top Energy Shield",
       "class": "Helmets",
-      "tag": "dex_armour",
-      "metric": "evasion",
+      "tag": "int_armour",
+      "metric": "es",
       "top": 2,
       "style": "armour"
     },
     {
-      "id": "gloves-evasion",
-      "label": "Gloves: top Evasion",
+      "id": "gloves-es",
+      "label": "Gloves: top Energy Shield",
       "class": "Gloves",
-      "tag": "dex_armour",
-      "metric": "evasion",
+      "tag": "int_armour",
+      "metric": "es",
       "top": 2,
       "style": "armour"
     },
     {
-      "id": "boots-evasion",
-      "label": "Boots: top Evasion",
+      "id": "boots-es",
+      "label": "Boots: top Energy Shield",
       "class": "Boots",
-      "tag": "dex_armour",
-      "metric": "evasion",
+      "tag": "int_armour",
+      "metric": "es",
       "top": 2,
       "style": "armour"
     }

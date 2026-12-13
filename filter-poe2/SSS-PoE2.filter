@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2: NeverSink's PoE2 filter 1.0.0a.2026.347.1 (fb-economy) at SEMI-STRICT
-# + [[SSS]] top dagger / armour base highlights. Built 2026-12-13T17:52:37Z. Bases from poe2db (2026-12-13), stats from GGG's game data 1.0.0.1.
+# + [[SSS]] top dagger / armour base highlights. Built 2026-12-13T17:52:08Z. Bases from poe2db (2026-12-13), stats from GGG's game data 1.0.0.1.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
 # GGG patch fixes on NeverSink's part (filter-poe2/ggg): 2 removed item names taken out, 0 renamed, 0 "Shields"-style split classes expanded, 0 emptied rules off.
 #===============================================================================================================
@@ -7021,12 +7021,12 @@ Show # SSS body-evasion IL80+ 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-# Helmets: top Evasion
-Show # SSS helmet-evasion IL1-9 BEST Normal
+# Helmets: top Energy Shield
+Show # SSS helmet-es IL1-9 BEST Normal
 	ItemLevel >= 1
 	ItemLevel <= 9
 	Class == "Helmets"
-	BaseType == "Shabby Hood"
+	BaseType == "Twig Circlet"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7036,11 +7036,11 @@ Show # SSS helmet-evasion IL1-9 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL1-9 BEST Magic
+Show # SSS helmet-es IL1-9 BEST Magic
 	ItemLevel >= 1
 	ItemLevel <= 9
 	Class == "Helmets"
-	BaseType == "Shabby Hood"
+	BaseType == "Twig Circlet"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7050,11 +7050,11 @@ Show # SSS helmet-evasion IL1-9 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL1-9 BEST Rare
+Show # SSS helmet-es IL1-9 BEST Rare
 	ItemLevel >= 1
 	ItemLevel <= 9
 	Class == "Helmets"
-	BaseType == "Shabby Hood"
+	BaseType == "Twig Circlet"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7064,11 +7064,11 @@ Show # SSS helmet-evasion IL1-9 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL10-15 BEST Normal
+Show # SSS helmet-es IL10-15 BEST Normal
 	ItemLevel >= 10
 	ItemLevel <= 15
 	Class == "Helmets"
-	BaseType == "Felt Cap"
+	BaseType == "Wicker Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7078,11 +7078,11 @@ Show # SSS helmet-evasion IL10-15 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL10-15 BEST Magic
+Show # SSS helmet-es IL10-15 BEST Magic
 	ItemLevel >= 10
 	ItemLevel <= 15
 	Class == "Helmets"
-	BaseType == "Felt Cap"
+	BaseType == "Wicker Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7092,11 +7092,11 @@ Show # SSS helmet-evasion IL10-15 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL10-15 BEST Rare
+Show # SSS helmet-es IL10-15 BEST Rare
 	ItemLevel >= 10
 	ItemLevel <= 15
 	Class == "Helmets"
-	BaseType == "Felt Cap"
+	BaseType == "Wicker Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7106,11 +7106,11 @@ Show # SSS helmet-evasion IL10-15 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL10-15 2ND Normal
+Show # SSS helmet-es IL10-15 2ND Normal
 	ItemLevel >= 10
 	ItemLevel <= 15
 	Class == "Helmets"
-	BaseType == "Shabby Hood"
+	BaseType == "Twig Circlet"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -7118,11 +7118,11 @@ Show # SSS helmet-evasion IL10-15 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL10-15 2ND Magic
+Show # SSS helmet-es IL10-15 2ND Magic
 	ItemLevel >= 10
 	ItemLevel <= 15
 	Class == "Helmets"
-	BaseType == "Shabby Hood"
+	BaseType == "Twig Circlet"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -7130,11 +7130,11 @@ Show # SSS helmet-evasion IL10-15 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL10-15 2ND Rare
+Show # SSS helmet-es IL10-15 2ND Rare
 	ItemLevel >= 10
 	ItemLevel <= 15
 	Class == "Helmets"
-	BaseType == "Shabby Hood"
+	BaseType == "Twig Circlet"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -7144,11 +7144,11 @@ Show # SSS helmet-evasion IL10-15 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL16-25 BEST Normal
+Show # SSS helmet-es IL16-25 BEST Normal
 	ItemLevel >= 16
 	ItemLevel <= 25
 	Class == "Helmets"
-	BaseType == "Lace Hood"
+	BaseType == "Beaded Circlet"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7158,11 +7158,11 @@ Show # SSS helmet-evasion IL16-25 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL16-25 BEST Magic
+Show # SSS helmet-es IL16-25 BEST Magic
 	ItemLevel >= 16
 	ItemLevel <= 25
 	Class == "Helmets"
-	BaseType == "Lace Hood"
+	BaseType == "Beaded Circlet"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7172,11 +7172,11 @@ Show # SSS helmet-evasion IL16-25 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL16-25 BEST Rare
+Show # SSS helmet-es IL16-25 BEST Rare
 	ItemLevel >= 16
 	ItemLevel <= 25
 	Class == "Helmets"
-	BaseType == "Lace Hood"
+	BaseType == "Beaded Circlet"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7186,11 +7186,11 @@ Show # SSS helmet-evasion IL16-25 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL16-25 2ND Normal
+Show # SSS helmet-es IL16-25 2ND Normal
 	ItemLevel >= 16
 	ItemLevel <= 25
 	Class == "Helmets"
-	BaseType == "Felt Cap"
+	BaseType == "Wicker Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -7198,11 +7198,11 @@ Show # SSS helmet-evasion IL16-25 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL16-25 2ND Magic
+Show # SSS helmet-es IL16-25 2ND Magic
 	ItemLevel >= 16
 	ItemLevel <= 25
 	Class == "Helmets"
-	BaseType == "Felt Cap"
+	BaseType == "Wicker Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -7210,11 +7210,11 @@ Show # SSS helmet-evasion IL16-25 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL16-25 2ND Rare
+Show # SSS helmet-es IL16-25 2ND Rare
 	ItemLevel >= 16
 	ItemLevel <= 25
 	Class == "Helmets"
-	BaseType == "Felt Cap"
+	BaseType == "Wicker Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -7224,11 +7224,11 @@ Show # SSS helmet-evasion IL16-25 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL26-32 BEST Normal
+Show # SSS helmet-es IL26-32 BEST Normal
 	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Helmets"
-	BaseType == "Swathed Cap"
+	BaseType == "Chain Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7238,11 +7238,11 @@ Show # SSS helmet-evasion IL26-32 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL26-32 BEST Magic
+Show # SSS helmet-es IL26-32 BEST Magic
 	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Helmets"
-	BaseType == "Swathed Cap"
+	BaseType == "Chain Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7252,11 +7252,11 @@ Show # SSS helmet-evasion IL26-32 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL26-32 BEST Rare
+Show # SSS helmet-es IL26-32 BEST Rare
 	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Helmets"
-	BaseType == "Swathed Cap"
+	BaseType == "Chain Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7266,11 +7266,11 @@ Show # SSS helmet-evasion IL26-32 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL26-32 2ND Normal
+Show # SSS helmet-es IL26-32 2ND Normal
 	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Helmets"
-	BaseType == "Lace Hood"
+	BaseType == "Beaded Circlet"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -7278,11 +7278,11 @@ Show # SSS helmet-evasion IL26-32 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL26-32 2ND Magic
+Show # SSS helmet-es IL26-32 2ND Magic
 	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Helmets"
-	BaseType == "Lace Hood"
+	BaseType == "Beaded Circlet"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -7290,11 +7290,11 @@ Show # SSS helmet-evasion IL26-32 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL26-32 2ND Rare
+Show # SSS helmet-es IL26-32 2ND Rare
 	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Helmets"
-	BaseType == "Lace Hood"
+	BaseType == "Beaded Circlet"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -7304,11 +7304,11 @@ Show # SSS helmet-evasion IL26-32 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL33-37 BEST Normal
+Show # SSS helmet-es IL33-39 BEST Normal
 	ItemLevel >= 33
-	ItemLevel <= 37
+	ItemLevel <= 39
 	Class == "Helmets"
-	BaseType == "Hunter Hood"
+	BaseType == "Feathered Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7318,11 +7318,11 @@ Show # SSS helmet-evasion IL33-37 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL33-37 BEST Magic
+Show # SSS helmet-es IL33-39 BEST Magic
 	ItemLevel >= 33
-	ItemLevel <= 37
+	ItemLevel <= 39
 	Class == "Helmets"
-	BaseType == "Hunter Hood"
+	BaseType == "Feathered Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7332,11 +7332,11 @@ Show # SSS helmet-evasion IL33-37 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL33-37 BEST Rare
+Show # SSS helmet-es IL33-39 BEST Rare
 	ItemLevel >= 33
-	ItemLevel <= 37
+	ItemLevel <= 39
 	Class == "Helmets"
-	BaseType == "Hunter Hood"
+	BaseType == "Feathered Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7346,11 +7346,11 @@ Show # SSS helmet-evasion IL33-37 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL33-37 2ND Normal
+Show # SSS helmet-es IL33-39 2ND Normal
 	ItemLevel >= 33
-	ItemLevel <= 37
+	ItemLevel <= 39
 	Class == "Helmets"
-	BaseType == "Swathed Cap"
+	BaseType == "Chain Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -7358,11 +7358,11 @@ Show # SSS helmet-evasion IL33-37 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL33-37 2ND Magic
+Show # SSS helmet-es IL33-39 2ND Magic
 	ItemLevel >= 33
-	ItemLevel <= 37
+	ItemLevel <= 39
 	Class == "Helmets"
-	BaseType == "Swathed Cap"
+	BaseType == "Chain Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -7370,11 +7370,11 @@ Show # SSS helmet-evasion IL33-37 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL33-37 2ND Rare
+Show # SSS helmet-es IL33-39 2ND Rare
 	ItemLevel >= 33
-	ItemLevel <= 37
+	ItemLevel <= 39
 	Class == "Helmets"
-	BaseType == "Swathed Cap"
+	BaseType == "Chain Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -7384,11 +7384,11 @@ Show # SSS helmet-evasion IL33-37 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL38-44 BEST Normal
-	ItemLevel >= 38
+Show # SSS helmet-es IL40-44 BEST Normal
+	ItemLevel >= 40
 	ItemLevel <= 44
 	Class == "Helmets"
-	BaseType == "Viper Cap"
+	BaseType == "Gold Circlet"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7398,11 +7398,11 @@ Show # SSS helmet-evasion IL38-44 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL38-44 BEST Magic
-	ItemLevel >= 38
+Show # SSS helmet-es IL40-44 BEST Magic
+	ItemLevel >= 40
 	ItemLevel <= 44
 	Class == "Helmets"
-	BaseType == "Viper Cap"
+	BaseType == "Gold Circlet"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7412,11 +7412,11 @@ Show # SSS helmet-evasion IL38-44 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL38-44 BEST Rare
-	ItemLevel >= 38
+Show # SSS helmet-es IL40-44 BEST Rare
+	ItemLevel >= 40
 	ItemLevel <= 44
 	Class == "Helmets"
-	BaseType == "Viper Cap"
+	BaseType == "Gold Circlet"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7426,11 +7426,11 @@ Show # SSS helmet-evasion IL38-44 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL38-44 2ND Normal
-	ItemLevel >= 38
+Show # SSS helmet-es IL40-44 2ND Normal
+	ItemLevel >= 40
 	ItemLevel <= 44
 	Class == "Helmets"
-	BaseType == "Hunter Hood"
+	BaseType == "Feathered Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -7438,11 +7438,11 @@ Show # SSS helmet-evasion IL38-44 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL38-44 2ND Magic
-	ItemLevel >= 38
+Show # SSS helmet-es IL40-44 2ND Magic
+	ItemLevel >= 40
 	ItemLevel <= 44
 	Class == "Helmets"
-	BaseType == "Hunter Hood"
+	BaseType == "Feathered Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -7450,11 +7450,11 @@ Show # SSS helmet-evasion IL38-44 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL38-44 2ND Rare
-	ItemLevel >= 38
+Show # SSS helmet-es IL40-44 2ND Rare
+	ItemLevel >= 40
 	ItemLevel <= 44
 	Class == "Helmets"
-	BaseType == "Hunter Hood"
+	BaseType == "Feathered Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -7464,11 +7464,11 @@ Show # SSS helmet-evasion IL38-44 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL45-47 BEST Normal
+Show # SSS helmet-es IL45-47 BEST Normal
 	ItemLevel >= 45
 	ItemLevel <= 47
 	Class == "Helmets"
-	BaseType == "Corsair Cap" "Rotted Hood"
+	BaseType == "Druidic Circlet" "Vermeil Circlet"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7478,11 +7478,11 @@ Show # SSS helmet-evasion IL45-47 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL45-47 BEST Magic
+Show # SSS helmet-es IL45-47 BEST Magic
 	ItemLevel >= 45
 	ItemLevel <= 47
 	Class == "Helmets"
-	BaseType == "Corsair Cap" "Rotted Hood"
+	BaseType == "Druidic Circlet" "Vermeil Circlet"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7492,11 +7492,11 @@ Show # SSS helmet-evasion IL45-47 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL45-47 BEST Rare
+Show # SSS helmet-es IL45-47 BEST Rare
 	ItemLevel >= 45
 	ItemLevel <= 47
 	Class == "Helmets"
-	BaseType == "Corsair Cap" "Rotted Hood"
+	BaseType == "Druidic Circlet" "Vermeil Circlet"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7506,11 +7506,11 @@ Show # SSS helmet-evasion IL45-47 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL48-49 BEST Normal
+Show # SSS helmet-es IL48-49 BEST Normal
 	ItemLevel >= 48
 	ItemLevel <= 49
 	Class == "Helmets"
-	BaseType == "Wool Cap"
+	BaseType == "Avian Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7520,11 +7520,11 @@ Show # SSS helmet-evasion IL48-49 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL48-49 BEST Magic
+Show # SSS helmet-es IL48-49 BEST Magic
 	ItemLevel >= 48
 	ItemLevel <= 49
 	Class == "Helmets"
-	BaseType == "Wool Cap"
+	BaseType == "Avian Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7534,11 +7534,11 @@ Show # SSS helmet-evasion IL48-49 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL48-49 BEST Rare
+Show # SSS helmet-es IL48-49 BEST Rare
 	ItemLevel >= 48
 	ItemLevel <= 49
 	Class == "Helmets"
-	BaseType == "Wool Cap"
+	BaseType == "Avian Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7548,11 +7548,11 @@ Show # SSS helmet-evasion IL48-49 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL48-49 2ND Normal
+Show # SSS helmet-es IL48-49 2ND Normal
 	ItemLevel >= 48
 	ItemLevel <= 49
 	Class == "Helmets"
-	BaseType == "Corsair Cap" "Rotted Hood"
+	BaseType == "Druidic Circlet" "Vermeil Circlet"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -7560,11 +7560,11 @@ Show # SSS helmet-evasion IL48-49 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL48-49 2ND Magic
+Show # SSS helmet-es IL48-49 2ND Magic
 	ItemLevel >= 48
 	ItemLevel <= 49
 	Class == "Helmets"
-	BaseType == "Corsair Cap" "Rotted Hood"
+	BaseType == "Druidic Circlet" "Vermeil Circlet"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -7572,11 +7572,11 @@ Show # SSS helmet-evasion IL48-49 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL48-49 2ND Rare
+Show # SSS helmet-es IL48-49 2ND Rare
 	ItemLevel >= 48
 	ItemLevel <= 49
 	Class == "Helmets"
-	BaseType == "Corsair Cap" "Rotted Hood"
+	BaseType == "Druidic Circlet" "Vermeil Circlet"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -7586,11 +7586,11 @@ Show # SSS helmet-evasion IL48-49 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL50-50 BEST Normal
+Show # SSS helmet-es IL50-50 BEST Normal
 	ItemLevel >= 50
 	ItemLevel <= 50
 	Class == "Helmets"
-	BaseType == "Leatherbound Hood"
+	BaseType == "Jade Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7600,11 +7600,11 @@ Show # SSS helmet-evasion IL50-50 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL50-50 BEST Magic
+Show # SSS helmet-es IL50-50 BEST Magic
 	ItemLevel >= 50
 	ItemLevel <= 50
 	Class == "Helmets"
-	BaseType == "Leatherbound Hood"
+	BaseType == "Jade Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7614,11 +7614,11 @@ Show # SSS helmet-evasion IL50-50 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL50-50 BEST Rare
+Show # SSS helmet-es IL50-50 BEST Rare
 	ItemLevel >= 50
 	ItemLevel <= 50
 	Class == "Helmets"
-	BaseType == "Leatherbound Hood"
+	BaseType == "Jade Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7628,11 +7628,11 @@ Show # SSS helmet-evasion IL50-50 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL50-50 2ND Normal
+Show # SSS helmet-es IL50-50 2ND Normal
 	ItemLevel >= 50
 	ItemLevel <= 50
 	Class == "Helmets"
-	BaseType == "Wool Cap"
+	BaseType == "Avian Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -7640,11 +7640,11 @@ Show # SSS helmet-evasion IL50-50 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL50-50 2ND Magic
+Show # SSS helmet-es IL50-50 2ND Magic
 	ItemLevel >= 50
 	ItemLevel <= 50
 	Class == "Helmets"
-	BaseType == "Wool Cap"
+	BaseType == "Avian Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -7652,11 +7652,11 @@ Show # SSS helmet-evasion IL50-50 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL50-50 2ND Rare
+Show # SSS helmet-es IL50-50 2ND Rare
 	ItemLevel >= 50
 	ItemLevel <= 50
 	Class == "Helmets"
-	BaseType == "Wool Cap"
+	BaseType == "Avian Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -7666,11 +7666,11 @@ Show # SSS helmet-evasion IL50-50 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL51-53 BEST Normal
+Show # SSS helmet-es IL51-53 BEST Normal
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Helmets"
-	BaseType == "Narrow Hood"
+	BaseType == "Desert Circlet"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7680,11 +7680,11 @@ Show # SSS helmet-evasion IL51-53 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL51-53 BEST Magic
+Show # SSS helmet-es IL51-53 BEST Magic
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Helmets"
-	BaseType == "Narrow Hood"
+	BaseType == "Desert Circlet"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7694,11 +7694,11 @@ Show # SSS helmet-evasion IL51-53 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL51-53 BEST Rare
+Show # SSS helmet-es IL51-53 BEST Rare
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Helmets"
-	BaseType == "Narrow Hood"
+	BaseType == "Desert Circlet"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7708,11 +7708,11 @@ Show # SSS helmet-evasion IL51-53 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL51-53 2ND Normal
+Show # SSS helmet-es IL51-53 2ND Normal
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Helmets"
-	BaseType == "Leatherbound Hood"
+	BaseType == "Jade Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -7720,11 +7720,11 @@ Show # SSS helmet-evasion IL51-53 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL51-53 2ND Magic
+Show # SSS helmet-es IL51-53 2ND Magic
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Helmets"
-	BaseType == "Leatherbound Hood"
+	BaseType == "Jade Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -7732,11 +7732,11 @@ Show # SSS helmet-evasion IL51-53 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL51-53 2ND Rare
+Show # SSS helmet-es IL51-53 2ND Rare
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Helmets"
-	BaseType == "Leatherbound Hood"
+	BaseType == "Jade Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -7746,11 +7746,11 @@ Show # SSS helmet-evasion IL51-53 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL54-56 BEST Normal
+Show # SSS helmet-es IL54-58 BEST Normal
 	ItemLevel >= 54
-	ItemLevel <= 56
+	ItemLevel <= 58
 	Class == "Helmets"
-	BaseType == "Velvet Cap"
+	BaseType == "Noble Circlet"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7760,11 +7760,11 @@ Show # SSS helmet-evasion IL54-56 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL54-56 BEST Magic
+Show # SSS helmet-es IL54-58 BEST Magic
 	ItemLevel >= 54
-	ItemLevel <= 56
+	ItemLevel <= 58
 	Class == "Helmets"
-	BaseType == "Velvet Cap"
+	BaseType == "Noble Circlet"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7774,11 +7774,11 @@ Show # SSS helmet-evasion IL54-56 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL54-56 BEST Rare
+Show # SSS helmet-es IL54-58 BEST Rare
 	ItemLevel >= 54
-	ItemLevel <= 56
+	ItemLevel <= 58
 	Class == "Helmets"
-	BaseType == "Velvet Cap"
+	BaseType == "Noble Circlet"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7788,11 +7788,11 @@ Show # SSS helmet-evasion IL54-56 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL54-56 2ND Normal
+Show # SSS helmet-es IL54-58 2ND Normal
 	ItemLevel >= 54
-	ItemLevel <= 56
+	ItemLevel <= 58
 	Class == "Helmets"
-	BaseType == "Narrow Hood"
+	BaseType == "Desert Circlet"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -7800,11 +7800,11 @@ Show # SSS helmet-evasion IL54-56 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL54-56 2ND Magic
+Show # SSS helmet-es IL54-58 2ND Magic
 	ItemLevel >= 54
-	ItemLevel <= 56
+	ItemLevel <= 58
 	Class == "Helmets"
-	BaseType == "Narrow Hood"
+	BaseType == "Desert Circlet"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -7812,11 +7812,11 @@ Show # SSS helmet-evasion IL54-56 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL54-56 2ND Rare
+Show # SSS helmet-es IL54-58 2ND Rare
 	ItemLevel >= 54
-	ItemLevel <= 56
+	ItemLevel <= 58
 	Class == "Helmets"
-	BaseType == "Narrow Hood"
+	BaseType == "Desert Circlet"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -7826,11 +7826,11 @@ Show # SSS helmet-evasion IL54-56 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL57-60 BEST Normal
-	ItemLevel >= 57
+Show # SSS helmet-es IL59-60 BEST Normal
+	ItemLevel >= 59
 	ItemLevel <= 60
 	Class == "Helmets"
-	BaseType == "Covert Hood"
+	BaseType == "Twilight Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7840,11 +7840,11 @@ Show # SSS helmet-evasion IL57-60 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL57-60 BEST Magic
-	ItemLevel >= 57
+Show # SSS helmet-es IL59-60 BEST Magic
+	ItemLevel >= 59
 	ItemLevel <= 60
 	Class == "Helmets"
-	BaseType == "Covert Hood"
+	BaseType == "Twilight Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7854,11 +7854,11 @@ Show # SSS helmet-evasion IL57-60 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL57-60 BEST Rare
-	ItemLevel >= 57
+Show # SSS helmet-es IL59-60 BEST Rare
+	ItemLevel >= 59
 	ItemLevel <= 60
 	Class == "Helmets"
-	BaseType == "Covert Hood"
+	BaseType == "Twilight Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7868,11 +7868,11 @@ Show # SSS helmet-evasion IL57-60 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL57-60 2ND Normal
-	ItemLevel >= 57
+Show # SSS helmet-es IL59-60 2ND Normal
+	ItemLevel >= 59
 	ItemLevel <= 60
 	Class == "Helmets"
-	BaseType == "Velvet Cap"
+	BaseType == "Noble Circlet"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -7880,11 +7880,11 @@ Show # SSS helmet-evasion IL57-60 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL57-60 2ND Magic
-	ItemLevel >= 57
+Show # SSS helmet-es IL59-60 2ND Magic
+	ItemLevel >= 59
 	ItemLevel <= 60
 	Class == "Helmets"
-	BaseType == "Velvet Cap"
+	BaseType == "Noble Circlet"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -7892,11 +7892,11 @@ Show # SSS helmet-evasion IL57-60 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL57-60 2ND Rare
-	ItemLevel >= 57
+Show # SSS helmet-es IL59-60 2ND Rare
+	ItemLevel >= 59
 	ItemLevel <= 60
 	Class == "Helmets"
-	BaseType == "Velvet Cap"
+	BaseType == "Noble Circlet"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -7906,11 +7906,11 @@ Show # SSS helmet-evasion IL57-60 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL61-64 BEST Normal
+Show # SSS helmet-es IL61-64 BEST Normal
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Helmets"
-	BaseType == "Plumed Cap"
+	BaseType == "Magus Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -7920,11 +7920,11 @@ Show # SSS helmet-evasion IL61-64 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL61-64 BEST Magic
+Show # SSS helmet-es IL61-64 BEST Magic
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Helmets"
-	BaseType == "Plumed Cap"
+	BaseType == "Magus Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -7934,11 +7934,11 @@ Show # SSS helmet-evasion IL61-64 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL61-64 BEST Rare
+Show # SSS helmet-es IL61-64 BEST Rare
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Helmets"
-	BaseType == "Plumed Cap"
+	BaseType == "Magus Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -7948,11 +7948,11 @@ Show # SSS helmet-evasion IL61-64 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL61-64 2ND Normal
+Show # SSS helmet-es IL61-64 2ND Normal
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Helmets"
-	BaseType == "Covert Hood"
+	BaseType == "Twilight Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -7960,11 +7960,11 @@ Show # SSS helmet-evasion IL61-64 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL61-64 2ND Magic
+Show # SSS helmet-es IL61-64 2ND Magic
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Helmets"
-	BaseType == "Covert Hood"
+	BaseType == "Twilight Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -7972,11 +7972,11 @@ Show # SSS helmet-evasion IL61-64 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL61-64 2ND Rare
+Show # SSS helmet-es IL61-64 2ND Rare
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Helmets"
-	BaseType == "Covert Hood"
+	BaseType == "Twilight Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -7986,11 +7986,11 @@ Show # SSS helmet-evasion IL61-64 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL65-69 BEST Normal
+Show # SSS helmet-es IL65-69 BEST Normal
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Helmets"
-	BaseType == "Woven Cap"
+	BaseType == "Skycrown Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8000,11 +8000,11 @@ Show # SSS helmet-evasion IL65-69 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL65-69 BEST Magic
+Show # SSS helmet-es IL65-69 BEST Magic
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Helmets"
-	BaseType == "Woven Cap"
+	BaseType == "Skycrown Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8014,11 +8014,11 @@ Show # SSS helmet-evasion IL65-69 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL65-69 BEST Rare
+Show # SSS helmet-es IL65-69 BEST Rare
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Helmets"
-	BaseType == "Woven Cap"
+	BaseType == "Skycrown Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8028,11 +8028,11 @@ Show # SSS helmet-evasion IL65-69 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL65-69 2ND Normal
+Show # SSS helmet-es IL65-69 2ND Normal
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Helmets"
-	BaseType == "Plumed Cap"
+	BaseType == "Magus Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -8040,11 +8040,11 @@ Show # SSS helmet-evasion IL65-69 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL65-69 2ND Magic
+Show # SSS helmet-es IL65-69 2ND Magic
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Helmets"
-	BaseType == "Plumed Cap"
+	BaseType == "Magus Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -8052,11 +8052,11 @@ Show # SSS helmet-evasion IL65-69 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL65-69 2ND Rare
+Show # SSS helmet-es IL65-69 2ND Rare
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Helmets"
-	BaseType == "Plumed Cap"
+	BaseType == "Magus Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -8066,11 +8066,11 @@ Show # SSS helmet-evasion IL65-69 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL70-74 BEST Normal
+Show # SSS helmet-es IL70-74 BEST Normal
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Helmets"
-	BaseType == "Desert Cap"
+	BaseType == "Sorcerous Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8080,11 +8080,11 @@ Show # SSS helmet-evasion IL70-74 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL70-74 BEST Magic
+Show # SSS helmet-es IL70-74 BEST Magic
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Helmets"
-	BaseType == "Desert Cap"
+	BaseType == "Sorcerous Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8094,11 +8094,11 @@ Show # SSS helmet-evasion IL70-74 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL70-74 BEST Rare
+Show # SSS helmet-es IL70-74 BEST Rare
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Helmets"
-	BaseType == "Desert Cap"
+	BaseType == "Sorcerous Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8108,11 +8108,11 @@ Show # SSS helmet-evasion IL70-74 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL70-74 2ND Normal
+Show # SSS helmet-es IL70-74 2ND Normal
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Helmets"
-	BaseType == "Woven Cap"
+	BaseType == "Skycrown Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -8120,11 +8120,11 @@ Show # SSS helmet-evasion IL70-74 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL70-74 2ND Magic
+Show # SSS helmet-es IL70-74 2ND Magic
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Helmets"
-	BaseType == "Woven Cap"
+	BaseType == "Skycrown Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -8132,11 +8132,11 @@ Show # SSS helmet-evasion IL70-74 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL70-74 2ND Rare
+Show # SSS helmet-es IL70-74 2ND Rare
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Helmets"
-	BaseType == "Woven Cap"
+	BaseType == "Skycrown Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -8146,11 +8146,11 @@ Show # SSS helmet-evasion IL70-74 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL75-79 BEST Normal
+Show # SSS helmet-es IL75-79 BEST Normal
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Helmets"
-	BaseType == "Trapper Hood"
+	BaseType == "Kamasan Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8160,11 +8160,11 @@ Show # SSS helmet-evasion IL75-79 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL75-79 BEST Magic
+Show # SSS helmet-es IL75-79 BEST Magic
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Helmets"
-	BaseType == "Trapper Hood"
+	BaseType == "Kamasan Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8174,11 +8174,11 @@ Show # SSS helmet-evasion IL75-79 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL75-79 BEST Rare
+Show # SSS helmet-es IL75-79 BEST Rare
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Helmets"
-	BaseType == "Trapper Hood"
+	BaseType == "Kamasan Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8188,11 +8188,11 @@ Show # SSS helmet-evasion IL75-79 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL75-79 2ND Normal
+Show # SSS helmet-es IL75-79 2ND Normal
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Helmets"
-	BaseType == "Desert Cap"
+	BaseType == "Sorcerous Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -8200,11 +8200,11 @@ Show # SSS helmet-evasion IL75-79 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL75-79 2ND Magic
+Show # SSS helmet-es IL75-79 2ND Magic
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Helmets"
-	BaseType == "Desert Cap"
+	BaseType == "Sorcerous Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -8212,11 +8212,11 @@ Show # SSS helmet-evasion IL75-79 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL75-79 2ND Rare
+Show # SSS helmet-es IL75-79 2ND Rare
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Helmets"
-	BaseType == "Desert Cap"
+	BaseType == "Sorcerous Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -8226,10 +8226,10 @@ Show # SSS helmet-evasion IL75-79 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL80+ BEST Normal
+Show # SSS helmet-es IL80+ BEST Normal
 	ItemLevel >= 80
 	Class == "Helmets"
-	BaseType == "Freebooter Cap"
+	BaseType == "Ancestral Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8239,10 +8239,10 @@ Show # SSS helmet-evasion IL80+ BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS helmet-evasion IL80+ BEST Magic
+Show # SSS helmet-es IL80+ BEST Magic
 	ItemLevel >= 80
 	Class == "Helmets"
-	BaseType == "Freebooter Cap"
+	BaseType == "Ancestral Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8252,10 +8252,10 @@ Show # SSS helmet-evasion IL80+ BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL80+ BEST Rare
+Show # SSS helmet-es IL80+ BEST Rare
 	ItemLevel >= 80
 	Class == "Helmets"
-	BaseType == "Freebooter Cap"
+	BaseType == "Ancestral Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8265,10 +8265,10 @@ Show # SSS helmet-evasion IL80+ BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS helmet-evasion IL80+ 2ND Normal
+Show # SSS helmet-es IL80+ 2ND Normal
 	ItemLevel >= 80
 	Class == "Helmets"
-	BaseType == "Trapper Hood"
+	BaseType == "Kamasan Tiara"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -8276,10 +8276,10 @@ Show # SSS helmet-evasion IL80+ 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL80+ 2ND Magic
+Show # SSS helmet-es IL80+ 2ND Magic
 	ItemLevel >= 80
 	Class == "Helmets"
-	BaseType == "Trapper Hood"
+	BaseType == "Kamasan Tiara"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -8287,10 +8287,10 @@ Show # SSS helmet-evasion IL80+ 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS helmet-evasion IL80+ 2ND Rare
+Show # SSS helmet-es IL80+ 2ND Rare
 	ItemLevel >= 80
 	Class == "Helmets"
-	BaseType == "Trapper Hood"
+	BaseType == "Kamasan Tiara"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -8300,12 +8300,12 @@ Show # SSS helmet-evasion IL80+ 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-# Gloves: top Evasion
-Show # SSS gloves-evasion IL1-10 BEST Normal
+# Gloves: top Energy Shield
+Show # SSS gloves-es IL1-11 BEST Normal
 	ItemLevel >= 1
-	ItemLevel <= 10
+	ItemLevel <= 11
 	Class == "Gloves"
-	BaseType == "Suede Bracers"
+	BaseType == "Torn Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8315,11 +8315,11 @@ Show # SSS gloves-evasion IL1-10 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL1-10 BEST Magic
+Show # SSS gloves-es IL1-11 BEST Magic
 	ItemLevel >= 1
-	ItemLevel <= 10
+	ItemLevel <= 11
 	Class == "Gloves"
-	BaseType == "Suede Bracers"
+	BaseType == "Torn Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8329,11 +8329,11 @@ Show # SSS gloves-evasion IL1-10 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL1-10 BEST Rare
+Show # SSS gloves-es IL1-11 BEST Rare
 	ItemLevel >= 1
-	ItemLevel <= 10
+	ItemLevel <= 11
 	Class == "Gloves"
-	BaseType == "Suede Bracers"
+	BaseType == "Torn Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8343,11 +8343,11 @@ Show # SSS gloves-evasion IL1-10 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL11-15 BEST Normal
-	ItemLevel >= 11
+Show # SSS gloves-es IL12-15 BEST Normal
+	ItemLevel >= 12
 	ItemLevel <= 15
 	Class == "Gloves"
-	BaseType == "Firm Bracers"
+	BaseType == "Sombre Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8357,11 +8357,11 @@ Show # SSS gloves-evasion IL11-15 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL11-15 BEST Magic
-	ItemLevel >= 11
+Show # SSS gloves-es IL12-15 BEST Magic
+	ItemLevel >= 12
 	ItemLevel <= 15
 	Class == "Gloves"
-	BaseType == "Firm Bracers"
+	BaseType == "Sombre Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8371,11 +8371,11 @@ Show # SSS gloves-evasion IL11-15 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL11-15 BEST Rare
-	ItemLevel >= 11
+Show # SSS gloves-es IL12-15 BEST Rare
+	ItemLevel >= 12
 	ItemLevel <= 15
 	Class == "Gloves"
-	BaseType == "Firm Bracers"
+	BaseType == "Sombre Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8385,11 +8385,11 @@ Show # SSS gloves-evasion IL11-15 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL11-15 2ND Normal
-	ItemLevel >= 11
+Show # SSS gloves-es IL12-15 2ND Normal
+	ItemLevel >= 12
 	ItemLevel <= 15
 	Class == "Gloves"
-	BaseType == "Suede Bracers"
+	BaseType == "Torn Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -8397,11 +8397,11 @@ Show # SSS gloves-evasion IL11-15 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL11-15 2ND Magic
-	ItemLevel >= 11
+Show # SSS gloves-es IL12-15 2ND Magic
+	ItemLevel >= 12
 	ItemLevel <= 15
 	Class == "Gloves"
-	BaseType == "Suede Bracers"
+	BaseType == "Torn Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -8409,11 +8409,11 @@ Show # SSS gloves-evasion IL11-15 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL11-15 2ND Rare
-	ItemLevel >= 11
+Show # SSS gloves-es IL12-15 2ND Rare
+	ItemLevel >= 12
 	ItemLevel <= 15
 	Class == "Gloves"
-	BaseType == "Suede Bracers"
+	BaseType == "Torn Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -8423,11 +8423,11 @@ Show # SSS gloves-evasion IL11-15 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL16-27 BEST Normal
+Show # SSS gloves-es IL16-25 BEST Normal
 	ItemLevel >= 16
-	ItemLevel <= 27
+	ItemLevel <= 25
 	Class == "Gloves"
-	BaseType == "Bound Bracers"
+	BaseType == "Stitched Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8437,11 +8437,11 @@ Show # SSS gloves-evasion IL16-27 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL16-27 BEST Magic
+Show # SSS gloves-es IL16-25 BEST Magic
 	ItemLevel >= 16
-	ItemLevel <= 27
+	ItemLevel <= 25
 	Class == "Gloves"
-	BaseType == "Bound Bracers"
+	BaseType == "Stitched Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8451,11 +8451,11 @@ Show # SSS gloves-evasion IL16-27 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL16-27 BEST Rare
+Show # SSS gloves-es IL16-25 BEST Rare
 	ItemLevel >= 16
-	ItemLevel <= 27
+	ItemLevel <= 25
 	Class == "Gloves"
-	BaseType == "Bound Bracers"
+	BaseType == "Stitched Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8465,11 +8465,11 @@ Show # SSS gloves-evasion IL16-27 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL16-27 2ND Normal
+Show # SSS gloves-es IL16-25 2ND Normal
 	ItemLevel >= 16
-	ItemLevel <= 27
+	ItemLevel <= 25
 	Class == "Gloves"
-	BaseType == "Firm Bracers"
+	BaseType == "Sombre Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -8477,11 +8477,11 @@ Show # SSS gloves-evasion IL16-27 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL16-27 2ND Magic
+Show # SSS gloves-es IL16-25 2ND Magic
 	ItemLevel >= 16
-	ItemLevel <= 27
+	ItemLevel <= 25
 	Class == "Gloves"
-	BaseType == "Firm Bracers"
+	BaseType == "Sombre Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -8489,11 +8489,11 @@ Show # SSS gloves-evasion IL16-27 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL16-27 2ND Rare
+Show # SSS gloves-es IL16-25 2ND Rare
 	ItemLevel >= 16
-	ItemLevel <= 27
+	ItemLevel <= 25
 	Class == "Gloves"
-	BaseType == "Firm Bracers"
+	BaseType == "Sombre Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -8503,11 +8503,11 @@ Show # SSS gloves-evasion IL16-27 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL28-32 BEST Normal
-	ItemLevel >= 28
+Show # SSS gloves-es IL26-32 BEST Normal
+	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Gloves"
-	BaseType == "Sectioned Bracers"
+	BaseType == "Jewelled Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8517,11 +8517,11 @@ Show # SSS gloves-evasion IL28-32 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL28-32 BEST Magic
-	ItemLevel >= 28
+Show # SSS gloves-es IL26-32 BEST Magic
+	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Gloves"
-	BaseType == "Sectioned Bracers"
+	BaseType == "Jewelled Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8531,11 +8531,11 @@ Show # SSS gloves-evasion IL28-32 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL28-32 BEST Rare
-	ItemLevel >= 28
+Show # SSS gloves-es IL26-32 BEST Rare
+	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Gloves"
-	BaseType == "Sectioned Bracers"
+	BaseType == "Jewelled Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8545,11 +8545,11 @@ Show # SSS gloves-evasion IL28-32 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL28-32 2ND Normal
-	ItemLevel >= 28
+Show # SSS gloves-es IL26-32 2ND Normal
+	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Gloves"
-	BaseType == "Bound Bracers"
+	BaseType == "Stitched Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -8557,11 +8557,11 @@ Show # SSS gloves-evasion IL28-32 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL28-32 2ND Magic
-	ItemLevel >= 28
+Show # SSS gloves-es IL26-32 2ND Magic
+	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Gloves"
-	BaseType == "Bound Bracers"
+	BaseType == "Stitched Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -8569,11 +8569,11 @@ Show # SSS gloves-evasion IL28-32 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL28-32 2ND Rare
-	ItemLevel >= 28
+Show # SSS gloves-es IL26-32 2ND Rare
+	ItemLevel >= 26
 	ItemLevel <= 32
 	Class == "Gloves"
-	BaseType == "Bound Bracers"
+	BaseType == "Stitched Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -8583,11 +8583,11 @@ Show # SSS gloves-evasion IL28-32 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL33-44 BEST Normal
+Show # SSS gloves-es IL33-44 BEST Normal
 	ItemLevel >= 33
 	ItemLevel <= 44
 	Class == "Gloves"
-	BaseType == "Spined Bracers"
+	BaseType == "Intricate Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8597,11 +8597,11 @@ Show # SSS gloves-evasion IL33-44 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL33-44 BEST Magic
+Show # SSS gloves-es IL33-44 BEST Magic
 	ItemLevel >= 33
 	ItemLevel <= 44
 	Class == "Gloves"
-	BaseType == "Spined Bracers"
+	BaseType == "Intricate Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8611,11 +8611,11 @@ Show # SSS gloves-evasion IL33-44 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL33-44 BEST Rare
+Show # SSS gloves-es IL33-44 BEST Rare
 	ItemLevel >= 33
 	ItemLevel <= 44
 	Class == "Gloves"
-	BaseType == "Spined Bracers"
+	BaseType == "Intricate Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8625,11 +8625,11 @@ Show # SSS gloves-evasion IL33-44 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL33-44 2ND Normal
+Show # SSS gloves-es IL33-44 2ND Normal
 	ItemLevel >= 33
 	ItemLevel <= 44
 	Class == "Gloves"
-	BaseType == "Sectioned Bracers"
+	BaseType == "Jewelled Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -8637,11 +8637,11 @@ Show # SSS gloves-evasion IL33-44 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL33-44 2ND Magic
+Show # SSS gloves-es IL33-44 2ND Magic
 	ItemLevel >= 33
 	ItemLevel <= 44
 	Class == "Gloves"
-	BaseType == "Sectioned Bracers"
+	BaseType == "Jewelled Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -8649,11 +8649,11 @@ Show # SSS gloves-evasion IL33-44 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL33-44 2ND Rare
+Show # SSS gloves-es IL33-44 2ND Rare
 	ItemLevel >= 33
 	ItemLevel <= 44
 	Class == "Gloves"
-	BaseType == "Sectioned Bracers"
+	BaseType == "Jewelled Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -8663,11 +8663,11 @@ Show # SSS gloves-evasion IL33-44 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL45-50 BEST Normal
+Show # SSS gloves-es IL45-50 BEST Normal
 	ItemLevel >= 45
 	ItemLevel <= 50
 	Class == "Gloves"
-	BaseType == "Fine Bracers" "Hunting Bracers"
+	BaseType == "Ominous Gloves" "Pauascale Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8677,11 +8677,11 @@ Show # SSS gloves-evasion IL45-50 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL45-50 BEST Magic
+Show # SSS gloves-es IL45-50 BEST Magic
 	ItemLevel >= 45
 	ItemLevel <= 50
 	Class == "Gloves"
-	BaseType == "Fine Bracers" "Hunting Bracers"
+	BaseType == "Ominous Gloves" "Pauascale Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8691,11 +8691,11 @@ Show # SSS gloves-evasion IL45-50 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL45-50 BEST Rare
+Show # SSS gloves-es IL45-50 BEST Rare
 	ItemLevel >= 45
 	ItemLevel <= 50
 	Class == "Gloves"
-	BaseType == "Fine Bracers" "Hunting Bracers"
+	BaseType == "Ominous Gloves" "Pauascale Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8705,11 +8705,11 @@ Show # SSS gloves-evasion IL45-50 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL51-53 BEST Normal
+Show # SSS gloves-es IL51-53 BEST Normal
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Gloves"
-	BaseType == "Swift Bracers"
+	BaseType == "Embellished Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8719,11 +8719,11 @@ Show # SSS gloves-evasion IL51-53 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL51-53 BEST Magic
+Show # SSS gloves-es IL51-53 BEST Magic
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Gloves"
-	BaseType == "Swift Bracers"
+	BaseType == "Embellished Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8733,11 +8733,11 @@ Show # SSS gloves-evasion IL51-53 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL51-53 BEST Rare
+Show # SSS gloves-es IL51-53 BEST Rare
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Gloves"
-	BaseType == "Swift Bracers"
+	BaseType == "Embellished Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8747,11 +8747,11 @@ Show # SSS gloves-evasion IL51-53 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL51-53 2ND Normal
+Show # SSS gloves-es IL51-53 2ND Normal
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Gloves"
-	BaseType == "Fine Bracers" "Hunting Bracers"
+	BaseType == "Ominous Gloves" "Pauascale Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -8759,11 +8759,11 @@ Show # SSS gloves-evasion IL51-53 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL51-53 2ND Magic
+Show # SSS gloves-es IL51-53 2ND Magic
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Gloves"
-	BaseType == "Fine Bracers" "Hunting Bracers"
+	BaseType == "Ominous Gloves" "Pauascale Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -8771,11 +8771,11 @@ Show # SSS gloves-evasion IL51-53 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL51-53 2ND Rare
+Show # SSS gloves-es IL51-53 2ND Rare
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Gloves"
-	BaseType == "Fine Bracers" "Hunting Bracers"
+	BaseType == "Ominous Gloves" "Pauascale Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -8785,11 +8785,11 @@ Show # SSS gloves-evasion IL51-53 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL54-60 BEST Normal
+Show # SSS gloves-es IL54-60 BEST Normal
 	ItemLevel >= 54
 	ItemLevel <= 60
 	Class == "Gloves"
-	BaseType == "Hardened Bracers"
+	BaseType == "Embroidered Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8799,11 +8799,11 @@ Show # SSS gloves-evasion IL54-60 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL54-60 BEST Magic
+Show # SSS gloves-es IL54-60 BEST Magic
 	ItemLevel >= 54
 	ItemLevel <= 60
 	Class == "Gloves"
-	BaseType == "Hardened Bracers"
+	BaseType == "Embroidered Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8813,11 +8813,11 @@ Show # SSS gloves-evasion IL54-60 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL54-60 BEST Rare
+Show # SSS gloves-es IL54-60 BEST Rare
 	ItemLevel >= 54
 	ItemLevel <= 60
 	Class == "Gloves"
-	BaseType == "Hardened Bracers"
+	BaseType == "Embroidered Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8827,11 +8827,11 @@ Show # SSS gloves-evasion IL54-60 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL54-60 2ND Normal
+Show # SSS gloves-es IL54-60 2ND Normal
 	ItemLevel >= 54
 	ItemLevel <= 60
 	Class == "Gloves"
-	BaseType == "Swift Bracers"
+	BaseType == "Embellished Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -8839,11 +8839,11 @@ Show # SSS gloves-evasion IL54-60 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL54-60 2ND Magic
+Show # SSS gloves-es IL54-60 2ND Magic
 	ItemLevel >= 54
 	ItemLevel <= 60
 	Class == "Gloves"
-	BaseType == "Swift Bracers"
+	BaseType == "Embellished Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -8851,11 +8851,11 @@ Show # SSS gloves-evasion IL54-60 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL54-60 2ND Rare
+Show # SSS gloves-es IL54-60 2ND Rare
 	ItemLevel >= 54
 	ItemLevel <= 60
 	Class == "Gloves"
-	BaseType == "Swift Bracers"
+	BaseType == "Embellished Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -8865,11 +8865,11 @@ Show # SSS gloves-evasion IL54-60 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL61-64 BEST Normal
+Show # SSS gloves-es IL61-64 BEST Normal
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Gloves"
-	BaseType == "Engraved Bracers"
+	BaseType == "Adorned Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8879,11 +8879,11 @@ Show # SSS gloves-evasion IL61-64 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL61-64 BEST Magic
+Show # SSS gloves-es IL61-64 BEST Magic
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Gloves"
-	BaseType == "Engraved Bracers"
+	BaseType == "Adorned Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8893,11 +8893,11 @@ Show # SSS gloves-evasion IL61-64 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL61-64 BEST Rare
+Show # SSS gloves-es IL61-64 BEST Rare
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Gloves"
-	BaseType == "Engraved Bracers"
+	BaseType == "Adorned Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8907,11 +8907,11 @@ Show # SSS gloves-evasion IL61-64 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL61-64 2ND Normal
+Show # SSS gloves-es IL61-64 2ND Normal
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Gloves"
-	BaseType == "Hardened Bracers"
+	BaseType == "Embroidered Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -8919,11 +8919,11 @@ Show # SSS gloves-evasion IL61-64 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL61-64 2ND Magic
+Show # SSS gloves-es IL61-64 2ND Magic
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Gloves"
-	BaseType == "Hardened Bracers"
+	BaseType == "Embroidered Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -8931,11 +8931,11 @@ Show # SSS gloves-evasion IL61-64 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL61-64 2ND Rare
+Show # SSS gloves-es IL61-64 2ND Rare
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Gloves"
-	BaseType == "Hardened Bracers"
+	BaseType == "Embroidered Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -8945,11 +8945,11 @@ Show # SSS gloves-evasion IL61-64 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL65-69 BEST Normal
+Show # SSS gloves-es IL65-69 BEST Normal
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Gloves"
-	BaseType == "Stalking Bracers"
+	BaseType == "Grim Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -8959,11 +8959,11 @@ Show # SSS gloves-evasion IL65-69 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL65-69 BEST Magic
+Show # SSS gloves-es IL65-69 BEST Magic
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Gloves"
-	BaseType == "Stalking Bracers"
+	BaseType == "Grim Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -8973,11 +8973,11 @@ Show # SSS gloves-evasion IL65-69 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL65-69 BEST Rare
+Show # SSS gloves-es IL65-69 BEST Rare
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Gloves"
-	BaseType == "Stalking Bracers"
+	BaseType == "Grim Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -8987,11 +8987,11 @@ Show # SSS gloves-evasion IL65-69 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL65-69 2ND Normal
+Show # SSS gloves-es IL65-69 2ND Normal
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Gloves"
-	BaseType == "Engraved Bracers"
+	BaseType == "Adorned Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -8999,11 +8999,11 @@ Show # SSS gloves-evasion IL65-69 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL65-69 2ND Magic
+Show # SSS gloves-es IL65-69 2ND Magic
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Gloves"
-	BaseType == "Engraved Bracers"
+	BaseType == "Adorned Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -9011,11 +9011,11 @@ Show # SSS gloves-evasion IL65-69 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL65-69 2ND Rare
+Show # SSS gloves-es IL65-69 2ND Rare
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Gloves"
-	BaseType == "Engraved Bracers"
+	BaseType == "Adorned Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -9025,11 +9025,11 @@ Show # SSS gloves-evasion IL65-69 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL70-74 BEST Normal
+Show # SSS gloves-es IL70-74 BEST Normal
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Gloves"
-	BaseType == "Grand Bracers"
+	BaseType == "Opulent Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9039,11 +9039,11 @@ Show # SSS gloves-evasion IL70-74 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL70-74 BEST Magic
+Show # SSS gloves-es IL70-74 BEST Magic
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Gloves"
-	BaseType == "Grand Bracers"
+	BaseType == "Opulent Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -9053,11 +9053,11 @@ Show # SSS gloves-evasion IL70-74 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL70-74 BEST Rare
+Show # SSS gloves-es IL70-74 BEST Rare
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Gloves"
-	BaseType == "Grand Bracers"
+	BaseType == "Opulent Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -9067,11 +9067,11 @@ Show # SSS gloves-evasion IL70-74 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL70-74 2ND Normal
+Show # SSS gloves-es IL70-74 2ND Normal
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Gloves"
-	BaseType == "Stalking Bracers"
+	BaseType == "Grim Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -9079,11 +9079,11 @@ Show # SSS gloves-evasion IL70-74 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL70-74 2ND Magic
+Show # SSS gloves-es IL70-74 2ND Magic
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Gloves"
-	BaseType == "Stalking Bracers"
+	BaseType == "Grim Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -9091,11 +9091,11 @@ Show # SSS gloves-evasion IL70-74 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL70-74 2ND Rare
+Show # SSS gloves-es IL70-74 2ND Rare
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Gloves"
-	BaseType == "Stalking Bracers"
+	BaseType == "Grim Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -9105,11 +9105,11 @@ Show # SSS gloves-evasion IL70-74 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL75-79 BEST Normal
+Show # SSS gloves-es IL75-79 BEST Normal
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Gloves"
-	BaseType == "Barbed Bracers"
+	BaseType == "Vaal Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9119,11 +9119,11 @@ Show # SSS gloves-evasion IL75-79 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL75-79 BEST Magic
+Show # SSS gloves-es IL75-79 BEST Magic
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Gloves"
-	BaseType == "Barbed Bracers"
+	BaseType == "Vaal Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -9133,11 +9133,11 @@ Show # SSS gloves-evasion IL75-79 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL75-79 BEST Rare
+Show # SSS gloves-es IL75-79 BEST Rare
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Gloves"
-	BaseType == "Barbed Bracers"
+	BaseType == "Vaal Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -9147,11 +9147,11 @@ Show # SSS gloves-evasion IL75-79 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL75-79 2ND Normal
+Show # SSS gloves-es IL75-79 2ND Normal
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Gloves"
-	BaseType == "Grand Bracers"
+	BaseType == "Opulent Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -9159,11 +9159,11 @@ Show # SSS gloves-evasion IL75-79 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL75-79 2ND Magic
+Show # SSS gloves-es IL75-79 2ND Magic
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Gloves"
-	BaseType == "Grand Bracers"
+	BaseType == "Opulent Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -9171,11 +9171,11 @@ Show # SSS gloves-evasion IL75-79 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL75-79 2ND Rare
+Show # SSS gloves-es IL75-79 2ND Rare
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Gloves"
-	BaseType == "Grand Bracers"
+	BaseType == "Opulent Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -9185,10 +9185,10 @@ Show # SSS gloves-evasion IL75-79 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL80+ BEST Normal
+Show # SSS gloves-es IL80+ BEST Normal
 	ItemLevel >= 80
 	Class == "Gloves"
-	BaseType == "Polished Bracers"
+	BaseType == "Sirenscale Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9198,10 +9198,10 @@ Show # SSS gloves-evasion IL80+ BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS gloves-evasion IL80+ BEST Magic
+Show # SSS gloves-es IL80+ BEST Magic
 	ItemLevel >= 80
 	Class == "Gloves"
-	BaseType == "Polished Bracers"
+	BaseType == "Sirenscale Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -9211,10 +9211,10 @@ Show # SSS gloves-evasion IL80+ BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL80+ BEST Rare
+Show # SSS gloves-es IL80+ BEST Rare
 	ItemLevel >= 80
 	Class == "Gloves"
-	BaseType == "Polished Bracers"
+	BaseType == "Sirenscale Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -9224,10 +9224,10 @@ Show # SSS gloves-evasion IL80+ BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS gloves-evasion IL80+ 2ND Normal
+Show # SSS gloves-es IL80+ 2ND Normal
 	ItemLevel >= 80
 	Class == "Gloves"
-	BaseType == "Barbed Bracers"
+	BaseType == "Vaal Gloves"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -9235,10 +9235,10 @@ Show # SSS gloves-evasion IL80+ 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL80+ 2ND Magic
+Show # SSS gloves-es IL80+ 2ND Magic
 	ItemLevel >= 80
 	Class == "Gloves"
-	BaseType == "Barbed Bracers"
+	BaseType == "Vaal Gloves"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -9246,10 +9246,10 @@ Show # SSS gloves-evasion IL80+ 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS gloves-evasion IL80+ 2ND Rare
+Show # SSS gloves-es IL80+ 2ND Rare
 	ItemLevel >= 80
 	Class == "Gloves"
-	BaseType == "Barbed Bracers"
+	BaseType == "Vaal Gloves"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -9259,12 +9259,12 @@ Show # SSS gloves-evasion IL80+ 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-# Boots: top Evasion
-Show # SSS boots-evasion IL1-10 BEST Normal
+# Boots: top Energy Shield
+Show # SSS boots-es IL1-10 BEST Normal
 	ItemLevel >= 1
 	ItemLevel <= 10
 	Class == "Boots"
-	BaseType == "Rawhide Boots"
+	BaseType == "Straw Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9274,11 +9274,11 @@ Show # SSS boots-evasion IL1-10 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL1-10 BEST Magic
+Show # SSS boots-es IL1-10 BEST Magic
 	ItemLevel >= 1
 	ItemLevel <= 10
 	Class == "Boots"
-	BaseType == "Rawhide Boots"
+	BaseType == "Straw Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -9288,11 +9288,11 @@ Show # SSS boots-evasion IL1-10 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL1-10 BEST Rare
+Show # SSS boots-es IL1-10 BEST Rare
 	ItemLevel >= 1
 	ItemLevel <= 10
 	Class == "Boots"
-	BaseType == "Rawhide Boots"
+	BaseType == "Straw Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -9302,11 +9302,11 @@ Show # SSS boots-evasion IL1-10 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL11-15 BEST Normal
+Show # SSS boots-es IL11-15 BEST Normal
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Boots"
-	BaseType == "Laced Boots"
+	BaseType == "Wrapped Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9316,11 +9316,11 @@ Show # SSS boots-evasion IL11-15 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL11-15 BEST Magic
+Show # SSS boots-es IL11-15 BEST Magic
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Boots"
-	BaseType == "Laced Boots"
+	BaseType == "Wrapped Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -9330,11 +9330,11 @@ Show # SSS boots-evasion IL11-15 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL11-15 BEST Rare
+Show # SSS boots-es IL11-15 BEST Rare
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Boots"
-	BaseType == "Laced Boots"
+	BaseType == "Wrapped Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -9344,11 +9344,11 @@ Show # SSS boots-evasion IL11-15 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL11-15 2ND Normal
+Show # SSS boots-es IL11-15 2ND Normal
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Boots"
-	BaseType == "Rawhide Boots"
+	BaseType == "Straw Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -9356,11 +9356,11 @@ Show # SSS boots-evasion IL11-15 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL11-15 2ND Magic
+Show # SSS boots-es IL11-15 2ND Magic
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Boots"
-	BaseType == "Rawhide Boots"
+	BaseType == "Straw Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -9368,11 +9368,11 @@ Show # SSS boots-evasion IL11-15 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL11-15 2ND Rare
+Show # SSS boots-es IL11-15 2ND Rare
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Boots"
-	BaseType == "Rawhide Boots"
+	BaseType == "Straw Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -9382,11 +9382,11 @@ Show # SSS boots-evasion IL11-15 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL16-32 BEST Normal
+Show # SSS boots-es IL16-26 BEST Normal
 	ItemLevel >= 16
-	ItemLevel <= 32
+	ItemLevel <= 26
 	Class == "Boots"
-	BaseType == "Embossed Boots"
+	BaseType == "Lattice Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9396,11 +9396,11 @@ Show # SSS boots-evasion IL16-32 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL16-32 BEST Magic
+Show # SSS boots-es IL16-26 BEST Magic
 	ItemLevel >= 16
-	ItemLevel <= 32
+	ItemLevel <= 26
 	Class == "Boots"
-	BaseType == "Embossed Boots"
+	BaseType == "Lattice Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -9410,11 +9410,11 @@ Show # SSS boots-evasion IL16-32 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL16-32 BEST Rare
+Show # SSS boots-es IL16-26 BEST Rare
 	ItemLevel >= 16
-	ItemLevel <= 32
+	ItemLevel <= 26
 	Class == "Boots"
-	BaseType == "Embossed Boots"
+	BaseType == "Lattice Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -9424,11 +9424,11 @@ Show # SSS boots-evasion IL16-32 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL16-32 2ND Normal
+Show # SSS boots-es IL16-26 2ND Normal
 	ItemLevel >= 16
-	ItemLevel <= 32
+	ItemLevel <= 26
 	Class == "Boots"
-	BaseType == "Laced Boots"
+	BaseType == "Wrapped Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -9436,11 +9436,11 @@ Show # SSS boots-evasion IL16-32 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL16-32 2ND Magic
+Show # SSS boots-es IL16-26 2ND Magic
 	ItemLevel >= 16
-	ItemLevel <= 32
+	ItemLevel <= 26
 	Class == "Boots"
-	BaseType == "Laced Boots"
+	BaseType == "Wrapped Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -9448,11 +9448,11 @@ Show # SSS boots-evasion IL16-32 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL16-32 2ND Rare
+Show # SSS boots-es IL16-26 2ND Rare
 	ItemLevel >= 16
-	ItemLevel <= 32
+	ItemLevel <= 26
 	Class == "Boots"
-	BaseType == "Laced Boots"
+	BaseType == "Wrapped Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -9462,11 +9462,11 @@ Show # SSS boots-evasion IL16-32 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL33-44 BEST Normal
-	ItemLevel >= 33
-	ItemLevel <= 44
+Show # SSS boots-es IL27-32 BEST Normal
+	ItemLevel >= 27
+	ItemLevel <= 32
 	Class == "Boots"
-	BaseType == "Lizardscale Boots"
+	BaseType == "Silk Slippers"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9476,11 +9476,11 @@ Show # SSS boots-evasion IL33-44 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL33-44 BEST Magic
-	ItemLevel >= 33
-	ItemLevel <= 44
+Show # SSS boots-es IL27-32 BEST Magic
+	ItemLevel >= 27
+	ItemLevel <= 32
 	Class == "Boots"
-	BaseType == "Lizardscale Boots"
+	BaseType == "Silk Slippers"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -9490,11 +9490,11 @@ Show # SSS boots-evasion IL33-44 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL33-44 BEST Rare
-	ItemLevel >= 33
-	ItemLevel <= 44
+Show # SSS boots-es IL27-32 BEST Rare
+	ItemLevel >= 27
+	ItemLevel <= 32
 	Class == "Boots"
-	BaseType == "Lizardscale Boots"
+	BaseType == "Silk Slippers"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -9504,11 +9504,11 @@ Show # SSS boots-evasion IL33-44 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL33-44 2ND Normal
-	ItemLevel >= 33
-	ItemLevel <= 44
+Show # SSS boots-es IL27-32 2ND Normal
+	ItemLevel >= 27
+	ItemLevel <= 32
 	Class == "Boots"
-	BaseType == "Embossed Boots"
+	BaseType == "Lattice Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -9516,11 +9516,11 @@ Show # SSS boots-evasion IL33-44 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL33-44 2ND Magic
-	ItemLevel >= 33
-	ItemLevel <= 44
+Show # SSS boots-es IL27-32 2ND Magic
+	ItemLevel >= 27
+	ItemLevel <= 32
 	Class == "Boots"
-	BaseType == "Embossed Boots"
+	BaseType == "Lattice Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -9528,11 +9528,11 @@ Show # SSS boots-evasion IL33-44 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL33-44 2ND Rare
-	ItemLevel >= 33
-	ItemLevel <= 44
+Show # SSS boots-es IL27-32 2ND Rare
+	ItemLevel >= 27
+	ItemLevel <= 32
 	Class == "Boots"
-	BaseType == "Embossed Boots"
+	BaseType == "Lattice Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -9542,11 +9542,91 @@ Show # SSS boots-evasion IL33-44 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL45-50 BEST Normal
+Show # SSS boots-es IL33-44 BEST Normal
+	ItemLevel >= 33
+	ItemLevel <= 44
+	Class == "Boots"
+	BaseType == "Feathered Sandals"
+	Rarity Normal
+	SetTextColor 200 200 200 255
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
+
+Show # SSS boots-es IL33-44 BEST Magic
+	ItemLevel >= 33
+	ItemLevel <= 44
+	Class == "Boots"
+	BaseType == "Feathered Sandals"
+	Rarity Magic
+	SetTextColor 136 136 255 255
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
+
+Show # SSS boots-es IL33-44 BEST Rare
+	ItemLevel >= 33
+	ItemLevel <= 44
+	Class == "Boots"
+	BaseType == "Feathered Sandals"
+	Rarity Rare
+	SetTextColor 255 255 119 255
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
+
+Show # SSS boots-es IL33-44 2ND Normal
+	ItemLevel >= 33
+	ItemLevel <= 44
+	Class == "Boots"
+	BaseType == "Silk Slippers"
+	Rarity Normal
+	SetTextColor 200 200 200 255
+	SetFontSize 33
+	SetBorderColor 0 110 135 255
+	SetBackgroundColor 0 28 55 140
+	MinimapIcon 2 Cyan Circle
+
+Show # SSS boots-es IL33-44 2ND Magic
+	ItemLevel >= 33
+	ItemLevel <= 44
+	Class == "Boots"
+	BaseType == "Silk Slippers"
+	Rarity Magic
+	SetTextColor 136 136 255 255
+	SetFontSize 38
+	SetBorderColor 0 140 170 255
+	SetBackgroundColor 0 28 55 200
+	MinimapIcon 2 Cyan Circle
+
+Show # SSS boots-es IL33-44 2ND Rare
+	ItemLevel >= 33
+	ItemLevel <= 44
+	Class == "Boots"
+	BaseType == "Silk Slippers"
+	Rarity Rare
+	SetTextColor 255 255 119 255
+	SetFontSize 42
+	SetBorderColor 0 180 215 255
+	SetBackgroundColor 0 38 75 240
+	PlayAlertSound 5 300
+	PlayEffect Cyan
+	MinimapIcon 1 Cyan Diamond
+
+Show # SSS boots-es IL45-50 BEST Normal
 	ItemLevel >= 45
 	ItemLevel <= 50
 	Class == "Boots"
-	BaseType == "Bound Boots" "Flared Boots"
+	BaseType == "Flax Sandals" "Laced Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9556,11 +9636,11 @@ Show # SSS boots-evasion IL45-50 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL45-50 BEST Magic
+Show # SSS boots-es IL45-50 BEST Magic
 	ItemLevel >= 45
 	ItemLevel <= 50
 	Class == "Boots"
-	BaseType == "Bound Boots" "Flared Boots"
+	BaseType == "Flax Sandals" "Laced Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -9570,11 +9650,11 @@ Show # SSS boots-evasion IL45-50 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL45-50 BEST Rare
+Show # SSS boots-es IL45-50 BEST Rare
 	ItemLevel >= 45
 	ItemLevel <= 50
 	Class == "Boots"
-	BaseType == "Bound Boots" "Flared Boots"
+	BaseType == "Flax Sandals" "Laced Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -9584,11 +9664,11 @@ Show # SSS boots-evasion IL45-50 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL51-53 BEST Normal
+Show # SSS boots-es IL51-53 BEST Normal
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Boots"
-	BaseType == "Sleek Boots"
+	BaseType == "Bangled Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9598,11 +9678,11 @@ Show # SSS boots-evasion IL51-53 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL51-53 BEST Magic
+Show # SSS boots-es IL51-53 BEST Magic
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Boots"
-	BaseType == "Sleek Boots"
+	BaseType == "Bangled Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -9612,11 +9692,11 @@ Show # SSS boots-evasion IL51-53 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL51-53 BEST Rare
+Show # SSS boots-es IL51-53 BEST Rare
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Boots"
-	BaseType == "Sleek Boots"
+	BaseType == "Bangled Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -9626,11 +9706,11 @@ Show # SSS boots-evasion IL51-53 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL51-53 2ND Normal
+Show # SSS boots-es IL51-53 2ND Normal
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Boots"
-	BaseType == "Bound Boots" "Flared Boots"
+	BaseType == "Flax Sandals" "Laced Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -9638,11 +9718,11 @@ Show # SSS boots-evasion IL51-53 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL51-53 2ND Magic
+Show # SSS boots-es IL51-53 2ND Magic
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Boots"
-	BaseType == "Bound Boots" "Flared Boots"
+	BaseType == "Flax Sandals" "Laced Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -9650,11 +9730,11 @@ Show # SSS boots-evasion IL51-53 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL51-53 2ND Rare
+Show # SSS boots-es IL51-53 2ND Rare
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Boots"
-	BaseType == "Bound Boots" "Flared Boots"
+	BaseType == "Flax Sandals" "Laced Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -9664,11 +9744,11 @@ Show # SSS boots-evasion IL51-53 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL54-60 BEST Normal
+Show # SSS boots-es IL54-60 BEST Normal
 	ItemLevel >= 54
 	ItemLevel <= 60
 	Class == "Boots"
-	BaseType == "Leatherplate Boots"
+	BaseType == "Studded Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9678,11 +9758,11 @@ Show # SSS boots-evasion IL54-60 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL54-60 BEST Magic
+Show # SSS boots-es IL54-60 BEST Magic
 	ItemLevel >= 54
 	ItemLevel <= 60
 	Class == "Boots"
-	BaseType == "Leatherplate Boots"
+	BaseType == "Studded Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -9692,11 +9772,11 @@ Show # SSS boots-evasion IL54-60 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL54-60 BEST Rare
+Show # SSS boots-es IL54-60 BEST Rare
 	ItemLevel >= 54
 	ItemLevel <= 60
 	Class == "Boots"
-	BaseType == "Leatherplate Boots"
+	BaseType == "Studded Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -9706,11 +9786,11 @@ Show # SSS boots-evasion IL54-60 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL54-60 2ND Normal
+Show # SSS boots-es IL54-60 2ND Normal
 	ItemLevel >= 54
 	ItemLevel <= 60
 	Class == "Boots"
-	BaseType == "Sleek Boots"
+	BaseType == "Bangled Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -9718,11 +9798,11 @@ Show # SSS boots-evasion IL54-60 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL54-60 2ND Magic
+Show # SSS boots-es IL54-60 2ND Magic
 	ItemLevel >= 54
 	ItemLevel <= 60
 	Class == "Boots"
-	BaseType == "Sleek Boots"
+	BaseType == "Bangled Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -9730,11 +9810,11 @@ Show # SSS boots-evasion IL54-60 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL54-60 2ND Rare
+Show # SSS boots-es IL54-60 2ND Rare
 	ItemLevel >= 54
 	ItemLevel <= 60
 	Class == "Boots"
-	BaseType == "Sleek Boots"
+	BaseType == "Bangled Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -9744,11 +9824,11 @@ Show # SSS boots-evasion IL54-60 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL61-64 BEST Normal
+Show # SSS boots-es IL61-64 BEST Normal
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Boots"
-	BaseType == "Embroidered Boots"
+	BaseType == "Elaborate Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9758,11 +9838,11 @@ Show # SSS boots-evasion IL61-64 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL61-64 BEST Magic
+Show # SSS boots-es IL61-64 BEST Magic
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Boots"
-	BaseType == "Embroidered Boots"
+	BaseType == "Elaborate Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -9772,11 +9852,11 @@ Show # SSS boots-evasion IL61-64 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL61-64 BEST Rare
+Show # SSS boots-es IL61-64 BEST Rare
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Boots"
-	BaseType == "Embroidered Boots"
+	BaseType == "Elaborate Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -9786,11 +9866,11 @@ Show # SSS boots-evasion IL61-64 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL61-64 2ND Normal
+Show # SSS boots-es IL61-64 2ND Normal
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Boots"
-	BaseType == "Leatherplate Boots"
+	BaseType == "Studded Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -9798,11 +9878,11 @@ Show # SSS boots-evasion IL61-64 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL61-64 2ND Magic
+Show # SSS boots-es IL61-64 2ND Magic
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Boots"
-	BaseType == "Leatherplate Boots"
+	BaseType == "Studded Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -9810,11 +9890,11 @@ Show # SSS boots-evasion IL61-64 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL61-64 2ND Rare
+Show # SSS boots-es IL61-64 2ND Rare
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Boots"
-	BaseType == "Leatherplate Boots"
+	BaseType == "Studded Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -9824,11 +9904,11 @@ Show # SSS boots-evasion IL61-64 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL65-69 BEST Normal
+Show # SSS boots-es IL65-69 BEST Normal
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Boots"
-	BaseType == "Cinched Boots"
+	BaseType == "Bound Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9838,11 +9918,11 @@ Show # SSS boots-evasion IL65-69 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL65-69 BEST Magic
+Show # SSS boots-es IL65-69 BEST Magic
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Boots"
-	BaseType == "Cinched Boots"
+	BaseType == "Bound Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -9852,11 +9932,11 @@ Show # SSS boots-evasion IL65-69 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL65-69 BEST Rare
+Show # SSS boots-es IL65-69 BEST Rare
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Boots"
-	BaseType == "Cinched Boots"
+	BaseType == "Bound Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -9866,11 +9946,11 @@ Show # SSS boots-evasion IL65-69 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL65-69 2ND Normal
+Show # SSS boots-es IL65-69 2ND Normal
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Boots"
-	BaseType == "Embroidered Boots"
+	BaseType == "Elaborate Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -9878,11 +9958,11 @@ Show # SSS boots-evasion IL65-69 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL65-69 2ND Magic
+Show # SSS boots-es IL65-69 2ND Magic
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Boots"
-	BaseType == "Embroidered Boots"
+	BaseType == "Elaborate Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -9890,11 +9970,11 @@ Show # SSS boots-evasion IL65-69 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL65-69 2ND Rare
+Show # SSS boots-es IL65-69 2ND Rare
 	ItemLevel >= 65
 	ItemLevel <= 69
 	Class == "Boots"
-	BaseType == "Embroidered Boots"
+	BaseType == "Elaborate Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -9904,11 +9984,11 @@ Show # SSS boots-evasion IL65-69 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL70-74 BEST Normal
+Show # SSS boots-es IL70-74 BEST Normal
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Boots"
-	BaseType == "Cavalry Boots"
+	BaseType == "Luxurious Slippers"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9918,11 +9998,11 @@ Show # SSS boots-evasion IL70-74 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL70-74 BEST Magic
+Show # SSS boots-es IL70-74 BEST Magic
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Boots"
-	BaseType == "Cavalry Boots"
+	BaseType == "Luxurious Slippers"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -9932,11 +10012,11 @@ Show # SSS boots-evasion IL70-74 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL70-74 BEST Rare
+Show # SSS boots-es IL70-74 BEST Rare
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Boots"
-	BaseType == "Cavalry Boots"
+	BaseType == "Luxurious Slippers"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -9946,11 +10026,11 @@ Show # SSS boots-evasion IL70-74 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL70-74 2ND Normal
+Show # SSS boots-es IL70-74 2ND Normal
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Boots"
-	BaseType == "Cinched Boots"
+	BaseType == "Bound Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -9958,11 +10038,11 @@ Show # SSS boots-evasion IL70-74 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL70-74 2ND Magic
+Show # SSS boots-es IL70-74 2ND Magic
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Boots"
-	BaseType == "Cinched Boots"
+	BaseType == "Bound Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -9970,11 +10050,11 @@ Show # SSS boots-evasion IL70-74 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL70-74 2ND Rare
+Show # SSS boots-es IL70-74 2ND Rare
 	ItemLevel >= 70
 	ItemLevel <= 74
 	Class == "Boots"
-	BaseType == "Cinched Boots"
+	BaseType == "Bound Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -9984,11 +10064,11 @@ Show # SSS boots-evasion IL70-74 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL75-79 BEST Normal
+Show # SSS boots-es IL75-79 BEST Normal
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Boots"
-	BaseType == "Dragonscale Boots"
+	BaseType == "Sandsworn Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -9998,11 +10078,11 @@ Show # SSS boots-evasion IL75-79 BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL75-79 BEST Magic
+Show # SSS boots-es IL75-79 BEST Magic
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Boots"
-	BaseType == "Dragonscale Boots"
+	BaseType == "Sandsworn Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -10012,11 +10092,11 @@ Show # SSS boots-evasion IL75-79 BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL75-79 BEST Rare
+Show # SSS boots-es IL75-79 BEST Rare
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Boots"
-	BaseType == "Dragonscale Boots"
+	BaseType == "Sandsworn Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -10026,11 +10106,11 @@ Show # SSS boots-evasion IL75-79 BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL75-79 2ND Normal
+Show # SSS boots-es IL75-79 2ND Normal
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Boots"
-	BaseType == "Cavalry Boots"
+	BaseType == "Luxurious Slippers"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -10038,11 +10118,11 @@ Show # SSS boots-evasion IL75-79 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL75-79 2ND Magic
+Show # SSS boots-es IL75-79 2ND Magic
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Boots"
-	BaseType == "Cavalry Boots"
+	BaseType == "Luxurious Slippers"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -10050,11 +10130,11 @@ Show # SSS boots-evasion IL75-79 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL75-79 2ND Rare
+Show # SSS boots-es IL75-79 2ND Rare
 	ItemLevel >= 75
 	ItemLevel <= 79
 	Class == "Boots"
-	BaseType == "Cavalry Boots"
+	BaseType == "Luxurious Slippers"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
@@ -10064,10 +10144,10 @@ Show # SSS boots-evasion IL75-79 2ND Rare
 	PlayEffect Cyan
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL80+ BEST Normal
+Show # SSS boots-es IL80+ BEST Normal
 	ItemLevel >= 80
 	Class == "Boots"
-	BaseType == "Drakeskin Boots"
+	BaseType == "Sekhema Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 40
@@ -10077,10 +10157,10 @@ Show # SSS boots-evasion IL80+ BEST Normal
 	PlayEffect Cyan Temp
 	MinimapIcon 1 Cyan Diamond
 
-Show # SSS boots-evasion IL80+ BEST Magic
+Show # SSS boots-es IL80+ BEST Magic
 	ItemLevel >= 80
 	Class == "Boots"
-	BaseType == "Drakeskin Boots"
+	BaseType == "Sekhema Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 45
@@ -10090,10 +10170,10 @@ Show # SSS boots-evasion IL80+ BEST Magic
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL80+ BEST Rare
+Show # SSS boots-es IL80+ BEST Rare
 	ItemLevel >= 80
 	Class == "Boots"
-	BaseType == "Drakeskin Boots"
+	BaseType == "Sekhema Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 45
@@ -10103,10 +10183,10 @@ Show # SSS boots-evasion IL80+ BEST Rare
 	PlayEffect Cyan
 	MinimapIcon 0 Cyan Diamond
 
-Show # SSS boots-evasion IL80+ 2ND Normal
+Show # SSS boots-es IL80+ 2ND Normal
 	ItemLevel >= 80
 	Class == "Boots"
-	BaseType == "Dragonscale Boots"
+	BaseType == "Sandsworn Sandals"
 	Rarity Normal
 	SetTextColor 200 200 200 255
 	SetFontSize 33
@@ -10114,10 +10194,10 @@ Show # SSS boots-evasion IL80+ 2ND Normal
 	SetBackgroundColor 0 28 55 140
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL80+ 2ND Magic
+Show # SSS boots-es IL80+ 2ND Magic
 	ItemLevel >= 80
 	Class == "Boots"
-	BaseType == "Dragonscale Boots"
+	BaseType == "Sandsworn Sandals"
 	Rarity Magic
 	SetTextColor 136 136 255 255
 	SetFontSize 38
@@ -10125,10 +10205,10 @@ Show # SSS boots-evasion IL80+ 2ND Magic
 	SetBackgroundColor 0 28 55 200
 	MinimapIcon 2 Cyan Circle
 
-Show # SSS boots-evasion IL80+ 2ND Rare
+Show # SSS boots-es IL80+ 2ND Rare
 	ItemLevel >= 80
 	Class == "Boots"
-	BaseType == "Dragonscale Boots"
+	BaseType == "Sandsworn Sandals"
 	Rarity Rare
 	SetTextColor 255 255 119 255
 	SetFontSize 42
