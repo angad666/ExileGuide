@@ -19,6 +19,9 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
    **Best vs 2nd best are styled differently** (2026-12-11): the zone's best base (ties share it) is loud, with a beam,
    a big icon and **NeverSink's lower-tier currency sound (`PlayAlertSound 2 300`, his B/C/D tier: Chaos, Exalted,
    Regal...) on every rarity** (was the Divine Orb sound 6 until the user dropped it 2026-12-12); the 2nd best is smaller and darker (circle icon, sound 3/5 and a short beam on rares only).
+   **Rarity weighting** (2026-12-13, user: rares a bit more, normals a bit less): rares are brightest (2nd-best rares
+   get a full beam, sound 3/5 at 300 and a size-1 star/diamond); normals are quieter (best normal: size 40, short
+   beam, sound at 200, size-1 icon; 2nd normal size 33, faint background). Magic sits in between (unchanged).
    `styles.<weapon|armour>.<best|second>.<Rarity>` in config.json; rules are named `... BEST ...` / `... 2ND ...`.
 3. Highlights apply to **Normal, Magic and Rare** items (text keeps the rarity colour). Uniques follow NeverSink.
 4. **Untiered uniques** (2026-12-12): unique gear on a base NeverSink's unique tier lists don't have yet (1.0's
