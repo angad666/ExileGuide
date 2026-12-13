@@ -123,61 +123,60 @@ Best = highest score in the zone (ties share it): loud style + currency drop sou
 | 75-79 | Slipstrike Vest (L70, 519) | Swiftstalker Coat (L65, 451), Belted Coat (L67, 451), Adorned Coat (L73, 451), Wyrmscale Coat (L75, 451) |
 | 80+ | Slipstrike Vest (L70, 519) | Swiftstalker Coat (L65, 451), Belted Coat (L67, 451), Adorned Coat (L73, 451), Wyrmscale Coat (L75, 451), Corsair Coat (L80, 451) |
 
-## Helmets: top Energy Shield
+## Helmets: top Evasion
 
 | Item level | Best (loud) | 2nd best |
 |---|---|---|
-| 1-9 | Twig Circlet (L1, 19 ES) | - |
-| 10-15 | Wicker Tiara (L10, 29 ES) | Twig Circlet (L1, 19 ES) |
-| 16-25 | Beaded Circlet (L16, 35 ES) | Wicker Tiara (L10, 29 ES) |
-| 26-32 | Chain Tiara (L26, 47 ES) | Beaded Circlet (L16, 35 ES) |
-| 33-39 | Feathered Tiara (L33, 54 ES) | Chain Tiara (L26, 47 ES) |
-| 40-44 | Gold Circlet (L40, 62 ES) | Feathered Tiara (L33, 54 ES) |
-| 45-47 | Druidic Circlet (L45, 68 ES), Vermeil Circlet (L45, 68 ES) | - |
-| 48-49 | Avian Tiara (L48, 71 ES) | Druidic Circlet (L45, 68 ES), Vermeil Circlet (L45, 68 ES) |
-| 50-50 | Jade Tiara (L50, 73 ES) | Avian Tiara (L48, 71 ES) |
-| 51-53 | Desert Circlet (L51, 75 ES) | Jade Tiara (L50, 73 ES) |
-| 54-58 | Noble Circlet (L54, 78 ES) | Desert Circlet (L51, 75 ES) |
-| 59-60 | Twilight Tiara (L59, 84 ES) | Noble Circlet (L54, 78 ES) |
-| 61-64 | Magus Tiara (L61, 86 ES) | Twilight Tiara (L59, 84 ES) |
-| 65-69 | Skycrown Tiara (L65, 90 ES) | Magus Tiara (L61, 86 ES) |
-| 70-74 | Sorcerous Tiara (L70, 97 ES) | Skycrown Tiara (L65, 90 ES) |
-| 75-79 | Kamasan Tiara (L75, 103 ES) | Sorcerous Tiara (L70, 97 ES) |
-| 80+ | Ancestral Tiara (L80, 109 ES) | Kamasan Tiara (L75, 103 ES) |
+| 1-9 | Shabby Hood (L1, 19) | - |
+| 10-15 | Felt Cap (L10, 58) | Shabby Hood (L1, 19) |
+| 16-25 | Lace Hood (L16, 84) | Felt Cap (L10, 58) |
+| 26-32 | Swathed Cap (L26, 127) | Lace Hood (L16, 84) |
+| 33-37 | Hunter Hood (L33, 158) | Swathed Cap (L26, 127) |
+| 38-44 | Viper Cap (L38, 179) | Hunter Hood (L33, 158) |
+| 45-47 | Corsair Cap (L45, 210), Rotted Hood (L45, 210) | - |
+| 48-49 | Wool Cap (L48, 222) | Corsair Cap (L45, 210), Rotted Hood (L45, 210) |
+| 50-50 | Leatherbound Hood (L50, 231) | Wool Cap (L48, 222) |
+| 51-53 | Narrow Hood (L51, 235) | Leatherbound Hood (L50, 231) |
+| 54-56 | Velvet Cap (L54, 248) | Narrow Hood (L51, 235) |
+| 57-60 | Covert Hood (L57, 261) | Velvet Cap (L54, 248) |
+| 61-64 | Plumed Cap (L61, 279) | Covert Hood (L57, 261) |
+| 65-69 | Woven Cap (L65, 296) | Plumed Cap (L61, 279) |
+| 70-74 | Desert Cap (L70, 311) | Woven Cap (L65, 296) |
+| 75-79 | Trapper Hood (L75, 326) | Desert Cap (L70, 311) |
+| 80+ | Freebooter Cap (L80, 340) | Trapper Hood (L75, 326) |
 
-## Gloves: top Energy Shield
-
-| Item level | Best (loud) | 2nd best |
-|---|---|---|
-| 1-11 | Torn Gloves (L1, 9 ES) | - |
-| 12-15 | Sombre Gloves (L12, 15 ES) | Torn Gloves (L1, 9 ES) |
-| 16-25 | Stitched Gloves (L16, 18 ES) | Sombre Gloves (L12, 15 ES) |
-| 26-32 | Jewelled Gloves (L26, 23 ES) | Stitched Gloves (L16, 18 ES) |
-| 33-44 | Intricate Gloves (L33, 27 ES) | Jewelled Gloves (L26, 23 ES) |
-| 45-50 | Ominous Gloves (L45, 34 ES), Pauascale Gloves (L45, 34 ES) | - |
-| 51-53 | Embellished Gloves (L51, 37 ES) | Ominous Gloves (L45, 34 ES), Pauascale Gloves (L45, 34 ES) |
-| 54-60 | Embroidered Gloves (L54, 39 ES) | Embellished Gloves (L51, 37 ES) |
-| 61-64 | Adorned Gloves (L61, 43 ES) | Embroidered Gloves (L54, 39 ES) |
-| 65-69 | Grim Gloves (L65, 45 ES) | Adorned Gloves (L61, 43 ES) |
-| 70-74 | Opulent Gloves (L70, 48 ES) | Grim Gloves (L65, 45 ES) |
-| 75-79 | Vaal Gloves (L75, 51 ES) | Opulent Gloves (L70, 48 ES) |
-| 80+ | Sirenscale Gloves (L80, 54 ES) | Vaal Gloves (L75, 51 ES) |
-
-## Boots: top Energy Shield
+## Gloves: top Evasion
 
 | Item level | Best (loud) | 2nd best |
 |---|---|---|
-| 1-10 | Straw Sandals (L1, 14 ES) | - |
-| 11-15 | Wrapped Sandals (L11, 22 ES) | Straw Sandals (L1, 14 ES) |
-| 16-26 | Lattice Sandals (L16, 27 ES) | Wrapped Sandals (L11, 22 ES) |
-| 27-32 | Silk Slippers (L27, 36 ES) | Lattice Sandals (L16, 27 ES) |
-| 33-44 | Feathered Sandals (L33, 41 ES) | Silk Slippers (L27, 36 ES) |
-| 45-50 | Flax Sandals (L45, 51 ES), Laced Sandals (L45, 51 ES) | - |
-| 51-53 | Bangled Sandals (L51, 56 ES) | Flax Sandals (L45, 51 ES), Laced Sandals (L45, 51 ES) |
-| 54-60 | Studded Sandals (L54, 58 ES) | Bangled Sandals (L51, 56 ES) |
-| 61-64 | Elaborate Sandals (L61, 64 ES) | Studded Sandals (L54, 58 ES) |
-| 65-69 | Bound Sandals (L65, 68 ES) | Elaborate Sandals (L61, 64 ES) |
-| 70-74 | Luxurious Slippers (L70, 73 ES) | Bound Sandals (L65, 68 ES) |
-| 75-79 | Sandsworn Sandals (L75, 78 ES) | Luxurious Slippers (L70, 73 ES) |
-| 80+ | Sekhema Sandals (L80, 83 ES) | Sandsworn Sandals (L75, 78 ES) |
+| 1-10 | Suede Bracers (L1, 10) | - |
+| 11-15 | Firm Bracers (L11, 31) | Suede Bracers (L1, 10) |
+| 16-27 | Bound Bracers (L16, 42) | Firm Bracers (L11, 31) |
+| 28-32 | Sectioned Bracers (L28, 68) | Bound Bracers (L16, 42) |
+| 33-44 | Spined Bracers (L33, 79) | Sectioned Bracers (L28, 68) |
+| 45-50 | Fine Bracers (L45, 105), Hunting Bracers (L45, 105) | - |
+| 51-53 | Swift Bracers (L51, 118) | Fine Bracers (L45, 105), Hunting Bracers (L45, 105) |
+| 54-60 | Hardened Bracers (L54, 124) | Swift Bracers (L51, 118) |
+| 61-64 | Engraved Bracers (L61, 139) | Hardened Bracers (L54, 124) |
+| 65-69 | Stalking Bracers (L65, 148) | Engraved Bracers (L61, 139) |
+| 70-74 | Grand Bracers (L70, 155) | Stalking Bracers (L65, 148) |
+| 75-79 | Barbed Bracers (L75, 163) | Grand Bracers (L70, 155) |
+| 80+ | Polished Bracers (L80, 170) | Barbed Bracers (L75, 163) |
+
+## Boots: top Evasion
+
+| Item level | Best (loud) | 2nd best |
+|---|---|---|
+| 1-10 | Rawhide Boots (L1, 15) | - |
+| 11-15 | Laced Boots (L11, 47) | Rawhide Boots (L1, 15) |
+| 16-32 | Embossed Boots (L16, 63) | Laced Boots (L11, 47) |
+| 33-44 | Lizardscale Boots (L33, 118) | Embossed Boots (L16, 63) |
+| 45-50 | Bound Boots (L45, 157), Flared Boots (L45, 157) | - |
+| 51-53 | Sleek Boots (L51, 177) | Bound Boots (L45, 157), Flared Boots (L45, 157) |
+| 54-60 | Leatherplate Boots (L54, 186) | Sleek Boots (L51, 177) |
+| 61-64 | Embroidered Boots (L61, 209) | Leatherplate Boots (L54, 186) |
+| 65-69 | Cinched Boots (L65, 222) | Embroidered Boots (L61, 209) |
+| 70-74 | Cavalry Boots (L70, 233) | Cinched Boots (L65, 222) |
+| 75-79 | Dragonscale Boots (L75, 244) | Cavalry Boots (L70, 233) |
+| 80+ | Drakeskin Boots (L80, 255) | Dragonscale Boots (L75, 244) |
 
