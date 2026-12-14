@@ -1,0 +1,56 @@
+{
+  "_readme": "The user's second PoE2 filter, for maps (asked 2026-12-14, level 65, in maps): NeverSink's newest at STRICT, but every weapon / armour base (all classes, not jewellery) is hidden unless it is one of the best bases or unidentified with tier 4+. Built by tools/poe2-filter/build-maps.js. See .claude/skills/poe2-filter/SKILL.md.",
+  "outputName": "SSS-PoE2-Maps.filter",
+  "strictness": "STRICT",
+  "rarities": ["Normal", "Magic", "Rare"],
+  "_classes": "armour: best = highest base defence per defence type (str=armour, dex=evasion, int=ES; hybrids: each stat relative to the best of its kind in the group, averaged). martial: best = highest physical DPS (base damage x attack speed). caster/usageOnly: no base stats to rank, chosen by poe.ninja usage.",
+  "armourClasses": ["Body Armours", "Helmets", "Gloves", "Boots", "Tower Shields", "Crest Shields", "Targes", "Bucklers", "Foci"],
+  "martialClasses": ["Bows", "Crossbows", "Daggers", "Claws", "Flails", "One Hand Axes", "One Hand Maces", "One Hand Swords", "Quarterstaves", "Spears", "Talismans", "Traps", "Two Hand Axes", "Two Hand Maces", "Two Hand Swords"],
+  "casterClasses": ["Wands", "Staves", "Sceptres"],
+  "usageOnlyClasses": ["Quivers"],
+  "_special": "the user's own build: pure Evasion body armours and Evasion/ES hybrid helmets, gloves and boots get the loud style. No weapon is special.",
+  "special": [
+    { "class": "Body Armours", "tag": "dex_armour" },
+    { "class": "Helmets", "tag": "dex_int_armour" },
+    { "class": "Gloves", "tag": "dex_int_armour" },
+    { "class": "Boots", "tag": "dex_int_armour" }
+  ],
+  "_usage": "poe.ninja build data (filter-poe2/maps-usage.json): a base worn by >= minShare of all characters is shown at every item level; a caster weapon base used by >= casterShare of the characters using that class is best. While the file is missing, caster weapons and quivers use NeverSink's top rare base tier (his rr t1) for that class as a stand-in.",
+  "usage": { "file": "maps-usage.json", "minShare": 0.02, "casterShare": 0.10 },
+  "minUnidTier": 4,
+  "untieredUniques": {
+    "enabled": true,
+    "style": [
+      "SetFontSize 42",
+      "SetTextColor 188 96 37 255",
+      "SetBorderColor 188 96 37 255",
+      "SetBackgroundColor 53 13 13 255",
+      "PlayAlertSound 3 300",
+      "PlayEffect Brown",
+      "MinimapIcon 1 Brown Star"
+    ]
+  },
+  "rarityTextColor": {
+    "Rare": "255 255 119 255",
+    "Magic": "136 136 255 255",
+    "Normal": "200 200 200 255"
+  },
+  "_styles": "special = the main filter's loud armour style (cyan, beam, NeverSink's B/C/D currency sound). best = every other best / popular base: visible, no sound. unid = magic/rare gear on other bases that is unidentified with tier >= minUnidTier and that NeverSink's own tier rules did not style. hidden = NeverSink's hide-layer look (seen with Alt held).",
+  "styles": {
+    "special": {
+      "Rare": ["SetFontSize 45", "SetBorderColor 80 240 255 255", "SetBackgroundColor 0 70 140 255", "PlayAlertSound 2 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"],
+      "Magic": ["SetFontSize 45", "SetBorderColor 0 220 255 255", "SetBackgroundColor 0 45 90 240", "PlayAlertSound 2 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"],
+      "Normal": ["SetFontSize 40", "SetBorderColor 0 180 210 255", "SetBackgroundColor 0 45 90 180", "PlayAlertSound 2 200", "PlayEffect Cyan Temp", "MinimapIcon 1 Cyan Diamond"]
+    },
+    "best": {
+      "Rare": ["SetFontSize 40", "SetBorderColor 255 255 119 255", "SetBackgroundColor 35 35 20 240", "MinimapIcon 2 Yellow Circle"],
+      "Magic": ["SetFontSize 38", "SetBorderColor 136 136 255 230", "SetBackgroundColor 20 20 45 220"],
+      "Normal": ["SetFontSize 36", "SetBorderColor 200 200 200 180", "SetBackgroundColor 20 20 20 200"]
+    },
+    "unid": {
+      "Rare": ["SetFontSize 40", "SetTextColor 0 240 190 255", "SetBorderColor 0 240 190 255", "SetBackgroundColor 20 20 0 255", "MinimapIcon 1 Blue Diamond"],
+      "Magic": ["SetFontSize 36", "SetTextColor 0 240 190 255", "SetBackgroundColor 20 20 0 230"]
+    },
+    "hidden": ["SetFontSize 18", "SetBorderColor 0 0 0 0", "SetBackgroundColor 20 20 0 0"]
+  }
+}

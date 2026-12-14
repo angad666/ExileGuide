@@ -7,6 +7,8 @@
 //      fetch-bases.js     poe2db + GGG trade data (failure: build with the bases we have)
 //   3. fetch-neversink.js newest NeverSink PoE2 filter (failure: build with the cached copy)
 //   4. build.js           filter-poe2/<outputName> + install into Documents\My Games\Path of Exile 2
+//      build-maps.js      the second filter for maps, filter-poe2/SSS-PoE2-Maps.filter (maps-config.json); its failure
+//                         keeps the previous maps filter and does not stop the main one
 //   5. git commit (only filter-poe2/) and push, when anything changed. The user's rule: every update is pushed.
 // Log: user/poe2-filter-update.log. Started by the overlay's electron.exe as a windowless app (no console over the game);
 // each step runs as Node in a child process. --no-push builds and commits nothing.
@@ -45,6 +47,7 @@ function main() {
   if (!node('fetch-bases.js')) log('poe2db FAILED: using the bases already in filter-poe2/bases.json\n');
   if (!node('fetch-neversink.js')) log('NeverSink download FAILED: using the cached filter-poe2/neversink-soft.filter\n');
   if (!node('build.js')) { log('BUILD FAILED: the previous filter is unchanged\n'); return 1; }
+  if (!node('build-maps.js')) log('MAPS BUILD FAILED: the previous SSS-PoE2-Maps.filter is unchanged\n');
   if (!push) { log('done (--no-push)\n'); return 0; }
 
   const dirty = run('git', ['status', '--porcelain', '--', 'filter-poe2']).out.trim();

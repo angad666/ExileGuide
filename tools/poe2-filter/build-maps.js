@@ -1,0 +1,211 @@
+'use strict';
+// The user's second PoE2 filter, for maps: SSS-PoE2-Maps.filter (asked 2026-12-14, level 65 and in maps).
+//
+//   node tools/poe2-filter/build-maps.js [--no-install]
+//
+// = NeverSink's newest PoE2 filter at filter-poe2/maps-config.json "strictness" (STRICT), except weapon and armour bases
+// of every class (jewellery is left to NeverSink):
+//   1. Best bases are shown (block [[SSS-MAPS]] in front of NeverSink's [[0600]] hiding rules), on an ItemLevel ladder
+//      like the main filter, top 1 (ties included):
+//        armour   per class and defence type (str = armour, dex = evasion, int = ES; hybrids combine their stats)
+//        martial  per class, physical DPS of the base (damage x attack speed)
+//        caster weapons / quivers have no base stats to rank: poe.ninja usage (see 2.); until that data exists,
+//        NeverSink's top rare base tier (rr t1) for the class stands in.
+//   2. Popular bases (filter-poe2/maps-usage.json, poe.ninja builds): worn by >= usage.minShare of characters, shown at
+//      every item level; caster weapon bases used by >= usage.casterShare of the class's users count as best.
+//   3. Pure evasion body armours and evasion/ES hybrid helmets, gloves, boots ("special") get the loud style.
+//   4. Every other Normal / Magic / Rare weapon or armour is hidden, unless unidentified with UnidentifiedItemTier >=
+//      minUnidTier: those go on to NeverSink's [[0800]] unidentified-tier rules, and what he does not style there gets
+//      the "unid" look from a rule in front of his [[0900]] (so his later hide layers cannot hide them).
+// NeverSink's rules above [[0600]] (exotic bases, exceptional quality / sockets, recombinator mods, rare decorators)
+// stay as he has them: they are about the item, not its base.
+const fs = require('fs');
+const path = require('path');
+const { P, readJson } = require('./common');
+const { metricText, ladder, prepare, sectionStart, finish } = require('./build');
+
+const MARK = 'SSS-MAPS';
+const CONFIG = path.join(P.dir, 'maps-config.json');
+const REPORT = path.join(P.dir, 'maps-bases.md');
+const STAT_OF = { str: 'armour', dex: 'evasion', int: 'es' };
+const DEF_TAG = /^((?:str|dex|int)(?:_(?:str|dex|int))*)_armour$/;
+
+const q = (names) => names.map((n) => `"${n}"`).join(' ');
+const defenceTag = (b) => ((b.detail && b.detail.tags) || []).find((t) => DEF_TAG.test(t)) || null;
+
+function groups(cfg, eligible) {
+  const out = [];
+  for (const cls of cfg.armourClasses) {
+    const tags = [...new Set(eligible.filter((b) => b.class === cls).map(defenceTag).filter(Boolean))].sort();
+    for (const tag of tags) {
+      const stats = DEF_TAG.exec(tag)[1].split('_').map((a) => STAT_OF[a]);
+      out.push({ id: `${cls}|${tag}`, label: `${cls}: ${tag.replace(/_armour$/, '').replace(/_/g, '/')} (${stats.join(' + ')})`, class: cls, tag, metric: 'defence', stats, top: 1 });
+    }
+  }
+  for (const cls of cfg.martialClasses) out.push({ id: cls, label: `${cls}: physical DPS`, class: cls, metric: 'physDps', top: 1 });
+  return out;
+}
+
+const isSpecial = (cfg, b) => cfg.special.some((s) => s.class === b.class && defenceTag(b) === s.tag);
+
+// NeverSink's top rare base tier ($type->rr $tier->t1_top), switched on or not at this strictness
+function neverSinkTop(soft) {
+  const lines = soft.split(/\r?\n/);
+  const i = lines.findIndex((l) => /^#?Show # .*\$type->rr \$tier->t1_top\b/.test(l));
+  if (i < 0) return new Set();
+  const bt = lines.slice(i + 1, i + 12).find((l) => /^#?\s*BaseType\b/.test(l)) || '';
+  return new Set([...bt.matchAll(/"([^"]+)"/g)].map((m) => m[1]));
+}
+
+// popular bases from poe.ninja (maps-usage.json): { league, fetched, characters, classes: { <Class>: { users, bases: { <name>: n } } } }
+function popular(cfg, usage, eligible) {
+  const byName = new Map(eligible.map((b) => [b.class + '|' + b.name, b]));
+  const pop = [], caster = [];
+  if (!usage) return { pop, caster };
+  for (const [cls, c] of Object.entries(usage.classes || {})) {
+    for (const [name, n] of Object.entries(c.bases || {})) {
+      const b = byName.get(cls + '|' + name);
+      if (!b) continue; // unique-only, removed or unverified names never go into the filter
+      if (n / usage.characters >= cfg.usage.minShare) pop.push({ b, share: n / usage.characters });
+      else if (cfg.casterClasses.includes(cls) && c.users && n / c.users >= cfg.usage.casterShare) caster.push({ b, share: n / c.users });
+    }
+  }
+  return { pop, caster };
+}
+
+function rule(cfg, title, conds, rarity, style) {
+  return [`Show # ${MARK} ${title} ${rarity}`, ...conds.map((c) => `\t${c}`), `\tRarity ${rarity}`,
+    `\tSetTextColor ${cfg.rarityTextColor[rarity]}`, ...style.map((l) => `\t${l}`), ''];
+}
+
+// one rule per rarity for a list of bases of one class, split into special / normal look
+function showRules(cfg, title, cls, bases, extra = []) {
+  const out = [];
+  for (const [kind, list] of [['special', bases.filter((b) => isSpecial(cfg, b))], ['best', bases.filter((b) => !isSpecial(cfg, b))]]) {
+    if (!list.length) continue;
+    const names = [...new Set(list.map((b) => b.name))].sort();
+    for (const r of cfg.rarities) out.push(...rule(cfg, `${title}${kind === 'special' ? ' SPECIAL' : ''}`, [...extra, `Class == "${cls}"`, `BaseType == ${q(names)}`], r, cfg.styles[kind][r]));
+  }
+  return out;
+}
+
+function main() {
+  const install = !process.argv.includes('--no-install');
+  const cfg = readJson(CONFIG);
+  if (!cfg) throw new Error(`missing ${CONFIG}`);
+  const prep = prepare(cfg);
+  const { data, ns, ggg, eligible, game, soft, lines } = prep;
+  // classes with no verified (droppable) base are left out (1.0: Claws are in the game files but not in GGG's trade data)
+  const all = [...cfg.armourClasses, ...cfg.martialClasses, ...cfg.casterClasses, ...cfg.usageOnlyClasses];
+  const gearClasses = all.filter((c) => eligible.some((b) => b.class === c));
+  const absent = all.filter((c) => !gearClasses.includes(c));
+  if (absent.length) console.log(`no droppable bases (left out): ${absent.join(', ')}`);
+
+  // 1. stat ladders
+  const results = groups(cfg, eligible).map((g) => ({ g, ...ladder(g, eligible) })).filter((r) => r.bands.length || r.provisional.length);
+  for (const cls of [...cfg.armourClasses, ...cfg.martialClasses].filter((c) => gearClasses.includes(c))) {
+    if (!results.some((r) => r.g.class === cls)) throw new Error(`${cls}: no verified bases with stats (poe2db / game data changed?)`);
+  }
+  // 2. usage, or NeverSink's top tier as the stand-in for classes without base stats
+  const usageFile = path.join(P.dir, cfg.usage.file);
+  const usage = readJson(usageFile, null);
+  const { pop, caster } = popular(cfg, usage, eligible);
+  const top = neverSinkTop(soft);
+  const standIn = {};
+  for (const cls of [...cfg.casterClasses, ...cfg.usageOnlyClasses].filter((c) => gearClasses.includes(c))) {
+    if (usage && usage.classes && usage.classes[cls]) continue;
+    standIn[cls] = eligible.filter((b) => b.class === cls && top.has(b.name));
+  }
+
+  // every name we write must be a verified base of its class (an unknown BaseType stops the game loading the filter)
+  const written = [...results.flatMap((r) => [...r.bands.flatMap((x) => x.bases), ...r.provisional]), ...pop.map((x) => x.b), ...caster.map((x) => x.b), ...Object.values(standIn).flat()];
+  for (const b of written) if (!b.verified || ggg.removed.has(b.name) || !gearClasses.includes(b.class)) throw new Error(`unverified base ${b.class} ${b.name}`);
+
+  const block = [
+    '#===============================================================================================================',
+    `# [[${MARK}]] Best weapon / armour bases of every class; every other Normal/Magic/Rare weapon or armour is hidden unless`,
+    `#   unidentified with tier >= ${cfg.minUnidTier}. Generated by ExileGuide tools/poe2-filter/build-maps.js from filter-poe2/maps-config.json;`,
+    '#   which bases and why: filter-poe2/maps-bases.md.',
+    '#===============================================================================================================',
+    '',
+  ];
+  for (const { g, bands, provisional } of results) {
+    block.push(`# ${g.label}`);
+    if (provisional.length) block.push(...showRules(cfg, `${g.id} NEW-UNRANKED`, g.class, provisional));
+    for (const band of bands) {
+      block.push(...showRules(cfg, `${g.id} IL${band.from}${band.to ? '-' + band.to : '+'} BEST`, g.class,
+        band.best.concat(band.second), [`ItemLevel >= ${band.from}`, ...(band.to ? [`ItemLevel <= ${band.to}`] : [])]));
+    }
+  }
+  const byClass = (list) => list.reduce((m, x) => ((m[x.b.class] = m[x.b.class] || []).push(x.b), m), {});
+  for (const [cls, list] of Object.entries(byClass(caster))) block.push(`# ${cls}: used by >= ${cfg.usage.casterShare * 100}% of its users (poe.ninja)`, ...showRules(cfg, `${cls} CASTER-USAGE`, cls, list));
+  for (const [cls, list] of Object.entries(standIn)) if (list.length) block.push(`# ${cls}: NeverSink's top rare base tier (stand-in until poe.ninja usage data)`, ...showRules(cfg, `${cls} NEVERSINK-TOP`, cls, list));
+  for (const [cls, list] of Object.entries(byClass(pop))) block.push(`# ${cls}: worn by >= ${cfg.usage.minShare * 100}% of characters (poe.ninja)`, ...showRules(cfg, `${cls} POPULAR`, cls, list));
+
+  // hide the rest; unidentified tier >= minUnidTier goes on to NeverSink
+  const cl = `Class == ${q(gearClasses)}`;
+  const hide = (title, conds) => [`Hide # ${MARK} HIDE ${title}`, ...conds.map((c) => `\t${c}`), `\t${cl}`, ...cfg.styles.hidden.map((l) => `\t${l}`), ''];
+  block.push('# everything else', ...hide('other Normal bases', ['Rarity Normal']),
+    ...hide('other identified Magic/Rare bases', ['Identified True', 'Rarity Magic Rare']),
+    ...hide(`other Magic/Rare bases, unidentified tier below ${cfg.minUnidTier}`, [`UnidentifiedItemTier <= ${cfg.minUnidTier - 1}`, 'Rarity Magic Rare']));
+
+  // unid tier >= minUnidTier that NeverSink's [[0800]] did not style: shown before his later hide layers
+  const unid = [`# [[${MARK}]] unidentified tier >= ${cfg.minUnidTier} weapons / armour that NeverSink's [[0800]] rules above did not style`];
+  for (const r of ['Rare', 'Magic']) {
+    unid.push(`Show # ${MARK} UNID-TIER-${cfg.minUnidTier}+ ${r}`, '\tIdentified False', `\tUnidentifiedItemTier >= ${cfg.minUnidTier}`, `\tRarity ${r}`, `\t${cl}`, ...cfg.styles.unid[r].map((l) => `\t${l}`), '');
+  }
+  // insert the later block first, so the earlier index stays right
+  const at900 = sectionStart(lines, '0900'), at600 = sectionStart(lines, '0600');
+  if (at900 < 0 || at600 < 0 || at900 < at600) throw new Error('NeverSink [[0600]] / [[0900]] sections not found: his layout changed, check build-maps.js');
+  lines.splice(at900, 0, ...unid, '');
+  lines.splice(at600, 0, ...block);
+
+  const report = renderReport(cfg, ns, results, { pop, caster, standIn, usage, usageFile }, game.patch);
+  const { out, text } = finish(cfg, prep, lines, [
+    `# + [[${MARK}]] best weapon / armour bases of every class, the rest hidden unless unidentified tier ${cfg.minUnidTier}+. %BUILT%`,
+    `#   Bases from poe2db (${(data.fetched || '').slice(0, 10)})${game.patch ? `, stats from GGG's game data ${game.patch}` : ''}; usage: ${usage ? `poe.ninja ${usage.league} ${String(usage.fetched).slice(0, 10)}, ${usage.characters} characters` : 'none yet'}.`,
+  ], { file: REPORT, text: report }, install);
+
+  console.log(`built ${path.relative(P.root, out)}: NeverSink ${ns.version} at ${cfg.strictness}, ${(text.match(new RegExp(`^Show # ${MARK} `, 'gm')) || []).length} show rules, ${results.length} ladders`);
+  for (const r of results) {
+    const end = r.bands[r.bands.length - 1];
+    if (end) console.log(`  ${r.g.id.padEnd(34)} endgame: ${end.bases.map((b) => b.name).join(', ')}`);
+  }
+  for (const [cls, list] of Object.entries(standIn)) console.log(`  ${cls.padEnd(34)} stand-in (NeverSink top tier): ${list.map((b) => b.name).join(', ') || 'none'}`);
+  if (!usage) console.log(`  no poe.ninja usage data (${path.relative(P.root, usageFile)}): popular-base rule off`);
+}
+
+function renderReport(cfg, ns, results, u, patch) {
+  const L = [
+    '# PoE2 maps filter: which weapon / armour bases are shown',
+    '',
+    `\`${cfg.outputName}\`, built by \`tools/poe2-filter/build-maps.js\`: NeverSink ${ns.version} (${ns.source}) at ${cfg.strictness}, except weapon and armour bases.`,
+    `Every other Normal / Magic / Rare weapon or armour is hidden unless it is unidentified with tier ${cfg.minUnidTier}+. Jewellery follows NeverSink.`,
+    `Stats: GGG's game data ${patch || '?'}. Special look: ${cfg.special.map((s) => `${s.class} ${s.tag}`).join(', ')}.`,
+    '',
+    '## Popular bases (poe.ninja)',
+    '',
+  ];
+  if (!u.usage) L.push(`No usage data yet (\`filter-poe2/${cfg.usage.file}\` missing): the ${cfg.usage.minShare * 100}% popular-base rule and the ${cfg.usage.casterShare * 100}% caster rule are off.`, '');
+  else {
+    L.push(`poe.ninja ${u.usage.league}, ${u.usage.characters} characters (${String(u.usage.fetched).slice(0, 10)}).`, '');
+    for (const { b, share } of u.pop) L.push(`- ${b.class}: ${b.name} (${(share * 100).toFixed(1)}% of characters)`);
+    for (const { b, share } of u.caster) L.push(`- ${b.class}: ${b.name} (${(share * 100).toFixed(1)}% of its users)`);
+    L.push('');
+  }
+  const stand = Object.entries(u.standIn);
+  if (stand.length) {
+    L.push('## Stand-ins until there is usage data', '', 'NeverSink\'s top rare base tier for classes without base stats, shown at every item level:', '');
+    for (const [cls, list] of stand) L.push(`- ${cls}: ${list.map((b) => b.name).join(', ') || '(none: every base hidden)'}`);
+    L.push('');
+  }
+  L.push('## Best base stats by item level', '', 'Top base an item of that level can be (base drop level <= item level), ties included.', '');
+  for (const { g, bands } of results) {
+    L.push(`### ${g.label}${cfg.special.some((s) => s.class === g.class && s.tag === g.tag) ? ' (special look)' : ''}`, '', '| Item level | Best |', '|---|---|');
+    for (const b of bands) L.push(`| ${b.from}${b.to ? '-' + b.to : '+'} | ${b.bases.map((x) => `${x.name} (L${x.reqLevel}, ${metricText(g, x)})`).join(', ')} |`);
+    L.push('');
+  }
+  return L.join('\n');
+}
+
+try { main(); } catch (e) { console.error(`build-maps FAILED: ${e.message}`); process.exit(1); }

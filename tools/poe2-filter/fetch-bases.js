@@ -30,6 +30,12 @@ const CLASSES = {
   Boots: 'Boots',
   Bucklers: 'Bucklers',
   Foci: 'Foci',
+  // every other weapon / armour class (2026-12-14, for the maps filter SSS-PoE2-Maps: best bases of all classes)
+  Tower_Shields: 'Tower Shields', Crest_Shields: 'Crest Shields', Targes: 'Targes', Quivers: 'Quivers',
+  Claws: 'Claws', One_Hand_Swords: 'One Hand Swords', One_Hand_Axes: 'One Hand Axes', One_Hand_Maces: 'One Hand Maces',
+  Spears: 'Spears', Flails: 'Flails', Bows: 'Bows', Crossbows: 'Crossbows', Traps: 'Traps', Talismans: 'Talismans',
+  Two_Hand_Swords: 'Two Hand Swords', Two_Hand_Axes: 'Two Hand Axes', Two_Hand_Maces: 'Two Hand Maces',
+  Wands: 'Wands', Staves: 'Staves', Sceptres: 'Sceptres',
 };
 // tags that mean the base never drops as a plain base (skill-made weapons, quest items, unique-only bases)
 const NOT_DROPPABLE_TAGS = ['not_for_sale', 'unique_only', 'demigods', 'quest'];

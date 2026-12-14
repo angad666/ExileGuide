@@ -51,6 +51,38 @@ PoE2 rule (poe2wiki.net/wiki/Item, checked 2026-12-12): drops are at the monster
 from rare monsters, +2 from unique monsters; chests at the area level. Do not use PoE1's numbers (magic +1, rare/unique +2).
 Ties for 2nd place are all highlighted (e.g. several endgame robes with the same ES).
 
+## Second filter: SSS-PoE2-Maps (for maps)
+
+Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-PoE2 (which stays as it is):
+`filter-poe2/SSS-PoE2-Maps.filter`, rules in `filter-poe2/maps-config.json`, built by `tools/poe2-filter/build-maps.js`
+(daily.js runs it after build.js), report `filter-poe2/maps-bases.md` (show it to the user). The user's rules:
+
+1. **Everything except weapon / armour bases = NeverSink's newest filter at STRICT** (same source, GGG patch fixes and
+   untiered-unique rule as the main filter). His rules above [[0600]] (exotic bases, exceptional quality/sockets,
+   recombinator mods, rare decorators) stay: they are about the item, not the base. Jewellery follows NeverSink.
+2. **Best bases of every class are shown** (Normal, Magic, Rare), top 1 on the ItemLevel ladder, ties included. A base is best if:
+   - it has the **highest base stats for its item level**: armour per class and defence type (str = armour, dex = evasion,
+     int = ES; hybrids: each stat relative to the best of its kind in the group, averaged; metric `defence`); martial
+     weapons by **physical DPS**; caster weapons (wands, staves, sceptres) by **poe.ninja: bases >= 10% of that class's users use**;
+   - or it is **worn by >= 2% of characters on poe.ninja** (an important implicit can make a lower base popular).
+3. **Special look** (the main filter's loud cyan armour style): **pure Evasion body armours** and **Evasion/ES hybrid**
+   helmets, gloves, boots. No weapon is special. Every other shown base: a quiet look without sound.
+4. **Every other Normal / Magic / Rare weapon or armour is hidden**, unless **unidentified with UnidentifiedItemTier >= 4**
+   (higher = better, 5 is the top). Those go on to NeverSink's [[0800]] unidentified-tier rules; what he does not style
+   there gets the `unid` look from a rule in front of his [[0900]] (before his later hide layers).
+
+Checks: outside the [[SSS-MAPS]] block, the unid block and the untiered-unique rule, the output equals
+`applyStrictness(neversink-soft.filter, 'STRICT')` with GGG's fixes (2026-12-14: identical except the two names the game
+lacks). Claws are in the game files but not in GGG's trade data (not droppable in 1.0): left out automatically.
+
+**poe.ninja usage (open, 2026-12-14):** poe.ninja's PoE2 build overview only counts "Rare Wand", "Magic Body Armour" etc.,
+not base types; bases are only in each character's data, served from `poe.ninja/api/protected/...` endpoints
+(search `/api/protected/poe2/builds/<version>/search?overview=<league>`, character
+`/api/protected/characters/poe2/builds/<version>/character?account=&name=&overview=`; league "Conquerors of Wraeclast",
+overview `conquerors-of-wraeclast`). Scripted access to those was refused by the permission check; the user has to allow it.
+Until `filter-poe2/maps-usage.json` exists (format in build-maps.js `popular()`), the 2% rule is off and caster weapons /
+quivers use NeverSink's top rare base tier (`$type->rr $tier->t1_top`) for their class as a stand-in.
+
 ## Files
 
 | Path | What |
@@ -69,7 +101,9 @@ Ties for 2nd place are all highlighted (e.g. several endgame robes with the same
 | `tools/poe2-filter/fetch-bases.js` | poe2db class pages (Daggers, Quarterstaves, Body_Armours, Helmets, Gloves, Boots, Bucklers, Foci; `Shields` dropped 2026-12-12: since 1.0 it is only an index page) + detail pages (DropLevel, Tags) + trade data |
 | `tools/poe2-filter/fetch-neversink.js` | picks the newest NeverSink PoE2 filter |
 | `tools/poe2-filter/build.js` | applies strictness (`tools/neversink-strictness.js`, FilterBlade's own tag logic), inserts the `[[SSS]]` block just before NeverSink's `[[0600]]` hiding rules, writes + installs |
-| `tools/poe2-filter/daily.js` | pull -> fetch-ggg-posts -> fetch-gamedata -> fetch-bases -> fetch-neversink -> build -> commit `filter-poe2/` -> push; log `user/poe2-filter-update.log` |
+| `filter-poe2/maps-config.json`, `SSS-PoE2-Maps.filter`, `maps-bases.md` | the maps filter: rules, output, which bases show and why (see the section above) |
+| `tools/poe2-filter/build-maps.js` | builds the maps filter; reuses `prepare` / `finish` / `ladder` exported by build.js |
+| `tools/poe2-filter/daily.js` | pull -> fetch-ggg-posts -> fetch-gamedata -> fetch-bases -> fetch-neversink -> build -> build-maps -> commit `filter-poe2/` -> push; log `user/poe2-filter-update.log` |
 | `tools/poe2-filter/schedule.ps1`, `Schedule PoE2 Filter Update.cmd` | Windows scheduled task "ExileGuide daily PoE2 filter update" (09:15) |
 | `PoE2 Filter Update.cmd` | run the daily update now (`-NoPush` on a PC that is not the publisher) |
 

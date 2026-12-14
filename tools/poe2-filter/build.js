@@ -27,7 +27,7 @@ const MARK = 'SSS';
 const MAX_AREA = 100;
 
 const avg = (r) => (r ? (r[0] + r[1]) / 2 : 0);
-function metricFn(name, pool) {
+function metricFn(name, pool, g = {}) {
   if (name === 'physDps') return (b) => +(avg(b.phys) * (b.aps || 0)).toFixed(1);
   if (name === 'es') return (b) => b.es || 0;
   if (name === 'evasion') return (b) => b.evasion || 0;
@@ -37,10 +37,18 @@ function metricFn(name, pool) {
     const mev = Math.max(...pool.map((b) => b.evasion || 0)) || 1, mes = Math.max(...pool.map((b) => b.es || 0)) || 1;
     return (b) => ((b.evasion && b.es) ? +((b.evasion / mev + b.es / mes) / 2 * 100).toFixed(1) : 0);
   }
+  if (name === 'defence') {
+    // g.stats (armour / evasion / es): one stat = its value; hybrids = each stat relative to the best of its kind
+    // in this group, averaged (maps filter: every armour defence type)
+    const st = g.stats || [];
+    const max = Object.fromEntries(st.map((k) => [k, Math.max(...pool.map((b) => b[k] || 0)) || 1]));
+    return (b) => (st.length && st.every((k) => b[k] > 0)
+      ? (st.length === 1 ? b[st[0]] : +(st.reduce((a, k) => a + b[k] / max[k], 0) / st.length * 100).toFixed(1)) : 0);
+  }
   throw new Error(`unknown metric ${name}`);
 }
-const metricText = (g, b) => (g.metric === 'physDps' ? `${(avg(b.phys) * b.aps).toFixed(1)} pDPS` : g.metric === 'es' ? `${b.es} ES`
-  : g.metric === 'evasionEs' ? `${b.evasion} EV / ${b.es} ES` : `${b[g.metric]}`);
+const metricText = (g, b) => (g.metric === 'defence' ? g.stats.map((k) => `${b[k]} ${{ armour: 'AR', evasion: 'EV', es: 'ES' }[k]}`).join(' / ') : (g.metric === 'physDps' ? `${(avg(b.phys) * b.aps).toFixed(1)} pDPS` : g.metric === 'es' ? `${b.es} ES`
+  : g.metric === 'evasionEs' ? `${b.evasion} EV / ${b.es} ES` : `${b[g.metric]}`));
 
 // [{from, to, bases: [base]}] for one group
 function ladder(g, bases) {
@@ -48,7 +56,7 @@ function ladder(g, bases) {
   const pool = bases.filter((b) => !b.provisional && inGroup(b));
   // new in GGG's patch post but no stats on poe2db yet: highlighted at every item level until they can be ranked
   const provisional = bases.filter((b) => b.provisional && inGroup(b));
-  const score = metricFn(g.metric, pool);
+  const score = metricFn(g.metric, pool, g);
   const bands = [];
   for (let L = 1; L <= MAX_AREA; L++) {
     const ok = pool.filter((b) => (b.detail.dropLevel || b.reqLevel) <= L && b.reqLevel <= L && score(b) > 0)
@@ -132,10 +140,9 @@ function renderReport(cfg, ns, results, gamePatch) {
   return lines.join('\n');
 }
 
-function main() {
-  const install = !process.argv.includes('--no-install');
-  const cfg = readJson(P.config);
-  if (!cfg) throw new Error(`missing ${P.config}`);
+// Shared by build.js and build-maps.js: config checks, bases, and NeverSink's filter at cfg.strictness with GGG's
+// patch fixes and the untiered-unique rule. Returns lines (no header yet) and what the caller needs to add its block.
+function prepare(cfg) {
   if (!(cfg.strictness in LEVELS)) throw new Error(`strictness "${cfg.strictness}" is not one of ${Object.keys(LEVELS).join(', ')}`);
   const data = readJson(P.bases);
   if (!data) throw new Error('missing filter-poe2/bases.json: run tools/poe2-filter/fetch-bases.js');
@@ -147,31 +154,16 @@ function main() {
   const ggg = loadGgg();
   const eligible = eligibleBases(data.bases, ggg);
   const game = loadGameData();
-  const gamePatch = game.patch;
-  const results = cfg.groups.map((g) => ({ g, ...ladder(g, eligible) }));
-  for (const r of results) {
-    if (!r.bands.length) throw new Error(`group ${r.g.id}: no verified bases (class "${r.g.class}"${r.g.tag ? `, tag ${r.g.tag}` : ''})`);
-    // every name we write must be a verified base of that class (an unknown BaseType stops the game loading the filter)
-    for (const b of [...r.bands.flatMap((x) => x.bases), ...r.provisional]) {
-      if (!b.verified || b.class !== r.g.class || ggg.removed.has(b.name)) throw new Error(`unverified base ${b.name}`);
-    }
-  }
 
   // GGG's patch data first: NeverSink's filter may still name removed items or split classes
   const strict = applyStrictness(soft, cfg.strictness);
   // then the game's own item list: names neither GGG's post nor NeverSink has caught up with yet
   const unknown = game.names ? [...unknownNames(strict, game.names)].filter((n) => !ggg.renamed[n] && !ggg.removed.has(n)) : [];
-  if (unknown.length) console.log(`Not in the game data ${gamePatch}, taken out of NeverSink's part: ${unknown.join(', ')}`);
+  if (unknown.length) console.log(`Not in the game data ${game.patch}, taken out of NeverSink's part: ${unknown.join(', ')}`);
   const clean = sanitizeNeverSink(strict, { ...ggg, removed: new Set([...ggg.removed, ...unknown]) });
   const fx = clean.stats;
   console.log(`GGG patch fixes on NeverSink (${ggg.sources.join(', ') || 'none'}): ${fx.removedNames} removed names taken out, ${fx.renamedNames} renamed, ${fx.splitClasses} split classes expanded, ${fx.rulesOff} emptied rules switched off`);
   const lines = clean.text.split(/\r?\n/);
-  let at = lines.findIndex((l, i) => /^# \[\[0600\]\]/.test(l) && i > 0 && /^#=+$/.test(lines[i - 1]));
-  if (at > 0) at -= 1;
-  else {
-    at = lines.findIndex((l) => /^#?(Show|Hide|Minimal)\b/.test(l));
-    console.log('WARNING: NeverSink [[0600]] section not found, highlights go above his first rule');
-  }
   // unique gear on a base NeverSink's unique tier lists don't know yet (new bases of a patch) would land on his pink
   // "unknown item" safety rule: give it his tier 3 unique look instead, just above that rule
   const uq = cfg.untieredUniques;
@@ -183,12 +175,23 @@ function main() {
     else lines.splice(pink, 0, `Show # ${MARK}-UNTIERED-UNIQUE (unique gear on a base NeverSink's unique tiers don't list yet)`,
       '\tRarity Unique', `\t${cls.trim()}`, ...uq.style.map((l) => `\t${l}`), '');
   }
-  lines.splice(at, 0, ...renderBlock(cfg, results));
+  return { data, ns, ggg, eligible, game, fx, soft, lines };
+}
+
+// index of the line where a block goes in front of NeverSink's section [[id]] (its "#====" line above the title)
+function sectionStart(lines, id) {
+  const at = lines.findIndex((l, i) => new RegExp(`^# \\[\\[${id}\\]\\]`).test(l) && i > 0 && /^#=+$/.test(lines[i - 1]));
+  return at > 0 ? at - 1 : -1;
+}
+
+// header, the "nothing unknown in a live rule" checks, write (kept when only the build time changed) and install
+function finish(cfg, prep, lines, headLines, report, install) {
+  const { ns, ggg, game, fx } = prep;
   const stamp = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
   const top = [
     '#===============================================================================================================',
     `# ${cfg.outputName.replace(/\.filter$/, '')}: NeverSink's PoE2 filter ${ns.version} (${ns.source || 'cached'}) at ${cfg.strictness}`,
-    `# + [[${MARK}]] top dagger / armour base highlights. Built ${stamp}. Bases from poe2db (${(data.fetched || '').slice(0, 10)})${gamePatch ? `, stats from GGG's game data ${gamePatch}` : ''}.`,
+    ...headLines.map((l) => l.replace('%BUILT%', `Built ${stamp}.`)),
     '# Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.',
   ];
   if (fx.removedNames + fx.renamedNames + fx.splitClasses) top.push(`# GGG patch fixes on NeverSink's part (filter-poe2/ggg): ${fx.removedNames} removed item names taken out, ${fx.renamedNames} renamed, ${fx.splitClasses} "Shields"-style split classes expanded, ${fx.rulesOff} emptied rules off.`);
@@ -203,7 +206,7 @@ function main() {
   }
   if (game.names) {
     const bad = unknownNames(live.join('\n'), game.names);
-    if (bad.size) throw new Error(`not in the game data ${gamePatch}, still in a live rule: ${[...bad].join(', ')}`);
+    if (bad.size) throw new Error(`not in the game data ${game.patch}, still in a live rule: ${[...bad].join(', ')}`);
   }
   const out = path.join(P.dir, cfg.outputName);
   // same filter apart from the build time: keep the old file (no daily commit when nothing changed)
@@ -211,8 +214,40 @@ function main() {
   const old = fs.existsSync(out) ? fs.readFileSync(out, 'utf8') : null;
   const changed = !old || noStamp(old) !== noStamp(text);
   if (changed) fs.writeFileSync(out, text); else text = old;
-  fs.writeFileSync(P.highlights, renderReport(cfg, ns, results, gamePatch) + '\n');
+  fs.writeFileSync(report.file, report.text + '\n');
   if (!changed) console.log('filter unchanged since the last build');
+  if (install) {
+    const dir = poe2Folder();
+    if (!dir) console.log('Path of Exile 2 folder not found (Documents\\My Games\\Path of Exile 2): not installed');
+    else { fs.writeFileSync(path.join(dir, cfg.outputName), text); console.log(`installed: ${path.join(dir, cfg.outputName)}`); }
+  }
+  return { out, text };
+}
+
+function main() {
+  const install = !process.argv.includes('--no-install');
+  const cfg = readJson(P.config);
+  if (!cfg) throw new Error(`missing ${P.config}`);
+  const prep = prepare(cfg);
+  const { data, ns, ggg, eligible, game, lines } = prep;
+  const gamePatch = game.patch;
+  const results = cfg.groups.map((g) => ({ g, ...ladder(g, eligible) }));
+  for (const r of results) {
+    if (!r.bands.length) throw new Error(`group ${r.g.id}: no verified bases (class "${r.g.class}"${r.g.tag ? `, tag ${r.g.tag}` : ''})`);
+    // every name we write must be a verified base of that class (an unknown BaseType stops the game loading the filter)
+    for (const b of [...r.bands.flatMap((x) => x.bases), ...r.provisional]) {
+      if (!b.verified || b.class !== r.g.class || ggg.removed.has(b.name)) throw new Error(`unverified base ${b.name}`);
+    }
+  }
+  let at = sectionStart(lines, '0600');
+  if (at < 0) {
+    at = lines.findIndex((l) => /^#?(Show|Hide|Minimal)\b/.test(l));
+    console.log('WARNING: NeverSink [[0600]] section not found, highlights go above his first rule');
+  }
+  lines.splice(at, 0, ...renderBlock(cfg, results));
+  const { out, text } = finish(cfg, prep, lines, [
+    `# + [[${MARK}]] top dagger / armour base highlights. %BUILT% Bases from poe2db (${(data.fetched || '').slice(0, 10)})${gamePatch ? `, stats from GGG's game data ${gamePatch}` : ''}.`,
+  ], { file: P.highlights, text: renderReport(cfg, ns, results, gamePatch) }, install);
 
   const rules = (text.match(/^Show # SSS /gm) || []).length;
   console.log(`built ${path.relative(P.root, out)}: NeverSink ${ns.version} at ${cfg.strictness}, ${rules} highlight rules`);
@@ -220,11 +255,10 @@ function main() {
     const end = r.bands[r.bands.length - 1];
     console.log(`  ${r.g.id.padEnd(18)} ${r.bands.length} bands, endgame: ${end.bases.map((b) => b.name).join(', ')}${r.provisional.length ? `; new, unranked: ${r.provisional.map((b) => b.name).join(', ')}` : ''}`);
   }
-  if (install) {
-    const dir = poe2Folder();
-    if (!dir) console.log('Path of Exile 2 folder not found (Documents\\My Games\\Path of Exile 2): not installed');
-    else { fs.writeFileSync(path.join(dir, cfg.outputName), text); console.log(`installed: ${path.join(dir, cfg.outputName)}`); }
-  }
 }
 
-try { main(); } catch (e) { console.error(`build FAILED: ${e.message}`); process.exit(1); }
+module.exports = { MARK, avg, metricFn, metricText, ladder, prepare, sectionStart, finish };
+
+if (require.main === module) {
+  try { main(); } catch (e) { console.error(`build FAILED: ${e.message}`); process.exit(1); }
+}

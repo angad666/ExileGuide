@@ -21,8 +21,10 @@ const { P, readJson } = require('./common');
 const OUT = path.join(P.dir, 'gamedata.json');
 const NAMES = path.join(P.dir, 'gamedata-names.txt'); // every item name in the game: the build drops any BaseType not in it
 const CACHE = path.join(P.root, 'user', 'poe2-gamedata');
-const CLASSES = ['Daggers', 'Quarterstaves', 'Body Armours', 'Helmets', 'Gloves', 'Boots', 'Bucklers', 'Foci',
-  'Tower Shields', 'Crest Shields', 'Targes'];
+// every weapon and armour class: any class with a WeaponTypes or ArmourTypes row (minus Fishing Rods), plus these (no such rows: quivers, caster weapons)
+// (2026-12-14: all classes, for the maps filter SSS-PoE2-Maps; was the 11 classes of the main filter's groups)
+const EXTRA_CLASSES = ['Quivers', 'Wands', 'Staves', 'Sceptres'];
+let CLASSES = [];
 
 // Leading columns of each table we read (PoE2 layout, poe-tool-dev/dat-schema). WeaponTypes and ArmourTypes
 // are listed in full: their row length must match exactly, or the layout changed and we refuse to guess.
@@ -46,7 +48,7 @@ function patchVersion() {
     s.on('data', (d) => {
       s.destroy();
       // reply: length-prefixed UTF-16LE URLs at an odd offset; dropping the NULs leaves the ASCII text
-      const m = /https?:\/\/[\x21-\x7e]*?\/(\d+(?:\.\d+){3})\//.exec(d.toString('latin1').replace(/\0/g, ''));
+      const m = /https?:\/\/[\x21-\x7e]*?\/(\d+(?:\.\d+){3,})\//.exec(d.toString('latin1').replace(/\0/g, ''));
       m ? resolve(m[1]) : reject(new Error('patch server: no version in reply'));
     });
     s.on('error', (e) => reject(new Error('patch server: ' + e.message + ' (down during a patch?)')));
@@ -118,6 +120,8 @@ async function main() {
 
   const weapon = new Map(t.WeaponTypes.map((w) => [w.BaseItemType, w]));
   const armour = new Map(t.ArmourTypes.map((a) => [a.BaseItemType, a]));
+  const clsOf = (i) => t.ItemClasses[t.BaseItemTypes[i].ItemClass] && t.ItemClasses[t.BaseItemTypes[i].ItemClass].Name;
+  CLASSES = [...new Set([...[...weapon.keys(), ...armour.keys()].map(clsOf).filter((c) => c && c !== 'Fishing Rods'), ...EXTRA_CLASSES])].sort();
   const bases = [];
   t.BaseItemTypes.forEach((b, i) => {
     if (!/^Metadata\/Items\//i.test(b.Id || '')) throw new Error(`BaseItemTypes row ${i}: Id "${b.Id}" - the table layout changed`);
