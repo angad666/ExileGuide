@@ -55,7 +55,7 @@ Ties for 2nd place are all highlighted (e.g. several endgame robes with the same
 ## Vendor-gold pickups (maps filter only, 2026-12-15)
 
 The user asked to optimise gold per inventory slot, and wants gold-only items to look different from everything else.
-`filter-poe2/gold.json` lists Class + Rarity pairs (Rare Amulets, Rings, Jewels, Belts, Daggers; Magic Amulets, Jewels);
+`filter-poe2/gold.json` lists Class + Rarity pairs (Rare Amulets, Rings, Jewels, Belts, Daggers, Wands; Magic Amulets, Jewels);
 `tools/poe2-filter/gold.js` (run when the filter's config has `vendorGold: true`: only maps-config.json; SSS-PoE2 is the levelling filter and gets none) puts a `Show # SSS-GOLD ...` rule with the gold look
 (amber border, dark brown background, yellow hexagon, no sound) in front of every final Hide rule that would catch them,
 with that rule's conditions narrowed to the gold classes. So only items the filter would hide get the gold look; items it
@@ -64,7 +64,7 @@ Research (GGG's game data 1.0.0.4.2, `Data/Balance/GoldBaseTypePrices` + `GoldMo
 layouts; 1.0 has no item-level or tag multiplier tables): a price per base + a value per mod (top tiers 2000-5000), rares
 4-6 mods, so a rare is worth about 6-10k on the vendor's scale in every class and size decides gold per slot. Per slot at
 item level 80: rare amulet 8.4k, jewel 6.6k, ring 5.5k, magic amulet 3.8k, rare belt 3.0k, rare dagger 2.7k, 2x2 armour
-1.8k, body armour 1.5k, 2x3 one-hand weapons 1.3k, 2H 1.0k. Targets = >= 2.5k per slot. The user's guess "3-slot one-hand
+1.8k, body armour 1.5k, 2x3 one-hand weapons 1.3k, 2H 1.0k. Targets = >= 2.5k per slot, plus rare wands (2.1k, user 2026-12-15). The user's guess "3-slot one-hand
 weapons" holds only for daggers (and wands, which have no base price): other one-hand weapons are 2x3 in PoE2.
 
 ## Second filter: SSS-PoE2-Maps (for maps)
