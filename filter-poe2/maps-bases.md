@@ -2,7 +2,7 @@
 
 `SSS-PoE2-Maps.filter`, built by `tools/poe2-filter/build-maps.js`: NeverSink 1.0.0b.2026.349.1 (poe2-profile LnlDQocB) at STRICT, except weapon and armour bases.
 Every other Normal / Magic / Rare weapon or armour is hidden unless it is unidentified with tier 4+. Jewellery follows NeverSink.
-Stats: GGG's game data 1.0.0.4.2. Special look: Body Armours dex_armour, Helmets dex_int_armour, Gloves dex_int_armour, Boots dex_int_armour.
+Stats: GGG's game data 1.0.0.4.2. Special look: Body Armours dex_armour, Body Armours dex_int_armour, Helmets dex_int_armour, Gloves dex_int_armour, Boots dex_int_armour.
 
 ## Popular bases (poe.ninja)
 
@@ -43,7 +43,7 @@ Top base an item of that level can be (base drop level <= item level), ties incl
 | 67-69 | Swiftstalker Coat (L65, 451 EV), Belted Coat (L67, 451 EV) |
 | 70+ | Slipstrike Vest (L70, 519 EV) |
 
-### Body Armours: dex/int (evasion + es)
+### Body Armours: dex/int (evasion + es) (special look)
 
 | Item level | Best |
 |---|---|

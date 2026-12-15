@@ -8,9 +8,10 @@
   "martialClasses": ["Bows", "Crossbows", "Daggers", "Claws", "Flails", "One Hand Axes", "One Hand Maces", "One Hand Swords", "Quarterstaves", "Spears", "Talismans", "Traps", "Two Hand Axes", "Two Hand Maces", "Two Hand Swords"],
   "casterClasses": ["Wands", "Staves", "Sceptres"],
   "usageOnlyClasses": ["Quivers"],
-  "_special": "the user's own build: pure Evasion body armours and Evasion/ES hybrid helmets, gloves and boots get the loud style. No weapon is special.",
+  "_special": "the user's own build: pure Evasion body armours and Evasion/ES hybrid body armours, helmets, gloves and boots get the loud style (hybrid body armours added 2026-12-15). No weapon is special.",
   "special": [
     { "class": "Body Armours", "tag": "dex_armour" },
+    { "class": "Body Armours", "tag": "dex_int_armour" },
     { "class": "Helmets", "tag": "dex_int_armour" },
     { "class": "Gloves", "tag": "dex_int_armour" },
     { "class": "Boots", "tag": "dex_int_armour" }

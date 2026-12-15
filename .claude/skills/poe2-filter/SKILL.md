@@ -67,7 +67,7 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
      weapons by **physical DPS**; caster weapons (wands, staves, sceptres) by **poe.ninja: bases >= 10% of that class's users use**;
    - or it is **worn by >= 2% of characters on poe.ninja** (an important implicit can make a lower base popular).
 3. **Special look** (the main filter's loud cyan armour style): **pure Evasion body armours** and **Evasion/ES hybrid**
-   helmets, gloves, boots. No weapon is special. Every other shown base: a quiet look without sound.
+   body armours (added 2026-12-15), helmets, gloves, boots. No weapon is special. Every other shown base: a quiet look without sound.
 4. **Every other Normal / Magic / Rare weapon or armour is hidden**, unless **unidentified with UnidentifiedItemTier >= 4**
    (higher = better, 5 is the top). Those go on to NeverSink's [[0800]] unidentified-tier rules; what he does not style
    there gets the `unid` look from a rule in front of his [[0900]] (before his later hide layers).

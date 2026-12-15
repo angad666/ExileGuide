@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.0b.2026.349.1 (poe2-profile LnlDQocB) at STRICT
-# + [[SSS-MAPS]] best weapon / armour bases of every class, the rest hidden unless unidentified tier 4+. Built 2026-12-15T04:10:06Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class, the rest hidden unless unidentified tier 4+. Built 2026-12-15T04:38:55Z.
 #   Bases from poe2db (2026-12-15), stats from GGG's game data 1.0.0.4.2; usage: none yet.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
 # GGG patch fixes on NeverSink's part (filter-poe2/ggg): 2 removed item names taken out, 0 renamed, 0 "Shields"-style split classes expanded, 0 emptied rules off.
@@ -1415,546 +1415,674 @@ Show # SSS-MAPS Body Armours|dex_armour IL70+ BEST SPECIAL Rare
 	MinimapIcon 0 Cyan Diamond
 
 # Body Armours: dex/int (evasion + es)
-Show # SSS-MAPS Body Armours|dex_int_armour IL1-10 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL1-10 BEST SPECIAL Normal
 	ItemLevel >= 1
 	ItemLevel <= 10
 	Class == "Body Armours"
 	BaseType == "Hermit Garb"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL1-10 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL1-10 BEST SPECIAL Magic
 	ItemLevel >= 1
 	ItemLevel <= 10
 	Class == "Body Armours"
 	BaseType == "Hermit Garb"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL1-10 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL1-10 BEST SPECIAL Rare
 	ItemLevel >= 1
 	ItemLevel <= 10
 	Class == "Body Armours"
 	BaseType == "Hermit Garb"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL11-15 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL11-15 BEST SPECIAL Normal
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Body Armours"
 	BaseType == "Waxed Jacket"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL11-15 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL11-15 BEST SPECIAL Magic
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Body Armours"
 	BaseType == "Waxed Jacket"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL11-15 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL11-15 BEST SPECIAL Rare
 	ItemLevel >= 11
 	ItemLevel <= 15
 	Class == "Body Armours"
 	BaseType == "Waxed Jacket"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL16-27 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL16-27 BEST SPECIAL Normal
 	ItemLevel >= 16
 	ItemLevel <= 27
 	Class == "Body Armours"
 	BaseType == "Marabout Garb"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL16-27 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL16-27 BEST SPECIAL Magic
 	ItemLevel >= 16
 	ItemLevel <= 27
 	Class == "Body Armours"
 	BaseType == "Marabout Garb"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL16-27 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL16-27 BEST SPECIAL Rare
 	ItemLevel >= 16
 	ItemLevel <= 27
 	Class == "Body Armours"
 	BaseType == "Marabout Garb"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL28-32 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL28-32 BEST SPECIAL Normal
 	ItemLevel >= 28
 	ItemLevel <= 32
 	Class == "Body Armours"
 	BaseType == "Wayfarer Jacket"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL28-32 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL28-32 BEST SPECIAL Magic
 	ItemLevel >= 28
 	ItemLevel <= 32
 	Class == "Body Armours"
 	BaseType == "Wayfarer Jacket"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL28-32 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL28-32 BEST SPECIAL Rare
 	ItemLevel >= 28
 	ItemLevel <= 32
 	Class == "Body Armours"
 	BaseType == "Wayfarer Jacket"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL33-38 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL33-38 BEST SPECIAL Normal
 	ItemLevel >= 33
 	ItemLevel <= 38
 	Class == "Body Armours"
 	BaseType == "Anchorite Garb"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL33-38 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL33-38 BEST SPECIAL Magic
 	ItemLevel >= 33
 	ItemLevel <= 38
 	Class == "Body Armours"
 	BaseType == "Anchorite Garb"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL33-38 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL33-38 BEST SPECIAL Rare
 	ItemLevel >= 33
 	ItemLevel <= 38
 	Class == "Body Armours"
 	BaseType == "Anchorite Garb"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL39-44 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL39-44 BEST SPECIAL Normal
 	ItemLevel >= 39
 	ItemLevel <= 44
 	Class == "Body Armours"
 	BaseType == "Scalper's Jacket"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL39-44 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL39-44 BEST SPECIAL Magic
 	ItemLevel >= 39
 	ItemLevel <= 44
 	Class == "Body Armours"
 	BaseType == "Scalper's Jacket"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL39-44 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL39-44 BEST SPECIAL Rare
 	ItemLevel >= 39
 	ItemLevel <= 44
 	Class == "Body Armours"
 	BaseType == "Scalper's Jacket"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL45-47 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL45-47 BEST SPECIAL Normal
 	ItemLevel >= 45
 	ItemLevel <= 47
 	Class == "Body Armours"
 	BaseType == "Scoundrel Jacket"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL45-47 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL45-47 BEST SPECIAL Magic
 	ItemLevel >= 45
 	ItemLevel <= 47
 	Class == "Body Armours"
 	BaseType == "Scoundrel Jacket"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL45-47 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL45-47 BEST SPECIAL Rare
 	ItemLevel >= 45
 	ItemLevel <= 47
 	Class == "Body Armours"
 	BaseType == "Scoundrel Jacket"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL48-50 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL48-50 BEST SPECIAL Normal
 	ItemLevel >= 48
 	ItemLevel <= 50
 	Class == "Body Armours"
 	BaseType == "Oiled Jacket"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL48-50 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL48-50 BEST SPECIAL Magic
 	ItemLevel >= 48
 	ItemLevel <= 50
 	Class == "Body Armours"
 	BaseType == "Oiled Jacket"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL48-50 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL48-50 BEST SPECIAL Rare
 	ItemLevel >= 48
 	ItemLevel <= 50
 	Class == "Body Armours"
 	BaseType == "Oiled Jacket"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL51-53 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL51-53 BEST SPECIAL Normal
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Body Armours"
 	BaseType == "Evangelist Garb"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL51-53 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL51-53 BEST SPECIAL Magic
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Body Armours"
 	BaseType == "Evangelist Garb"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL51-53 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL51-53 BEST SPECIAL Rare
 	ItemLevel >= 51
 	ItemLevel <= 53
 	Class == "Body Armours"
 	BaseType == "Evangelist Garb"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL54-57 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL54-57 BEST SPECIAL Normal
 	ItemLevel >= 54
 	ItemLevel <= 57
 	Class == "Body Armours"
 	BaseType == "Clandestine Jacket"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL54-57 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL54-57 BEST SPECIAL Magic
 	ItemLevel >= 54
 	ItemLevel <= 57
 	Class == "Body Armours"
 	BaseType == "Clandestine Jacket"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL54-57 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL54-57 BEST SPECIAL Rare
 	ItemLevel >= 54
 	ItemLevel <= 57
 	Class == "Body Armours"
 	BaseType == "Clandestine Jacket"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL58-60 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL58-60 BEST SPECIAL Normal
 	ItemLevel >= 58
 	ItemLevel <= 60
 	Class == "Body Armours"
 	BaseType == "Monastic Garb"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL58-60 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL58-60 BEST SPECIAL Magic
 	ItemLevel >= 58
 	ItemLevel <= 60
 	Class == "Body Armours"
 	BaseType == "Monastic Garb"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL58-60 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL58-60 BEST SPECIAL Rare
 	ItemLevel >= 58
 	ItemLevel <= 60
 	Class == "Body Armours"
 	BaseType == "Monastic Garb"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL61-64 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL61-64 BEST SPECIAL Normal
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Body Armours"
 	BaseType == "Reckoner Jacket"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL61-64 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL61-64 BEST SPECIAL Magic
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Body Armours"
 	BaseType == "Reckoner Jacket"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL61-64 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL61-64 BEST SPECIAL Rare
 	ItemLevel >= 61
 	ItemLevel <= 64
 	Class == "Body Armours"
 	BaseType == "Reckoner Jacket"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL65-66 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL65-66 BEST SPECIAL Normal
 	ItemLevel >= 65
 	ItemLevel <= 66
 	Class == "Body Armours"
 	BaseType == "Sleek Jacket"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL65-66 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL65-66 BEST SPECIAL Magic
 	ItemLevel >= 65
 	ItemLevel <= 66
 	Class == "Body Armours"
 	BaseType == "Sleek Jacket"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL65-66 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL65-66 BEST SPECIAL Rare
 	ItemLevel >= 65
 	ItemLevel <= 66
 	Class == "Body Armours"
 	BaseType == "Sleek Jacket"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL67-69 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL67-69 BEST SPECIAL Normal
 	ItemLevel >= 67
 	ItemLevel <= 69
 	Class == "Body Armours"
 	BaseType == "Sleek Jacket" "Umbral Garb"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL67-69 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL67-69 BEST SPECIAL Magic
 	ItemLevel >= 67
 	ItemLevel <= 69
 	Class == "Body Armours"
 	BaseType == "Sleek Jacket" "Umbral Garb"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL67-69 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL67-69 BEST SPECIAL Rare
 	ItemLevel >= 67
 	ItemLevel <= 69
 	Class == "Body Armours"
 	BaseType == "Sleek Jacket" "Umbral Garb"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL70-72 BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL70-72 BEST SPECIAL Normal
 	ItemLevel >= 70
 	ItemLevel <= 72
 	Class == "Body Armours"
 	BaseType == "Primal Markings"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL70-72 BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL70-72 BEST SPECIAL Magic
 	ItemLevel >= 70
 	ItemLevel <= 72
 	Class == "Body Armours"
 	BaseType == "Primal Markings"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL70-72 BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL70-72 BEST SPECIAL Rare
 	ItemLevel >= 70
 	ItemLevel <= 72
 	Class == "Body Armours"
 	BaseType == "Primal Markings"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL73+ BEST Normal
+Show # SSS-MAPS Body Armours|dex_int_armour IL73+ BEST SPECIAL Normal
 	ItemLevel >= 73
 	Class == "Body Armours"
 	BaseType == "Assassin Garb"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL73+ BEST Magic
+Show # SSS-MAPS Body Armours|dex_int_armour IL73+ BEST SPECIAL Magic
 	ItemLevel >= 73
 	Class == "Body Armours"
 	BaseType == "Assassin Garb"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Body Armours|dex_int_armour IL73+ BEST Rare
+Show # SSS-MAPS Body Armours|dex_int_armour IL73+ BEST SPECIAL Rare
 	ItemLevel >= 73
 	Class == "Body Armours"
 	BaseType == "Assassin Garb"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
 # Body Armours: int (es)
 Show # SSS-MAPS Body Armours|int_armour IL1-4 BEST Normal
