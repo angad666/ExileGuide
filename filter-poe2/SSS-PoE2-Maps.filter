@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.0b.2026.349.1 (poe2-profile LnlDQocB) at STRICT
-# + [[SSS-MAPS]] best weapon / armour bases of every class, the rest hidden unless unidentified tier 4+. Built 2026-12-15T06:22:46Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class, the rest hidden unless unidentified tier 4+. Built 2026-12-15T06:56:53Z.
 #   Bases from poe2db (2026-12-15), stats from GGG's game data 1.0.0.4.2; usage: none yet.
 # + [[SSS-GOLD]] 6 vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -21331,7 +21331,7 @@ Hide # SSS-MAPS HIDE other Normal bases
 
 Show # SSS-GOLD Rare vendor-gold pickup (would be hidden by: SSS-MAPS HIDE other identified Magic/Rare bases)
 	Rarity Rare
-	Class == "Daggers" "Wands"
+	Class == "Daggers"
 	Identified True
 	SetFontSize 34
 	SetTextColor 255 255 119 255
@@ -21349,7 +21349,7 @@ Hide # SSS-MAPS HIDE other identified Magic/Rare bases
 
 Show # SSS-GOLD Rare vendor-gold pickup (would be hidden by: SSS-MAPS HIDE other Magic/Rare bases, unidentified tier below 4)
 	Rarity Rare
-	Class == "Daggers" "Wands"
+	Class == "Daggers"
 	UnidentifiedItemTier <= 3
 	SetFontSize 34
 	SetTextColor 255 255 119 255
@@ -23109,7 +23109,7 @@ Show # %D4 $type->rare->salvagable $tier->qualityarmorany !itemproperty_salvage2
 
 Show # SSS-GOLD Rare vendor-gold pickup (would be hidden by: $type->hidelayer $tier->raresendgame)
 	Rarity Rare
-	Class == "Amulets" "Rings" "Belts" "Daggers" "Wands"
+	Class == "Amulets" "Rings" "Belts" "Daggers"
 	AreaLevel >= 65
 	SetFontSize 34
 	SetTextColor 255 255 119 255
@@ -26335,7 +26335,7 @@ Show # %D5 $type->leveling->firstlevelsnormal $tier->any !gear_unstyled
 
 Show # SSS-GOLD Rare vendor-gold pickup (would be hidden by: $type->hidelayer $tier->final)
 	Rarity Rare
-	Class == "Amulets" "Rings" "Jewels" "Belts" "Daggers" "Wands"
+	Class == "Amulets" "Rings" "Jewels" "Belts" "Daggers"
 	SetFontSize 34
 	SetTextColor 255 255 119 255
 	SetBorderColor 230 170 0 255

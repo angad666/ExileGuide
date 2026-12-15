@@ -7,10 +7,10 @@
     "Rare Talismans/Traps 2x2": 2130, "Rare Spears 1x4": 1966, "Rare Helmets/Gloves/Boots 2x2": 1830, "Rare Body Armours 2x3": 1516,
     "Rare 1H Swords/Maces/Axes/Flails 2x3": 1300, "Rare 2H weapons 2x4": 1000
   },
-  "_targets": "everything at >= 2500 per slot (item level 80): the 1x1 jewellery and jewels, belts and daggers. Other one-hand weapons are 2x3 (6 slots) in PoE2, only daggers and wands are 1x3. Rare wands (2.1k: 1x3 but a base price of only 10) added 2026-12-15 at the user's request.",
+  "_targets": "everything at >= 2500 per slot (item level 80): the 1x1 jewellery and jewels, belts and daggers. Other one-hand weapons are 2x3 (6 slots) in PoE2, only daggers and wands are 1x3. Rare wands (2.1k: 1x3 but a base price of only 10) were tried 2026-12-15 and dropped the same day: the user found them not worth it in game.",
   "enabled": true,
   "targets": {
-    "Rare": ["Amulets", "Rings", "Jewels", "Belts", "Daggers", "Wands"],
+    "Rare": ["Amulets", "Rings", "Jewels", "Belts", "Daggers"],
     "Magic": ["Amulets", "Jewels"]
   },
   "_style": "its own look, unlike the base highlights (cyan / orange-purple) and NeverSink's: amber border on a dark brown background, rarity-coloured text, small yellow hexagon on the minimap, no sound, no beam.",

@@ -849,7 +849,7 @@ Top base an item of that level can be (base drop level <= item level), ties incl
 ## Vendor-gold pickups (filter-poe2/gold.json)
 
 Shown with the gold look (amber border, yellow hexagon, no sound) only where the filter would otherwise hide them:
-- Rare: Amulets, Rings, Jewels, Belts, Daggers, Wands
+- Rare: Amulets, Rings, Jewels, Belts, Daggers
 - Magic: Amulets, Jewels
 
 Why: GGG's game data prices items by base + mods, so a rare is worth about the same in every class and size decides gold per slot (numbers in gold.json).
