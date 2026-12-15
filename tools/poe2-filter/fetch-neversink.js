@@ -12,7 +12,8 @@
 //   github-head the repo's default branch (can be ahead of the release)
 //   poe2-profile his pathofexile2.com profile filters (NeverSink-0toosoft-PoE2 = SOFT), economy-updated by FilterBlade
 // (www.pathofexile.com profile pages are behind Cloudflare; pathofexile2.com's internal-api is not).
-// When releases tie, the economy-updated FilterBlade copy wins (same rules, fresher tiers). FilterBlade only serves
+// When releases tie, the newest economy build wins (FilterBlade's AutoEcoUpdate copy and his profile copy are both
+// re-tiered by FilterBlade, and either can be a few hours ahead); on an exact tie the FilterBlade economy copy wins. FilterBlade only serves
 // SOFT; the strictness is applied in build.js with tools/neversink-strictness.js (FilterBlade's own logic).
 // If nothing can be downloaded, the cached copy stays and the script exits 1.
 const fs = require('fs');
@@ -69,9 +70,9 @@ async function main() {
     console.log('NeverSink: no source reachable, keeping the cached filter');
     process.exit(1);
   }
-  // newest release first; on a tie the economy copy (rank 3), then its build timestamp
+  // newest release first; on a tie the newest economy build (timestamp), then the FilterBlade economy copy (rank 3)
   got.sort((a, b) => compareVersions(releaseOf(b.version).join('.'), releaseOf(a.version).join('.'))
-    || (b.rank - a.rank) || compareVersions(b.version, a.version));
+    || compareVersions(b.version, a.version) || (b.rank - a.rank));
   const best = got[0];
   const prev = readJson(P.neversinkMeta, {});
   const same = fs.existsSync(P.neversink) && fs.readFileSync(P.neversink, 'utf8') === best.text && prev.source === best.id;

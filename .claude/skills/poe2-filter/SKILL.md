@@ -31,7 +31,8 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
    This is the only change to NeverSink's part besides GGG's patch fixes.
 4. **Everything else copies NeverSink's most recent PoE2 filter** at the user's strictness: currently **SEMI-STRICT**
    (2026-12-13; was REGULAR from 2026-12-11). "Most recent" = newest release across FilterBlade (economy-updated and base folders), his GitHub
-   releases/head, and his pathofexile.com profile; tie -> FilterBlade's economy-updated copy.
+   releases/head, and his pathofexile.com profile; same release -> the newest economy build (FilterBlade folder or his
+   profile, 2026-12-15: the profile had today's 349.1 while FilterBlade still had 348.21); exact tie -> FilterBlade's economy copy.
 5. **Only bases verified in game**: listed on poe2db.tw as droppable (no `not_for_sale` etc.) AND present in GGG's
    official trade data (`pathofexile.com/api/trade2/data/items`) or official GGG patch notes. **GGG's "Item Filter
    Information" posts override both** (`filter-poe2/ggg/post-*.txt`, fetched automatically, see below): removed bases are out, renamed bases
