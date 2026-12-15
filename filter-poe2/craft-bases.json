@@ -11,6 +11,7 @@
   "itemLevel": { "top": 82, "good": 75 },
   "_goodMods": "affix names of the top physical damage prefixes; a Magic or identified Rare on these bases with one of them is worth crafting on",
   "goodMods": ["Merciless", "Tyrannical", "Flaring", "Dictator's", "Emperor's"],
+  "_rarities": "2026-12-16 (user): Normal, Magic and Rare craft bases are all highlighted by item level, rares whatever their mods (rares with a top phys prefix are loud from item level 75).",
   "_styles": "red border + dark crimson background + red star: unlike the orange/purple dagger ladder and the cyan armour look. top = loud with NeverSink's Chaos/Exalted-tier sound (2 300); good = quieter, no sound.",
   "styles": {
     "top": {
@@ -19,6 +20,7 @@
       "Normal": ["SetFontSize 45", "SetBorderColor 255 60 60 255", "SetBackgroundColor 90 0 25 230", "PlayAlertSound 2 300", "PlayEffect Red", "MinimapIcon 0 Red Star"]
     },
     "good": {
+      "Rare": ["SetFontSize 42", "SetBorderColor 220 55 55 255", "SetBackgroundColor 70 0 20 240", "PlayEffect Red Temp", "MinimapIcon 1 Red Circle"],
       "Magic": ["SetFontSize 40", "SetBorderColor 200 50 50 255", "SetBackgroundColor 60 0 18 220", "PlayEffect Red Temp", "MinimapIcon 1 Red Circle"],
       "Normal": ["SetFontSize 40", "SetBorderColor 200 50 50 255", "SetBackgroundColor 60 0 18 200", "PlayEffect Red Temp", "MinimapIcon 1 Red Circle"]
     }

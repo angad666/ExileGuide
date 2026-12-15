@@ -20,6 +20,8 @@
   "usage": { "file": "maps-usage.json", "minShare": 0.02, "casterShare": 0.10 },
   "_vendorGold": "vendor-gold pickups from filter-poe2/gold.json (2026-12-15). Only this filter: SSS-PoE2 is for levelling.",
   "vendorGold": true,
+  "_neverSinkT1Rares": "2026-12-16 (user): rares on NeverSink's tier 1 rare bases ($type->rr $tier->t1_top / t1_other, item level 65+) are shown with his own rule and look, copied into [[SSS-MAPS]] in front of the hide rules. His T2 and lower stay hidden like other non-best bases.",
+  "neverSinkT1Rares": true,
   "minUnidTier": 4,
   "untieredUniques": {
     "enabled": true,

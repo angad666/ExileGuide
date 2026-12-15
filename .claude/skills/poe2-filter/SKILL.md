@@ -75,8 +75,10 @@ styles) -> `tools/poe2-filter/craft.js` -> a `[[SSS-CRAFT]]` block put in front 
 both build.js and build-maps.js, so it wins over the ladders and the maps filter's hide rules. Never corrupted/mirrored.
 - Bases: **Storm Dagger** (top pDPS, Electrified Impale implicit), **Hexed Blade** (2nd pDPS, 17.5% crit), **Cinquedea**
   (Extracts an additional Impale). Winged Dagger (projectiles chain +1) is not in GGG's 1.0 dagger list: left out.
-- Normal/Magic at item level >= 82 (Merciless, the top % phys tier, needs 82): loud red star + sound 2 300.
-  Item level 75-81 (Flaring = top added phys, Tyrannical): quieter red circle, no sound.
+- Normal/Magic/Rare at item level >= 82 (Merciless, the top % phys tier, needs 82): loud red star + sound 2 300.
+  Item level 75-81 (Flaring = top added phys, Tyrannical): quieter red circle, no sound. Rares are highlighted
+  like normal and magic ones whatever their mods (user, 2026-12-16). The user keeps these 3 bases (2026-12-16) even
+  though NeverSink rates Crescent Dagger and Ritual Dagger T1 and Hexed Blade / Cinquedea lower.
 - Magic / identified Rare, item level >= 75, with `HasExplicitMod` Merciless / Tyrannical / Flaring / Dictator's / Emperor's: loud.
 - Mod tiers come from RePoE's export of GGG's game data (`repoe-fork.github.io/poe2/mods.json`, 1.0.0.4).
 
@@ -96,7 +98,11 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
    - or it is **worn by >= 2% of characters on poe.ninja** (an important implicit can make a lower base popular).
 3. **Special look** (the main filter's loud cyan armour style): **pure Evasion body armours** and **Evasion/ES hybrid**
    body armours (added 2026-12-15), helmets, gloves, boots. No weapon is special. Every other shown base: a quiet look without sound.
-4. **Every other Normal / Magic / Rare weapon or armour is hidden**, unless **unidentified with UnidentifiedItemTier >= 4**
+4. **NeverSink's tier 1 rare bases are shown** (2026-12-16, `neverSinkT1Rares` in maps-config.json): his
+   `$type->rr $tier->t1_top` (item level 82+) and `t1_other` (65-81) rules are copied, with his look, into [[SSS-MAPS]]
+   in front of the hide rules. Before this the maps filter hid his T1 rares on non-best bases (e.g. Akoyan Spear,
+   Crescent Dagger, Falconer's Jacket). His T2 and lower stay hidden like any other non-best base.
+5. **Every other Normal / Magic / Rare weapon or armour is hidden**, unless **unidentified with UnidentifiedItemTier >= 4**
    (higher = better, 5 is the top). Those go on to NeverSink's [[0800]] unidentified-tier rules; what he does not style
    there gets the `unid` look from a rule in front of his [[0900]] (before his later hide layers).
 

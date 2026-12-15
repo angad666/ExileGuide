@@ -1,7 +1,7 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.0b.2026.349.21 (poe2-profile LnlDQocB) at STRICT
 # + [[SSS-CRAFT]] crafting starter bases (filter-poe2/craft-bases.json): Storm Dagger, Hexed Blade, Cinquedea.
-# + [[SSS-MAPS]] best weapon / armour bases of every class, the rest hidden unless unidentified tier 4+. Built 2026-12-15T22:21:04Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class, the rest hidden unless unidentified tier 4+. Built 2026-12-15T22:39:25Z.
 #   Bases from poe2db (2026-12-15), stats from GGG's game data 1.0.0.4.3; usage: none yet.
 # + [[SSS-GOLD]] 6 vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -737,17 +737,17 @@ Show # SSS-CRAFT TOP-MOD IL75+ Magic
 	PlayEffect Red
 	MinimapIcon 0 Red Star
 
-Show # SSS-CRAFT BASE IL82+ Normal
+Show # SSS-CRAFT BASE IL82+ Rare
 	Mirrored False
 	Corrupted False
 	Class == "Daggers"
 	BaseType == "Storm Dagger" "Hexed Blade" "Cinquedea"
 	ItemLevel >= 82
-	Rarity Normal
-	SetTextColor 200 200 200 255
+	Rarity Rare
+	SetTextColor 255 255 119 255
 	SetFontSize 45
 	SetBorderColor 255 60 60 255
-	SetBackgroundColor 90 0 25 230
+	SetBackgroundColor 110 0 30 255
 	PlayAlertSound 2 300
 	PlayEffect Red
 	MinimapIcon 0 Red Star
@@ -767,18 +767,33 @@ Show # SSS-CRAFT BASE IL82+ Magic
 	PlayEffect Red
 	MinimapIcon 0 Red Star
 
-Show # SSS-CRAFT BASE IL75-81 Normal
+Show # SSS-CRAFT BASE IL82+ Normal
+	Mirrored False
+	Corrupted False
+	Class == "Daggers"
+	BaseType == "Storm Dagger" "Hexed Blade" "Cinquedea"
+	ItemLevel >= 82
+	Rarity Normal
+	SetTextColor 200 200 200 255
+	SetFontSize 45
+	SetBorderColor 255 60 60 255
+	SetBackgroundColor 90 0 25 230
+	PlayAlertSound 2 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # SSS-CRAFT BASE IL75-81 Rare
 	Mirrored False
 	Corrupted False
 	Class == "Daggers"
 	BaseType == "Storm Dagger" "Hexed Blade" "Cinquedea"
 	ItemLevel >= 75
 	ItemLevel <= 81
-	Rarity Normal
-	SetTextColor 200 200 200 255
-	SetFontSize 40
-	SetBorderColor 200 50 50 255
-	SetBackgroundColor 60 0 18 200
+	Rarity Rare
+	SetTextColor 255 255 119 255
+	SetFontSize 42
+	SetBorderColor 220 55 55 255
+	SetBackgroundColor 70 0 20 240
 	PlayEffect Red Temp
 	MinimapIcon 1 Red Circle
 
@@ -794,6 +809,21 @@ Show # SSS-CRAFT BASE IL75-81 Magic
 	SetFontSize 40
 	SetBorderColor 200 50 50 255
 	SetBackgroundColor 60 0 18 220
+	PlayEffect Red Temp
+	MinimapIcon 1 Red Circle
+
+Show # SSS-CRAFT BASE IL75-81 Normal
+	Mirrored False
+	Corrupted False
+	Class == "Daggers"
+	BaseType == "Storm Dagger" "Hexed Blade" "Cinquedea"
+	ItemLevel >= 75
+	ItemLevel <= 81
+	Rarity Normal
+	SetTextColor 200 200 200 255
+	SetFontSize 40
+	SetBorderColor 200 50 50 255
+	SetBackgroundColor 60 0 18 200
 	PlayEffect Red Temp
 	MinimapIcon 1 Red Circle
 
@@ -21420,6 +21450,22 @@ Show # SSS-MAPS Quivers NEVERSINK-TOP Rare
 	SetBorderColor 255 255 119 255
 	SetBackgroundColor 35 35 20 240
 	MinimapIcon 2 Yellow Circle
+
+# NeverSink's tier 1 rare bases (his rules and look)
+Show # SSS-MAPS NEVERSINK-T1 t1_top (his rare base tier 1 rule and look)
+	ItemLevel >= 82
+	Rarity Rare
+	BaseType == "Adherent Cuffs" "Akoyan Spear" "Alpha Talisman" "Ancestral Sword" "Ancestral Tiara" "Balanced Longsword" "Blacksteel Crest Shield" "Blacksteel Gauntlets" "Blacksteel Sabatons" "Bolting Quarterstaff" "Chiming Staff" "Conjurer Mantle" "Corsair Coat" "Crescent Dagger" "Cryptic Crown" "Cryptic Leggings" "Daggerfoot Shoes" "Dastard Armour" "Death Mail" "Desert Buckler" "Desolate Crossbow" "Drakeskin Boots" "Dueling Wand" "Falconer's Jacket" "Fanatic Greathammer" "Flying Spear" "Freebooter Cap" "Galvanic Wand" "Gemini Bow" "Gladiatorial Helm" "Golden Targe" "Grinning Mask" "Imperial Greathelm" "Imperial Sword" "Jade Talisman" "Maji Talisman" "Marauding Mace" "Massive Greathammer" "Massive Mitts" "Mechanised Trap" "Messer" "Obliterator Bow" "Omen Sceptre" "Paralysing Staff" "Polished Bracers" "Primed Quiver" "Rattling Sceptre" "Razor Quarterstaff" "Ritual Dagger" "Secured Wraps" "Sekhema Sandals" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Skullcrusher Quarterstaff" "Sleek Jacket" "Slipstrike Vest" "Soldier Cuirass" "Storm Dagger" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Trarthan Cannon" "Tyrant Blade" "Vile Robe" "Voltaic Trap" "Warlord Cuirass" "Warmonger Bow" "Withered Wand" "Wolfskin Mantle"
+	SetFontSize 40
+	SetBackgroundColor 20 20 0 255
+
+Show # SSS-MAPS NEVERSINK-T1 t1_other (his rare base tier 1 rule and look)
+	ItemLevel >= 65
+	ItemLevel <= 81
+	Rarity Rare
+	BaseType == "Adherent Cuffs" "Akoyan Spear" "Alpha Talisman" "Ancestral Sword" "Ancestral Tiara" "Balanced Longsword" "Blacksteel Crest Shield" "Blacksteel Gauntlets" "Blacksteel Sabatons" "Bolting Quarterstaff" "Chiming Staff" "Conjurer Mantle" "Corsair Coat" "Crescent Dagger" "Cryptic Crown" "Cryptic Leggings" "Daggerfoot Shoes" "Dastard Armour" "Death Mail" "Desert Buckler" "Desolate Crossbow" "Drakeskin Boots" "Dueling Wand" "Falconer's Jacket" "Fanatic Greathammer" "Flying Spear" "Freebooter Cap" "Galvanic Wand" "Gemini Bow" "Gladiatorial Helm" "Golden Targe" "Grinning Mask" "Imperial Greathelm" "Imperial Sword" "Jade Talisman" "Maji Talisman" "Marauding Mace" "Massive Greathammer" "Massive Mitts" "Mechanised Trap" "Messer" "Obliterator Bow" "Omen Sceptre" "Paralysing Staff" "Polished Bracers" "Primed Quiver" "Rattling Sceptre" "Razor Quarterstaff" "Ritual Dagger" "Secured Wraps" "Sekhema Sandals" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Skullcrusher Quarterstaff" "Sleek Jacket" "Slipstrike Vest" "Soldier Cuirass" "Storm Dagger" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Trarthan Cannon" "Tyrant Blade" "Vile Robe" "Voltaic Trap" "Warlord Cuirass" "Warmonger Bow" "Withered Wand" "Wolfskin Mantle"
+	SetFontSize 40
+	SetBackgroundColor 20 20 0 255
 
 # everything else
 Hide # SSS-MAPS HIDE other Normal bases

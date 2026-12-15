@@ -3,8 +3,9 @@
 // that goes in front of the base highlight block, so its look wins over the ladders and the maps filter's hide rules.
 //
 //   1. Magic / identified Rare on a craft base, item level >= good, with one of the top physical prefixes (goodMods): loud
-//   2. Normal / Magic craft base, item level >= top (every mod tier can roll): loud
-//   3. Normal / Magic craft base, item level good..top-1: quieter
+//   2. Normal / Magic / Rare craft base, item level >= top (every mod tier can roll): loud
+//   3. Normal / Magic / Rare craft base, item level good..top-1: quieter
+// (user, 2026-12-16: magic and rares are highlighted like normal ones, whatever their mods)
 // Never corrupted or mirrored (those cannot be crafted on).
 const path = require('path');
 const { P, readJson } = require('./common');
@@ -37,8 +38,9 @@ function craftBlock(eligible) {
   for (const r of ['Rare', 'Magic']) {
     lines.push(...rule(`TOP-MOD IL${good}+`, ['Identified True', `ItemLevel >= ${good}`, `HasExplicitMod >=1 ${q(c.goodMods)}`], r, c.styles.top[r]));
   }
-  for (const r of ['Normal', 'Magic']) lines.push(...rule(`BASE IL${top}+`, [`ItemLevel >= ${top}`], r, c.styles.top[r]));
-  for (const r of ['Normal', 'Magic']) lines.push(...rule(`BASE IL${good}-${top - 1}`, [`ItemLevel >= ${good}`, `ItemLevel <= ${top - 1}`], r, c.styles.good[r]));
+  const rarities = ['Rare', 'Magic', 'Normal'];
+  for (const r of rarities) lines.push(...rule(`BASE IL${top}+`, [`ItemLevel >= ${top}`], r, c.styles.top[r]));
+  for (const r of rarities) lines.push(...rule(`BASE IL${good}-${top - 1}`, [`ItemLevel >= ${good}`, `ItemLevel <= ${top - 1}`], r, c.styles.good[r]));
   return { lines, cfg: c };
 }
 
@@ -47,8 +49,8 @@ function report(c) {
   return [
     '', '## Crafting starter bases', '',
     `\`filter-poe2/craft-bases.json\`, ahead of every other weapon rule. ${c.class}, never corrupted or mirrored:`, '',
-    `- Normal / Magic, item level ${c.itemLevel.top}+: loud (red star, sound). Item level ${c.itemLevel.good}-${c.itemLevel.top - 1}: quieter (red circle).`,
-    `- Magic / identified Rare, item level ${c.itemLevel.good}+, with ${c.goodMods.join(' / ')}: loud.`, '',
+    `- Normal / Magic / Rare, item level ${c.itemLevel.top}+: loud (red star, sound). Item level ${c.itemLevel.good}-${c.itemLevel.top - 1}: quieter (red circle).`,
+    `- Magic / identified Rare, item level ${c.itemLevel.good}+, with ${c.goodMods.join(' / ')}: loud at any of those item levels.`, '',
     '| Base | Why |', '|---|---|',
     ...c.bases.map((b) => `| ${b.name} | ${b.why} |`),
     '',

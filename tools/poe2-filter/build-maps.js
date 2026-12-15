@@ -14,6 +14,8 @@
 //   2. Popular bases (filter-poe2/maps-usage.json, poe.ninja builds): worn by >= usage.minShare of characters, shown at
 //      every item level; caster weapon bases used by >= usage.casterShare of the class's users count as best.
 //   3. Pure evasion body armours and evasion/ES hybrid helmets, gloves, boots ("special") get the loud style.
+//   3b. NeverSink's T1 rare bases ($type->rr $tier->t1_top / t1_other, item level 65+; cfg.neverSinkT1Rares, user
+//      2026-12-16) are shown with his own rule and look, copied in front of the hide rules.
 //   4. Every other Normal / Magic / Rare weapon or armour is hidden, unless unidentified with UnidentifiedItemTier >=
 //      minUnidTier: those go on to NeverSink's [[0800]] unidentified-tier rules, and what he does not style there gets
 //      the "unid" look from a rule in front of his [[0900]] (so his later hide layers cannot hide them).
@@ -45,6 +47,20 @@ function groups(cfg, eligible) {
     }
   }
   for (const cls of cfg.martialClasses) out.push({ id: cls, label: `${cls}: physical DPS`, class: cls, metric: 'physDps', top: 1 });
+  return out;
+}
+
+// NeverSink's T1 rare base rules at this strictness (switched on if the strictness had them off), retitled for our block
+function neverSinkT1Rules(lines) {
+  const out = [];
+  for (let i = 0; i < lines.length; i++) {
+    const m = /^#?Show # .*\$type->rr \$tier->(t1_\w+)/.exec(lines[i]);
+    if (!m) continue;
+    let j = i + 1;
+    const body = [];
+    while (j < lines.length && lines[j].trim() !== '' && !/^#?(Show|Hide|Minimal)\b/.test(lines[j])) body.push(lines[j++].replace(/^#/, ''));
+    out.push(`Show # ${MARK} NEVERSINK-T1 ${m[1]} (his rare base tier 1 rule and look)`, ...body, '');
+  }
   return out;
 }
 
@@ -144,6 +160,11 @@ function main() {
   for (const [cls, list] of Object.entries(standIn)) if (list.length) block.push(`# ${cls}: NeverSink's top rare base tier (stand-in until poe.ninja usage data)`, ...showRules(cfg, `${cls} NEVERSINK-TOP`, cls, list));
   for (const [cls, list] of Object.entries(byClass(pop))) block.push(`# ${cls}: worn by >= ${cfg.usage.minShare * 100}% of characters (poe.ninja)`, ...showRules(cfg, `${cls} POPULAR`, cls, list));
 
+  // NeverSink's T1 rare bases, before the hide rules (user, 2026-12-16)
+  const t1 = cfg.neverSinkT1Rares ? neverSinkT1Rules(lines) : [];
+  if (cfg.neverSinkT1Rares && !t1.length) throw new Error('NeverSink rare tier 1 rules ($type->rr $tier->t1_*) not found: his layout changed, check build-maps.js');
+  if (t1.length) block.push("# NeverSink's tier 1 rare bases (his rules and look)", ...t1);
+
   // hide the rest; unidentified tier >= minUnidTier goes on to NeverSink
   const cl = `Class == ${q(gearClasses)}`;
   const hide = (title, conds) => [`Hide # ${MARK} HIDE ${title}`, ...conds.map((c) => `\t${c}`), `\t${cl}`, ...cfg.styles.hidden.map((l) => `\t${l}`), ''];
@@ -189,6 +210,7 @@ function renderReport(cfg, ns, results, u, patch) {
     `\`${cfg.outputName}\`, built by \`tools/poe2-filter/build-maps.js\`: NeverSink ${ns.version} (${ns.source}) at ${cfg.strictness}, except weapon and armour bases.`,
     `Every other Normal / Magic / Rare weapon or armour is hidden unless it is unidentified with tier ${cfg.minUnidTier}+. Jewellery follows NeverSink.`,
     `Stats: GGG's game data ${patch || '?'}. Special look: ${cfg.special.map((s) => `${s.class} ${s.tag}`).join(', ')}.`,
+    ...(cfg.neverSinkT1Rares ? ['Also shown: rares on NeverSink\'s tier 1 rare bases (item level 65+), with his own rule and look (his `$type->rr $tier->t1_top` / `t1_other` list).'] : []),
     '',
     '## Popular bases (poe.ninja)',
     '',

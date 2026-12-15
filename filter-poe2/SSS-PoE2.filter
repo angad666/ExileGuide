@@ -1,7 +1,7 @@
 #===============================================================================================================
 # SSS-PoE2: NeverSink's PoE2 filter 1.0.0b.2026.349.21 (poe2-profile LnlDQocB) at SEMI-STRICT
 # + [[SSS-CRAFT]] crafting starter bases (filter-poe2/craft-bases.json): Storm Dagger, Hexed Blade, Cinquedea.
-# + [[SSS]] top dagger / armour base highlights. Built 2026-12-15T22:21:04Z. Bases from poe2db (2026-12-15), stats from GGG's game data 1.0.0.4.3.
+# + [[SSS]] top dagger / armour base highlights. Built 2026-12-15T22:39:24Z. Bases from poe2db (2026-12-15), stats from GGG's game data 1.0.0.4.3.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
 # GGG patch fixes on NeverSink's part (filter-poe2/ggg): 2 removed item names taken out, 0 renamed, 0 "Shields"-style split classes expanded, 0 emptied rules off.
 #===============================================================================================================
@@ -735,17 +735,17 @@ Show # SSS-CRAFT TOP-MOD IL75+ Magic
 	PlayEffect Red
 	MinimapIcon 0 Red Star
 
-Show # SSS-CRAFT BASE IL82+ Normal
+Show # SSS-CRAFT BASE IL82+ Rare
 	Mirrored False
 	Corrupted False
 	Class == "Daggers"
 	BaseType == "Storm Dagger" "Hexed Blade" "Cinquedea"
 	ItemLevel >= 82
-	Rarity Normal
-	SetTextColor 200 200 200 255
+	Rarity Rare
+	SetTextColor 255 255 119 255
 	SetFontSize 45
 	SetBorderColor 255 60 60 255
-	SetBackgroundColor 90 0 25 230
+	SetBackgroundColor 110 0 30 255
 	PlayAlertSound 2 300
 	PlayEffect Red
 	MinimapIcon 0 Red Star
@@ -765,18 +765,33 @@ Show # SSS-CRAFT BASE IL82+ Magic
 	PlayEffect Red
 	MinimapIcon 0 Red Star
 
-Show # SSS-CRAFT BASE IL75-81 Normal
+Show # SSS-CRAFT BASE IL82+ Normal
+	Mirrored False
+	Corrupted False
+	Class == "Daggers"
+	BaseType == "Storm Dagger" "Hexed Blade" "Cinquedea"
+	ItemLevel >= 82
+	Rarity Normal
+	SetTextColor 200 200 200 255
+	SetFontSize 45
+	SetBorderColor 255 60 60 255
+	SetBackgroundColor 90 0 25 230
+	PlayAlertSound 2 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # SSS-CRAFT BASE IL75-81 Rare
 	Mirrored False
 	Corrupted False
 	Class == "Daggers"
 	BaseType == "Storm Dagger" "Hexed Blade" "Cinquedea"
 	ItemLevel >= 75
 	ItemLevel <= 81
-	Rarity Normal
-	SetTextColor 200 200 200 255
-	SetFontSize 40
-	SetBorderColor 200 50 50 255
-	SetBackgroundColor 60 0 18 200
+	Rarity Rare
+	SetTextColor 255 255 119 255
+	SetFontSize 42
+	SetBorderColor 220 55 55 255
+	SetBackgroundColor 70 0 20 240
 	PlayEffect Red Temp
 	MinimapIcon 1 Red Circle
 
@@ -792,6 +807,21 @@ Show # SSS-CRAFT BASE IL75-81 Magic
 	SetFontSize 40
 	SetBorderColor 200 50 50 255
 	SetBackgroundColor 60 0 18 220
+	PlayEffect Red Temp
+	MinimapIcon 1 Red Circle
+
+Show # SSS-CRAFT BASE IL75-81 Normal
+	Mirrored False
+	Corrupted False
+	Class == "Daggers"
+	BaseType == "Storm Dagger" "Hexed Blade" "Cinquedea"
+	ItemLevel >= 75
+	ItemLevel <= 81
+	Rarity Normal
+	SetTextColor 200 200 200 255
+	SetFontSize 40
+	SetBorderColor 200 50 50 255
+	SetBackgroundColor 60 0 18 200
 	PlayEffect Red Temp
 	MinimapIcon 1 Red Circle
 
