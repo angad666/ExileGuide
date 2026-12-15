@@ -67,6 +67,19 @@ item level 80: rare amulet 8.4k, jewel 6.6k, ring 5.5k, magic amulet 3.8k, rare 
 1.8k, body armour 1.5k, 2x3 one-hand weapons 1.3k, 2H 1.0k. Targets = >= 2.5k per slot. Rare wands (2.1k) were tried and dropped on 2026-12-15: the user found them not worth it in game. The user's guess "3-slot one-hand
 weapons" holds only for daggers (and wands, which have no base price): other one-hand weapons are 2x3 in PoE2.
 
+## Crafting starter bases (both filters, 2026-12-15)
+
+The user wants to craft a physical dagger (impale + physical/chaos, Ethereal Knives and Whirling Blades) and asked the
+filter to "highlight the best starter base candidates". `filter-poe2/craft-bases.json` (bases + why, item levels, mods,
+styles) -> `tools/poe2-filter/craft.js` -> a `[[SSS-CRAFT]]` block put in front of the `[[SSS]]` / `[[SSS-MAPS]]` block by
+both build.js and build-maps.js, so it wins over the ladders and the maps filter's hide rules. Never corrupted/mirrored.
+- Bases: **Storm Dagger** (top pDPS, Electrified Impale implicit), **Hexed Blade** (2nd pDPS, 17.5% crit), **Cinquedea**
+  (Extracts an additional Impale). Winged Dagger (projectiles chain +1) is not in GGG's 1.0 dagger list: left out.
+- Normal/Magic at item level >= 82 (Merciless, the top % phys tier, needs 82): loud red star + sound 2 300.
+  Item level 75-81 (Flaring = top added phys, Tyrannical): quieter red circle, no sound.
+- Magic / identified Rare, item level >= 75, with `HasExplicitMod` Merciless / Tyrannical / Flaring / Dictator's / Emperor's: loud.
+- Mod tiers come from RePoE's export of GGG's game data (`repoe-fork.github.io/poe2/mods.json`, 1.0.0.4).
+
 ## Second filter: SSS-PoE2-Maps (for maps)
 
 Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-PoE2 (which stays as it is):
@@ -118,6 +131,7 @@ quivers use NeverSink's top rare base tier (`$type->rr $tier->t1_top`) for their
 | `tools/poe2-filter/fetch-neversink.js` | picks the newest NeverSink PoE2 filter |
 | `tools/poe2-filter/build.js` | applies strictness (`tools/neversink-strictness.js`, FilterBlade's own tag logic), inserts the `[[SSS]]` block just before NeverSink's `[[0600]]` hiding rules, writes + installs |
 | `filter-poe2/maps-config.json`, `SSS-PoE2-Maps.filter`, `maps-bases.md` | the maps filter: rules, output, which bases show and why (see the section above) |
+| `filter-poe2/craft-bases.json`, `tools/poe2-filter/craft.js` | crafting starter bases in both filters (see "Crafting starter bases") |
 | `filter-poe2/gold.json`, `tools/poe2-filter/gold.js` | vendor-gold pickups for the maps filter (see "Vendor-gold pickups") |
 | `tools/poe2-filter/build-maps.js` | builds the maps filter; reuses `prepare` / `finish` / `ladder` exported by build.js |
 | `tools/poe2-filter/daily.js` | pull -> fetch-ggg-posts -> fetch-gamedata -> fetch-bases -> fetch-neversink -> build -> build-maps -> commit `filter-poe2/` -> push; log `user/poe2-filter-update.log` |

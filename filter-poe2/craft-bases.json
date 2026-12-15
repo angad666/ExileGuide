@@ -1,0 +1,31 @@
+{
+  "_readme": "Crafting starter bases (user, 2026-12-15: wants to craft a physical dagger for an impale + physical/chaos build with Ethereal Knives and Whirling Blades; 'just make the filter highlight the best starter base candidates'). Used by both filters (build.js and build-maps.js via tools/poe2-filter/craft.js): a [[SSS-CRAFT]] block in front of the base highlights, so these looks win over the ladders and the maps filter's hide rules. Mod tiers: RePoE export of GGG's 1.0.0.4 game data (repoe-fork.github.io/poe2/mods.json): on daggers Merciless (170-179% increased Physical Damage) needs item level 82, Dictator's (75-79% phys + accuracy) 81, Flaring (Adds 26-39 to 44-66 Physical, the top added phys) and Tyrannical (155-169% phys) 75.",
+  "class": "Daggers",
+  "_bases": "Implicits from the same game data; stats from filter-poe2/gamedata.json. Winged Dagger (implicit: Projectile Attacks Chain an additional time) was wanted for Ethereal Knives / Whirling Blades but is not in GGG's 1.0 dagger list (filter-poe2/ggg/post-1420.txt), so it does not drop: left out.",
+  "bases": [
+    { "name": "Storm Dagger", "why": "highest physical DPS of any dagger (15-86, 1.7 aps, 85.8 pDPS); implicit: Impales inflicted with this Weapon are Electrified" },
+    { "name": "Hexed Blade", "why": "2nd highest physical DPS (27-56, 1.8 aps, 74.7 pDPS) and the highest crit (17.5%)" },
+    { "name": "Cinquedea", "why": "implicit: Extracts an additional Impale on Hit (52.5 pDPS)" }
+  ],
+  "_itemLevel": "top = every mod tier can roll (Merciless needs 82). good = the top added physical (Flaring) and Tyrannical can roll, not Merciless.",
+  "itemLevel": { "top": 82, "good": 75 },
+  "_goodMods": "affix names of the top physical damage prefixes; a Magic or identified Rare on these bases with one of them is worth crafting on",
+  "goodMods": ["Merciless", "Tyrannical", "Flaring", "Dictator's", "Emperor's"],
+  "_styles": "red border + dark crimson background + red star: unlike the orange/purple dagger ladder and the cyan armour look. top = loud with NeverSink's Chaos/Exalted-tier sound (2 300); good = quieter, no sound.",
+  "styles": {
+    "top": {
+      "Rare": ["SetFontSize 45", "SetBorderColor 255 60 60 255", "SetBackgroundColor 110 0 30 255", "PlayAlertSound 2 300", "PlayEffect Red", "MinimapIcon 0 Red Star"],
+      "Magic": ["SetFontSize 45", "SetBorderColor 255 60 60 255", "SetBackgroundColor 90 0 25 245", "PlayAlertSound 2 300", "PlayEffect Red", "MinimapIcon 0 Red Star"],
+      "Normal": ["SetFontSize 45", "SetBorderColor 255 60 60 255", "SetBackgroundColor 90 0 25 230", "PlayAlertSound 2 300", "PlayEffect Red", "MinimapIcon 0 Red Star"]
+    },
+    "good": {
+      "Magic": ["SetFontSize 40", "SetBorderColor 200 50 50 255", "SetBackgroundColor 60 0 18 220", "PlayEffect Red Temp", "MinimapIcon 1 Red Circle"],
+      "Normal": ["SetFontSize 40", "SetBorderColor 200 50 50 255", "SetBackgroundColor 60 0 18 200", "PlayEffect Red Temp", "MinimapIcon 1 Red Circle"]
+    }
+  },
+  "rarityTextColor": {
+    "Rare": "255 255 119 255",
+    "Magic": "136 136 255 255",
+    "Normal": "200 200 200 255"
+  }
+}

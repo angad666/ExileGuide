@@ -23,6 +23,7 @@ const { P, readJson, header, poe2Folder } = require('./common');
 const { applyStrictness, LEVELS } = require('../neversink-strictness');
 const { MARK: GOLD, addGoldRules, report: goldReport } = require('./gold');
 const { loadGgg, loadGameData, eligibleBases, sanitizeNeverSink, unknownNames } = require('./ggg');
+const craft = require('./craft');
 
 const MARK = 'SSS';
 const MAX_AREA = 100;
@@ -245,9 +246,11 @@ function main() {
     at = lines.findIndex((l) => /^#?(Show|Hide|Minimal)\b/.test(l));
     console.log('WARNING: NeverSink [[0600]] section not found, highlights go above his first rule');
   }
-  lines.splice(at, 0, ...renderBlock(cfg, results));
+  const cb = craft.craftBlock(eligible); // crafting starter bases first: they win over the ladders
+  lines.splice(at, 0, ...cb.lines, ...renderBlock(cfg, results));
   const gold = cfg.vendorGold ? addGoldRules(lines) : { lines, rules: 0 }; // maps filter only (2026-12-15)
   const { out, text } = finish(cfg, prep, gold.lines, [
+    ...(cb.cfg ? [`# + [[${craft.MARK}]] crafting starter bases (filter-poe2/craft-bases.json): ${cb.cfg.bases.map((b) => b.name).join(', ')}.`] : []),
     `# + [[${MARK}]] top dagger / armour base highlights. %BUILT% Bases from poe2db (${(data.fetched || '').slice(0, 10)})${gamePatch ? `, stats from GGG's game data ${gamePatch}` : ''}.`,
     ...(gold.rules ? [`# + [[${GOLD}]] ${gold.rules} vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.`] : []),
   ], { file: P.highlights, text: renderReport(cfg, ns, results, gamePatch) + (gold.rules ? goldReport().join('\n') : '') }, install);

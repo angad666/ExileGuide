@@ -24,6 +24,7 @@ const path = require('path');
 const { P, readJson } = require('./common');
 const { metricText, ladder, prepare, sectionStart, finish } = require('./build');
 const { MARK: GOLD, addGoldRules, report: goldReport } = require('./gold');
+const craft = require('./craft');
 
 const MARK = 'SSS-MAPS';
 const CONFIG = path.join(P.dir, 'maps-config.json');
@@ -159,11 +160,13 @@ function main() {
   const at900 = sectionStart(lines, '0900'), at600 = sectionStart(lines, '0600');
   if (at900 < 0 || at600 < 0 || at900 < at600) throw new Error('NeverSink [[0600]] / [[0900]] sections not found: his layout changed, check build-maps.js');
   lines.splice(at900, 0, ...unid, '');
-  lines.splice(at600, 0, ...block);
+  const cb = craft.craftBlock(eligible); // crafting starter bases first: they win over the best-base rules and the hide rules
+  lines.splice(at600, 0, ...cb.lines, ...block);
 
   const gold = cfg.vendorGold ? addGoldRules(lines) : { lines, rules: 0 };
   const report = renderReport(cfg, ns, results, { pop, caster, standIn, usage, usageFile }, game.patch) + (gold.rules ? goldReport().join('\n') : '');
   const { out, text } = finish(cfg, prep, gold.lines, [
+    ...(cb.cfg ? [`# + [[${craft.MARK}]] crafting starter bases (filter-poe2/craft-bases.json): ${cb.cfg.bases.map((b) => b.name).join(', ')}.`] : []),
     `# + [[${MARK}]] best weapon / armour bases of every class, the rest hidden unless unidentified tier ${cfg.minUnidTier}+. %BUILT%`,
     `#   Bases from poe2db (${(data.fetched || '').slice(0, 10)})${game.patch ? `, stats from GGG's game data ${game.patch}` : ''}; usage: ${usage ? `poe.ninja ${usage.league} ${String(usage.fetched).slice(0, 10)}, ${usage.characters} characters` : 'none yet'}.`,
     ...(gold.rules ? [`# + [[${GOLD}]] ${gold.rules} vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.`] : []),
