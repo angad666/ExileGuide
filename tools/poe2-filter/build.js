@@ -21,6 +21,7 @@ const fs = require('fs');
 const path = require('path');
 const { P, readJson, header, poe2Folder } = require('./common');
 const { applyStrictness, LEVELS } = require('../neversink-strictness');
+const { MARK: GOLD, addGoldRules, report: goldReport } = require('./gold');
 const { loadGgg, loadGameData, eligibleBases, sanitizeNeverSink, unknownNames } = require('./ggg');
 
 const MARK = 'SSS';
@@ -245,9 +246,12 @@ function main() {
     console.log('WARNING: NeverSink [[0600]] section not found, highlights go above his first rule');
   }
   lines.splice(at, 0, ...renderBlock(cfg, results));
-  const { out, text } = finish(cfg, prep, lines, [
+  const gold = addGoldRules(lines);
+  const { out, text } = finish(cfg, prep, gold.lines, [
     `# + [[${MARK}]] top dagger / armour base highlights. %BUILT% Bases from poe2db (${(data.fetched || '').slice(0, 10)})${gamePatch ? `, stats from GGG's game data ${gamePatch}` : ''}.`,
-  ], { file: P.highlights, text: renderReport(cfg, ns, results, gamePatch) }, install);
+    ...(gold.rules ? [`# + [[${GOLD}]] ${gold.rules} vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.`] : []),
+  ], { file: P.highlights, text: renderReport(cfg, ns, results, gamePatch) + goldReport().join('\n') }, install);
+  if (gold.rules) console.log(`vendor gold: ${gold.rules} rules in front of ${gold.hides} hide rules`);
 
   const rules = (text.match(/^Show # SSS /gm) || []).length;
   console.log(`built ${path.relative(P.root, out)}: NeverSink ${ns.version} at ${cfg.strictness}, ${rules} highlight rules`);

@@ -23,6 +23,7 @@ const fs = require('fs');
 const path = require('path');
 const { P, readJson } = require('./common');
 const { metricText, ladder, prepare, sectionStart, finish } = require('./build');
+const { MARK: GOLD, addGoldRules, report: goldReport } = require('./gold');
 
 const MARK = 'SSS-MAPS';
 const CONFIG = path.join(P.dir, 'maps-config.json');
@@ -160,11 +161,14 @@ function main() {
   lines.splice(at900, 0, ...unid, '');
   lines.splice(at600, 0, ...block);
 
-  const report = renderReport(cfg, ns, results, { pop, caster, standIn, usage, usageFile }, game.patch);
-  const { out, text } = finish(cfg, prep, lines, [
+  const gold = addGoldRules(lines);
+  const report = renderReport(cfg, ns, results, { pop, caster, standIn, usage, usageFile }, game.patch) + goldReport().join('\n');
+  const { out, text } = finish(cfg, prep, gold.lines, [
     `# + [[${MARK}]] best weapon / armour bases of every class, the rest hidden unless unidentified tier ${cfg.minUnidTier}+. %BUILT%`,
     `#   Bases from poe2db (${(data.fetched || '').slice(0, 10)})${game.patch ? `, stats from GGG's game data ${game.patch}` : ''}; usage: ${usage ? `poe.ninja ${usage.league} ${String(usage.fetched).slice(0, 10)}, ${usage.characters} characters` : 'none yet'}.`,
+    ...(gold.rules ? [`# + [[${GOLD}]] ${gold.rules} vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.`] : []),
   ], { file: REPORT, text: report }, install);
+  if (gold.rules) console.log(`vendor gold: ${gold.rules} rules in front of ${gold.hides} hide rules`);
 
   console.log(`built ${path.relative(P.root, out)}: NeverSink ${ns.version} at ${cfg.strictness}, ${(text.match(new RegExp(`^Show # ${MARK} `, 'gm')) || []).length} show rules, ${results.length} ladders`);
   for (const r of results) {

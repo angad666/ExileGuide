@@ -1,0 +1,21 @@
+{
+  "_readme": "Vendor-gold pickups (asked 2026-12-15: optimise gold per inventory slot). Both filters (SSS-PoE2, SSS-PoE2-Maps) show these Class + Rarity pairs with the 'gold' look ONLY where the filter would otherwise hide them: tools/poe2-filter/gold.js puts a Show rule with the same conditions in front of every final Hide rule that would catch them. Items the filter already shows keep their own look.",
+  "_research": "GGG's game data 1.0.0.4.2 (Data/Balance): GoldBaseTypePrices = a gold price per base, GoldModPrices = a gold value per mod (top tiers 2000-5000, e.g. IncreasedLife13 5083, Strength9 2645). 1.0 has no item-level / tag multiplier tables. Rares roll 4-6 mods (Rarity table), magic 1-2, jewels max 4. Expected price of a rare = average base price + 5 x average mod value of the mods that can roll on that class (mod spawn tags, uniform tier among those the item level allows): about 6-10k at item level 80 for EVERY class, so inventory size decides gold per slot. These are the vendor's price scale; what a vendor pays for an item is a fraction of it, the same fraction for every item, so the ranking holds.",
+  "_perSlotIlvl80": {
+    "Rare Amulets 1x1": 8410, "Rare Jewels 1x1": 6600, "Rare Rings 1x1": 5536, "Magic Amulets 1x1": 3820, "Magic Jewels 1x1": 3100,
+    "Rare Belts 2x1": 3046, "Rare Daggers 1x3": 2696, "Rare Bucklers 2x2": 2495, "Magic Rings 1x1": 2380, "Rare Wands 1x3": 2121,
+    "Rare Talismans/Traps 2x2": 2130, "Rare Spears 1x4": 1966, "Rare Helmets/Gloves/Boots 2x2": 1830, "Rare Body Armours 2x3": 1516,
+    "Rare 1H Swords/Maces/Axes/Flails 2x3": 1300, "Rare 2H weapons 2x4": 1000
+  },
+  "_targets": "everything at >= 2500 per slot (item level 80): the 1x1 jewellery and jewels, belts and daggers. Other one-hand weapons are 2x3 (6 slots) in PoE2, only daggers and wands are 1x3.",
+  "enabled": true,
+  "targets": {
+    "Rare": ["Amulets", "Rings", "Jewels", "Belts", "Daggers"],
+    "Magic": ["Amulets", "Jewels"]
+  },
+  "_style": "its own look, unlike the base highlights (cyan / orange-purple) and NeverSink's: amber border on a dark brown background, rarity-coloured text, small yellow hexagon on the minimap, no sound, no beam.",
+  "style": {
+    "Rare": ["SetFontSize 34", "SetTextColor 255 255 119 255", "SetBorderColor 230 170 0 255", "SetBackgroundColor 60 38 0 230", "MinimapIcon 2 Yellow Hexagon"],
+    "Magic": ["SetFontSize 32", "SetTextColor 136 136 255 255", "SetBorderColor 230 170 0 220", "SetBackgroundColor 60 38 0 210", "MinimapIcon 2 Yellow Hexagon"]
+  }
+}

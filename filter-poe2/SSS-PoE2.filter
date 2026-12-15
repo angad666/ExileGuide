@@ -1,6 +1,7 @@
 #===============================================================================================================
 # SSS-PoE2: NeverSink's PoE2 filter 1.0.0b.2026.349.1 (poe2-profile LnlDQocB) at SEMI-STRICT
-# + [[SSS]] top dagger / armour base highlights. Built 2026-12-15T04:10:05Z. Bases from poe2db (2026-12-15), stats from GGG's game data 1.0.0.4.2.
+# + [[SSS]] top dagger / armour base highlights. Built 2026-12-15T06:19:09Z. Bases from poe2db (2026-12-15), stats from GGG's game data 1.0.0.4.2.
+# + [[SSS-GOLD]] 4 vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
 # GGG patch fixes on NeverSink's part (filter-poe2/ggg): 2 removed item names taken out, 0 renamed, 0 "Shields"-style split classes expanded, 0 emptied rules off.
 #===============================================================================================================
@@ -11589,6 +11590,16 @@ Show # $type->special->alwaysshow $tier->any !exotics_dtier
 #	SetBackgroundColor 20 20 0 140
 #	DisableDropSound True
 
+Show # SSS-GOLD Magic vendor-gold pickup (would be hidden by: $type->hidelayer $tier->normalmagicendgame)
+	Rarity Magic
+	Class == "Amulets"
+	AreaLevel >= 65
+	SetFontSize 32
+	SetTextColor 136 136 255 255
+	SetBorderColor 230 170 0 220
+	SetBackgroundColor 60 38 0 210
+	MinimapIcon 2 Yellow Hexagon
+
 Hide # $type->hidelayer $tier->normalmagicendgame
 	Rarity Normal Magic
 	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "Life Flasks" "Mana Flasks" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"
@@ -11927,6 +11938,16 @@ Show # %D2 $type->rare->salvagable $tier->socketssmall2 !itemproperty_salvage2
 #	SetBorderColor 0 0 0 0
 #	SetBackgroundColor 20 20 0 140
 #	DisableDropSound True
+
+Show # SSS-GOLD Rare vendor-gold pickup (would be hidden by: $type->hidelayer $tier->raresendgame)
+	Rarity Rare
+	Class == "Amulets" "Rings" "Belts" "Daggers"
+	AreaLevel >= 65
+	SetFontSize 34
+	SetTextColor 255 255 119 255
+	SetBorderColor 230 170 0 255
+	SetBackgroundColor 60 38 0 230
+	MinimapIcon 2 Yellow Hexagon
 
 Hide # $type->hidelayer $tier->raresendgame
 	Rarity Rare
@@ -15147,6 +15168,24 @@ Show # %D5 $type->leveling->firstlevelsnormal $tier->any !gear_unstyled
 #	SetBorderColor 0 0 0 0
 #	SetBackgroundColor 20 20 0 180
 #	DisableDropSound True
+
+Show # SSS-GOLD Rare vendor-gold pickup (would be hidden by: $type->hidelayer $tier->final)
+	Rarity Rare
+	Class == "Amulets" "Rings" "Jewels" "Belts" "Daggers"
+	SetFontSize 34
+	SetTextColor 255 255 119 255
+	SetBorderColor 230 170 0 255
+	SetBackgroundColor 60 38 0 230
+	MinimapIcon 2 Yellow Hexagon
+
+Show # SSS-GOLD Magic vendor-gold pickup (would be hidden by: $type->hidelayer $tier->final)
+	Rarity Magic
+	Class == "Amulets" "Jewels"
+	SetFontSize 32
+	SetTextColor 136 136 255 255
+	SetBorderColor 230 170 0 220
+	SetBackgroundColor 60 38 0 210
+	MinimapIcon 2 Yellow Hexagon
 
 Hide # $type->hidelayer $tier->final
 	Class == "Amulets" "Belts" "Body Armours" "Boots" "Bows" "Bucklers" "Charms" "Crest Shields" "Crossbows" "Daggers" "Foci" "Gloves" "Helmets" "Jewels" "Life Flasks" "Mana Flasks" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Quivers" "Rings" "Sceptres" "Spears" "Staves" "Talismans" "Targes" "Tower Shields" "Traps" "Two Hand Maces" "Two Hand Swords" "Wands"

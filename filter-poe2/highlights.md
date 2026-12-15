@@ -181,3 +181,10 @@ Best = highest score in the zone (ties share it): loud style + currency drop sou
 | 75-79 | Sandsworn Sandals (L75, 78 ES) | Luxurious Slippers (L70, 73 ES) |
 | 80+ | Sekhema Sandals (L80, 83 ES) | Sandsworn Sandals (L75, 78 ES) |
 
+## Vendor-gold pickups (filter-poe2/gold.json)
+
+Shown with the gold look (amber border, yellow hexagon, no sound) only where the filter would otherwise hide them:
+- Rare: Amulets, Rings, Jewels, Belts, Daggers
+- Magic: Amulets, Jewels
+
+Why: GGG's game data prices items by base + mods, so a rare is worth about the same in every class and size decides gold per slot (numbers in gold.json).

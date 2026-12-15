@@ -52,6 +52,21 @@ PoE2 rule (poe2wiki.net/wiki/Item, checked 2026-12-12): drops are at the monster
 from rare monsters, +2 from unique monsters; chests at the area level. Do not use PoE1's numbers (magic +1, rare/unique +2).
 Ties for 2nd place are all highlighted (e.g. several endgame robes with the same ES).
 
+## Vendor-gold pickups (both filters, 2026-12-15)
+
+The user asked to optimise gold per inventory slot, and wants gold-only items to look different from everything else.
+`filter-poe2/gold.json` lists Class + Rarity pairs (Rare Amulets, Rings, Jewels, Belts, Daggers; Magic Amulets, Jewels);
+`tools/poe2-filter/gold.js` (called by build.js and build-maps.js) puts a `Show # SSS-GOLD ...` rule with the gold look
+(amber border, dark brown background, yellow hexagon, no sound) in front of every final Hide rule that would catch them,
+with that rule's conditions narrowed to the gold classes. So only items the filter would hide get the gold look; items it
+already shows keep theirs. Hide rules with Continue, or with BaseType but no Class (currency, fragments), are skipped.
+Research (GGG's game data 1.0.0.4.2, `Data/Balance/GoldBaseTypePrices` + `GoldModPrices`, read with poe-tool-dev/dat-schema
+layouts; 1.0 has no item-level or tag multiplier tables): a price per base + a value per mod (top tiers 2000-5000), rares
+4-6 mods, so a rare is worth about 6-10k on the vendor's scale in every class and size decides gold per slot. Per slot at
+item level 80: rare amulet 8.4k, jewel 6.6k, ring 5.5k, magic amulet 3.8k, rare belt 3.0k, rare dagger 2.7k, 2x2 armour
+1.8k, body armour 1.5k, 2x3 one-hand weapons 1.3k, 2H 1.0k. Targets = >= 2.5k per slot. The user's guess "3-slot one-hand
+weapons" holds only for daggers (and wands, which have no base price): other one-hand weapons are 2x3 in PoE2.
+
 ## Second filter: SSS-PoE2-Maps (for maps)
 
 Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-PoE2 (which stays as it is):
@@ -103,6 +118,7 @@ quivers use NeverSink's top rare base tier (`$type->rr $tier->t1_top`) for their
 | `tools/poe2-filter/fetch-neversink.js` | picks the newest NeverSink PoE2 filter |
 | `tools/poe2-filter/build.js` | applies strictness (`tools/neversink-strictness.js`, FilterBlade's own tag logic), inserts the `[[SSS]]` block just before NeverSink's `[[0600]]` hiding rules, writes + installs |
 | `filter-poe2/maps-config.json`, `SSS-PoE2-Maps.filter`, `maps-bases.md` | the maps filter: rules, output, which bases show and why (see the section above) |
+| `filter-poe2/gold.json`, `tools/poe2-filter/gold.js` | vendor-gold pickups for both filters (see "Vendor-gold pickups") |
 | `tools/poe2-filter/build-maps.js` | builds the maps filter; reuses `prepare` / `finish` / `ladder` exported by build.js |
 | `tools/poe2-filter/daily.js` | pull -> fetch-ggg-posts -> fetch-gamedata -> fetch-bases -> fetch-neversink -> build -> build-maps -> commit `filter-poe2/` -> push; log `user/poe2-filter-update.log` |
 | `tools/poe2-filter/schedule.ps1`, `Schedule PoE2 Filter Update.cmd` | Windows scheduled task "ExileGuide daily PoE2 filter update" (09:15) |
