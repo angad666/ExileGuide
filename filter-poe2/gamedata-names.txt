@@ -1,4 +1,4 @@
-# patch 1.0.0.3.3: every item name in GGG's BaseItemTypes (fetch-gamedata.js)
+# patch 1.0.0.4.2: every item name in GGG's BaseItemTypes (fetch-gamedata.js)
 "O' Eternal"
 "The Kiss Goodnight"
 "The Nameless Play"

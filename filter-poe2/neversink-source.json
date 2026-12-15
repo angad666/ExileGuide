@@ -1,16 +1,16 @@
 {
- "version": "1.0.0a.2026.348.1",
+ "version": "1.0.0b.2026.348.21",
  "source": "fb-economy",
  "url": "https://www.filterblade.xyz/datafilesPoe2/filters/NeverSink_AutoEcoUpdate_tmpstandard/NeverSink%27s%20filter%202%20-%200-SOFT.filter",
- "fetched": "2026-12-14T03:45:19.167Z",
+ "fetched": "2026-12-15T03:46:06.238Z",
  "candidates": [
   {
    "source": "fb-economy",
-   "version": "1.0.0a.2026.348.1"
+   "version": "1.0.0b.2026.348.21"
   },
   {
    "source": "poe2-profile LnlDQocB",
-   "version": "1.0.0a.2026.348.1"
+   "version": "1.0.0b.2026.349.1"
   },
   {
    "source": "fb-base",

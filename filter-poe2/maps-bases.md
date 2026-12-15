@@ -1,8 +1,8 @@
 # PoE2 maps filter: which weapon / armour bases are shown
 
-`SSS-PoE2-Maps.filter`, built by `tools/poe2-filter/build-maps.js`: NeverSink 1.0.0a.2026.348.1 (fb-economy) at STRICT, except weapon and armour bases.
+`SSS-PoE2-Maps.filter`, built by `tools/poe2-filter/build-maps.js`: NeverSink 1.0.0b.2026.348.21 (fb-economy) at STRICT, except weapon and armour bases.
 Every other Normal / Magic / Rare weapon or armour is hidden unless it is unidentified with tier 4+. Jewellery follows NeverSink.
-Stats: GGG's game data 1.0.0.3.3. Special look: Body Armours dex_armour, Helmets dex_int_armour, Gloves dex_int_armour, Boots dex_int_armour.
+Stats: GGG's game data 1.0.0.4.2. Special look: Body Armours dex_armour, Helmets dex_int_armour, Gloves dex_int_armour, Boots dex_int_armour.
 
 ## Popular bases (poe.ninja)
 
@@ -537,22 +537,22 @@ Top base an item of that level can be (base drop level <= item level), ties incl
 | Item level | Best |
 |---|---|
 | 1-7 | Hardwood Targe (L1, 10 AR / 7 EV) |
-| 8-15 | Pelage Targe (L1, 21 AR / 17 EV) |
-| 16-25 | Studded Targe (L1, 34 AR / 29 EV) |
-| 26-32 | Crescent Targe (L1, 50 AR / 44 EV) |
-| 33-36 | Chiseled Targe (L1, 61 AR / 54 EV) |
-| 37-44 | Feathered Targe (L1, 67 AR / 60 EV) |
-| 45-47 | Ironwood Targe (L1, 80 AR / 72 EV), Stratified Targe (L1, 80 AR / 72 EV) |
-| 48-50 | Fur-lined Targe (L1, 85 AR / 76 EV) |
-| 51-53 | Carved Targe (L1, 89 AR / 81 EV), Mercenary Targe (L1, 89 AR / 81 EV) |
-| 54-56 | Mosaic Targe (L1, 94 AR / 85 EV) |
-| 57-60 | Aureate Targe (L1, 99 AR / 90 EV) |
-| 61-61 | Grand Targe (L1, 105 AR / 96 EV) |
-| 62-64 | Venerable Defender (L1, 107 AR / 97 EV) |
-| 65-69 | Mammoth Targe (L1, 112 AR / 102 EV) |
-| 70-74 | Baroque Targe (L1, 123 AR / 112 EV) |
-| 75-79 | Soaring Targe (L1, 134 AR / 122 EV) |
-| 80+ | Golden Targe (L1, 145 AR / 132 EV) |
+| 8-15 | Pelage Targe (L8, 21 AR / 17 EV) |
+| 16-25 | Studded Targe (L16, 34 AR / 29 EV) |
+| 26-32 | Crescent Targe (L26, 50 AR / 44 EV) |
+| 33-36 | Chiseled Targe (L33, 61 AR / 54 EV) |
+| 37-44 | Feathered Targe (L37, 67 AR / 60 EV) |
+| 45-47 | Ironwood Targe (L45, 80 AR / 72 EV), Stratified Targe (L45, 80 AR / 72 EV) |
+| 48-50 | Fur-lined Targe (L48, 85 AR / 76 EV) |
+| 51-53 | Carved Targe (L51, 89 AR / 81 EV), Mercenary Targe (L51, 89 AR / 81 EV) |
+| 54-56 | Mosaic Targe (L54, 94 AR / 85 EV) |
+| 57-60 | Aureate Targe (L57, 99 AR / 90 EV) |
+| 61-61 | Grand Targe (L61, 105 AR / 96 EV) |
+| 62-64 | Venerable Defender (L62, 107 AR / 97 EV) |
+| 65-69 | Mammoth Targe (L65, 112 AR / 102 EV) |
+| 70-74 | Baroque Targe (L70, 123 AR / 112 EV) |
+| 75-79 | Soaring Targe (L75, 134 AR / 122 EV) |
+| 80+ | Golden Targe (L80, 145 AR / 132 EV) |
 
 ### Bucklers: dex (evasion)
 
