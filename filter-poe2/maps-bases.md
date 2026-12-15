@@ -1,6 +1,6 @@
 # PoE2 maps filter: which weapon / armour bases are shown
 
-`SSS-PoE2-Maps.filter`, built by `tools/poe2-filter/build-maps.js`: NeverSink 1.0.0b.2026.348.21 (fb-economy) at STRICT, except weapon and armour bases.
+`SSS-PoE2-Maps.filter`, built by `tools/poe2-filter/build-maps.js`: NeverSink 1.0.0b.2026.349.1 (poe2-profile LnlDQocB) at STRICT, except weapon and armour bases.
 Every other Normal / Magic / Rare weapon or armour is hidden unless it is unidentified with tier 4+. Jewellery follows NeverSink.
 Stats: GGG's game data 1.0.0.4.2. Special look: Body Armours dex_armour, Helmets dex_int_armour, Gloves dex_int_armour, Boots dex_int_armour.
 
