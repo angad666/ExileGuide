@@ -18,6 +18,8 @@
   ],
   "_usage": "poe.ninja build data (filter-poe2/maps-usage.json): a base worn by >= minShare of all characters is shown at every item level; a caster weapon base used by >= casterShare of the characters using that class is best. While the file is missing, caster weapons and quivers use NeverSink's top rare base tier (his rr t1) for that class as a stand-in.",
   "usage": { "file": "maps-usage.json", "minShare": 0.02, "casterShare": 0.10 },
+  "_vendorGold": "vendor-gold pickups from filter-poe2/gold.json (2026-12-15). Only this filter: SSS-PoE2 is for levelling.",
+  "vendorGold": true,
   "minUnidTier": 4,
   "untieredUniques": {
     "enabled": true,

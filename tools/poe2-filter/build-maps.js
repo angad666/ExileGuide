@@ -161,8 +161,8 @@ function main() {
   lines.splice(at900, 0, ...unid, '');
   lines.splice(at600, 0, ...block);
 
-  const gold = addGoldRules(lines);
-  const report = renderReport(cfg, ns, results, { pop, caster, standIn, usage, usageFile }, game.patch) + goldReport().join('\n');
+  const gold = cfg.vendorGold ? addGoldRules(lines) : { lines, rules: 0 };
+  const report = renderReport(cfg, ns, results, { pop, caster, standIn, usage, usageFile }, game.patch) + (gold.rules ? goldReport().join('\n') : '');
   const { out, text } = finish(cfg, prep, gold.lines, [
     `# + [[${MARK}]] best weapon / armour bases of every class, the rest hidden unless unidentified tier ${cfg.minUnidTier}+. %BUILT%`,
     `#   Bases from poe2db (${(data.fetched || '').slice(0, 10)})${game.patch ? `, stats from GGG's game data ${game.patch}` : ''}; usage: ${usage ? `poe.ninja ${usage.league} ${String(usage.fetched).slice(0, 10)}, ${usage.characters} characters` : 'none yet'}.`,

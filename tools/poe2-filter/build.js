@@ -246,11 +246,11 @@ function main() {
     console.log('WARNING: NeverSink [[0600]] section not found, highlights go above his first rule');
   }
   lines.splice(at, 0, ...renderBlock(cfg, results));
-  const gold = addGoldRules(lines);
+  const gold = cfg.vendorGold ? addGoldRules(lines) : { lines, rules: 0 }; // maps filter only (2026-12-15)
   const { out, text } = finish(cfg, prep, gold.lines, [
     `# + [[${MARK}]] top dagger / armour base highlights. %BUILT% Bases from poe2db (${(data.fetched || '').slice(0, 10)})${gamePatch ? `, stats from GGG's game data ${gamePatch}` : ''}.`,
     ...(gold.rules ? [`# + [[${GOLD}]] ${gold.rules} vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.`] : []),
-  ], { file: P.highlights, text: renderReport(cfg, ns, results, gamePatch) + goldReport().join('\n') }, install);
+  ], { file: P.highlights, text: renderReport(cfg, ns, results, gamePatch) + (gold.rules ? goldReport().join('\n') : '') }, install);
   if (gold.rules) console.log(`vendor gold: ${gold.rules} rules in front of ${gold.hides} hide rules`);
 
   const rules = (text.match(/^Show # SSS /gm) || []).length;
