@@ -1,7 +1,7 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.0b.2026.350.5 (poe2-profile LnlDQocB) at STRICT
 # + [[SSS-CRAFT]] crafting starter bases (filter-poe2/craft-bases.json): Storm Dagger, Hexed Blade, Cinquedea.
-# + [[SSS-MAPS]] best weapon / armour bases of every class, the rest hidden unless unidentified tier 4+. Built 2026-12-16T13:13:44Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class, the rest hidden unless unidentified tier 4+. Built 2026-12-16T13:21:06Z.
 #   Bases from poe2db (2026-12-16), stats from GGG's game data 1.0.0.4.3; usage: none yet.
 # + [[SSS-GOLD]] 8 vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -699,9 +699,17 @@ Show # $type->decorators->rareeg $tier->corruptedraresimplicit !exotics_corrupth
 	Continue
 
 #===============================================================================================================
-# [[SSS-MAPS-T1GATE]] Untiered Magic / Rare weapons and armour (identified, or unidentified with no tier) below the item
+# [[SSS-MAPS-T1GATE]] Untiered Normal / Magic / Rare weapons and armour (Normal, identified, or unidentified with no tier) below the item
 #   level where every top mod tier can roll are hidden. Unidentified items with a tier (2-5) are not. maps-config.json t1ItemLevel.
 #===============================================================================================================
+
+Hide # SSS-MAPS T1GATE Normal, item level below 80
+	Rarity Normal
+	ItemLevel < 80
+	Class == "Wands" "Staves"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
 
 Hide # SSS-MAPS T1GATE identified, item level below 80
 	Identified True
@@ -718,6 +726,14 @@ Hide # SSS-MAPS T1GATE unidentified, no tier, item level below 80
 	Rarity Magic Rare
 	ItemLevel < 80
 	Class == "Wands" "Staves"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
+
+Hide # SSS-MAPS T1GATE Normal, item level below 82
+	Rarity Normal
+	ItemLevel < 82
+	Class == "Body Armours" "Helmets" "Gloves" "Boots" "Tower Shields" "Crest Shields" "Targes" "Bucklers" "Foci" "Bows" "Crossbows" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Traps" "Two Hand Axes" "Two Hand Maces" "Two Hand Swords" "Sceptres" "Quivers"
 	SetFontSize 18
 	SetBorderColor 0 0 0 0
 	SetBackgroundColor 20 20 0 0
@@ -11627,334 +11643,407 @@ Show # SSS-MAPS Crossbows TOP Normal
 	SetBackgroundColor 20 20 20 200
 
 # Daggers: physical DPS
-Show # SSS-MAPS Daggers IL1-4 BEST Magic
+Show # SSS-MAPS Daggers IL1-4 BEST SPECIAL Magic
 	ItemLevel >= 1
 	ItemLevel <= 4
 	Class == "Daggers"
 	BaseType == "Glass Shank"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL1-4 BEST Rare
+Show # SSS-MAPS Daggers IL1-4 BEST SPECIAL Rare
 	ItemLevel >= 1
 	ItemLevel <= 4
 	Class == "Daggers"
 	BaseType == "Glass Shank"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL5-9 BEST Magic
+Show # SSS-MAPS Daggers IL5-9 BEST SPECIAL Magic
 	ItemLevel >= 5
 	ItemLevel <= 9
 	Class == "Daggers"
 	BaseType == "Crone Knife"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL5-9 BEST Rare
+Show # SSS-MAPS Daggers IL5-9 BEST SPECIAL Rare
 	ItemLevel >= 5
 	ItemLevel <= 9
 	Class == "Daggers"
 	BaseType == "Crone Knife"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL10-15 BEST Magic
+Show # SSS-MAPS Daggers IL10-15 BEST SPECIAL Magic
 	ItemLevel >= 10
 	ItemLevel <= 15
 	Class == "Daggers"
 	BaseType == "Simple Dagger"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL10-15 BEST Rare
+Show # SSS-MAPS Daggers IL10-15 BEST SPECIAL Rare
 	ItemLevel >= 10
 	ItemLevel <= 15
 	Class == "Daggers"
 	BaseType == "Simple Dagger"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL16-19 BEST Magic
+Show # SSS-MAPS Daggers IL16-19 BEST SPECIAL Magic
 	ItemLevel >= 16
 	ItemLevel <= 19
 	Class == "Daggers"
 	BaseType == "Skinning Knife"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL16-19 BEST Rare
+Show # SSS-MAPS Daggers IL16-19 BEST SPECIAL Rare
 	ItemLevel >= 16
 	ItemLevel <= 19
 	Class == "Daggers"
 	BaseType == "Skinning Knife"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL20-26 BEST Magic
+Show # SSS-MAPS Daggers IL20-26 BEST SPECIAL Magic
 	ItemLevel >= 20
 	ItemLevel <= 26
 	Class == "Daggers"
 	BaseType == "Moon Dagger"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL20-26 BEST Rare
+Show # SSS-MAPS Daggers IL20-26 BEST SPECIAL Rare
 	ItemLevel >= 20
 	ItemLevel <= 26
 	Class == "Daggers"
 	BaseType == "Moon Dagger"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL27-32 BEST Magic
+Show # SSS-MAPS Daggers IL27-32 BEST SPECIAL Magic
 	ItemLevel >= 27
 	ItemLevel <= 32
 	Class == "Daggers"
 	BaseType == "Engraved Knife"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL27-32 BEST Rare
+Show # SSS-MAPS Daggers IL27-32 BEST SPECIAL Rare
 	ItemLevel >= 27
 	ItemLevel <= 32
 	Class == "Daggers"
 	BaseType == "Engraved Knife"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL33-38 BEST Magic
+Show # SSS-MAPS Daggers IL33-38 BEST SPECIAL Magic
 	ItemLevel >= 33
 	ItemLevel <= 38
 	Class == "Daggers"
 	BaseType == "Obsidian Dagger"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL33-38 BEST Rare
+Show # SSS-MAPS Daggers IL33-38 BEST SPECIAL Rare
 	ItemLevel >= 33
 	ItemLevel <= 38
 	Class == "Daggers"
 	BaseType == "Obsidian Dagger"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL39-44 BEST Magic
+Show # SSS-MAPS Daggers IL39-44 BEST SPECIAL Magic
 	ItemLevel >= 39
 	ItemLevel <= 44
 	Class == "Daggers"
 	BaseType == "Bloodletting Dagger"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL39-44 BEST Rare
+Show # SSS-MAPS Daggers IL39-44 BEST SPECIAL Rare
 	ItemLevel >= 39
 	ItemLevel <= 44
 	Class == "Daggers"
 	BaseType == "Bloodletting Dagger"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL45-48 BEST Magic
+Show # SSS-MAPS Daggers IL45-48 BEST SPECIAL Magic
 	ItemLevel >= 45
 	ItemLevel <= 48
 	Class == "Daggers"
 	BaseType == "Mail Breaker"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL45-48 BEST Rare
+Show # SSS-MAPS Daggers IL45-48 BEST SPECIAL Rare
 	ItemLevel >= 45
 	ItemLevel <= 48
 	Class == "Daggers"
 	BaseType == "Mail Breaker"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL49-53 BEST Magic
+Show # SSS-MAPS Daggers IL49-53 BEST SPECIAL Magic
 	ItemLevel >= 49
 	ItemLevel <= 53
 	Class == "Daggers"
 	BaseType == "Phantom Kris"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL49-53 BEST Rare
+Show # SSS-MAPS Daggers IL49-53 BEST SPECIAL Rare
 	ItemLevel >= 49
 	ItemLevel <= 53
 	Class == "Daggers"
 	BaseType == "Phantom Kris"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL54-57 BEST Magic
+Show # SSS-MAPS Daggers IL54-57 BEST SPECIAL Magic
 	ItemLevel >= 54
 	ItemLevel <= 57
 	Class == "Daggers"
 	BaseType == "Parrying Dagger"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL54-57 BEST Rare
+Show # SSS-MAPS Daggers IL54-57 BEST SPECIAL Rare
 	ItemLevel >= 54
 	ItemLevel <= 57
 	Class == "Daggers"
 	BaseType == "Parrying Dagger"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL58-66 BEST Magic
+Show # SSS-MAPS Daggers IL58-66 BEST SPECIAL Magic
 	ItemLevel >= 58
 	ItemLevel <= 66
 	Class == "Daggers"
 	BaseType == "Charged Dirk"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL58-66 BEST Rare
+Show # SSS-MAPS Daggers IL58-66 BEST SPECIAL Rare
 	ItemLevel >= 58
 	ItemLevel <= 66
 	Class == "Daggers"
 	BaseType == "Charged Dirk"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL67-76 BEST Magic
+Show # SSS-MAPS Daggers IL67-76 BEST SPECIAL Magic
 	ItemLevel >= 67
 	ItemLevel <= 76
 	Class == "Daggers"
 	BaseType == "Hexed Blade"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL67-76 BEST Rare
+Show # SSS-MAPS Daggers IL67-76 BEST SPECIAL Rare
 	ItemLevel >= 67
 	ItemLevel <= 76
 	Class == "Daggers"
 	BaseType == "Hexed Blade"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL77+ BEST Magic
+Show # SSS-MAPS Daggers IL77+ BEST SPECIAL Magic
 	ItemLevel >= 77
 	Class == "Daggers"
 	BaseType == "Storm Dagger"
 	Rarity Magic
 	SetTextColor 136 136 255 255
-	SetFontSize 38
-	SetBorderColor 136 136 255 230
-	SetBackgroundColor 20 20 45 220
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers IL77+ BEST Rare
+Show # SSS-MAPS Daggers IL77+ BEST SPECIAL Rare
 	ItemLevel >= 77
 	Class == "Daggers"
 	BaseType == "Storm Dagger"
 	Rarity Rare
 	SetTextColor 255 255 119 255
-	SetFontSize 40
-	SetBorderColor 255 255 119 255
-	SetBackgroundColor 35 35 20 240
-	MinimapIcon 2 Yellow Circle
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
-Show # SSS-MAPS Daggers TOP Normal
+Show # SSS-MAPS Daggers TOP SPECIAL Normal
 	Class == "Daggers"
 	BaseType == "Storm Dagger"
 	Rarity Normal
 	SetTextColor 200 200 200 255
-	SetFontSize 36
-	SetBorderColor 200 200 200 180
-	SetBackgroundColor 20 20 20 200
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
 
 # Flails: physical DPS
 Show # SSS-MAPS Flails IL1-5 BEST Magic
@@ -15194,6 +15283,43 @@ Show # SSS-MAPS Two Hand Swords TOP Normal
 	SetFontSize 36
 	SetBorderColor 200 200 200 180
 	SetBackgroundColor 20 20 20 200
+
+# Daggers: the build's weapon class, every base from drop level 61
+Show # SSS-MAPS Daggers BUILD SPECIAL Normal
+	Class == "Daggers"
+	BaseType == "Cinquedea" "Crescent Dagger" "Hexed Blade" "Honed Dagger" "Midnight Dirk" "Ornate Knife" "Plate Piercer" "Ritual Dagger" "Spectral Kris" "Storm Dagger"
+	Rarity Normal
+	SetTextColor 200 200 200 255
+	SetFontSize 40
+	SetBorderColor 0 180 210 255
+	SetBackgroundColor 0 45 90 180
+	PlayAlertSound 2 200
+	PlayEffect Cyan Temp
+	MinimapIcon 1 Cyan Diamond
+
+Show # SSS-MAPS Daggers BUILD SPECIAL Magic
+	Class == "Daggers"
+	BaseType == "Cinquedea" "Crescent Dagger" "Hexed Blade" "Honed Dagger" "Midnight Dirk" "Ornate Knife" "Plate Piercer" "Ritual Dagger" "Spectral Kris" "Storm Dagger"
+	Rarity Magic
+	SetTextColor 136 136 255 255
+	SetFontSize 45
+	SetBorderColor 0 220 255 255
+	SetBackgroundColor 0 45 90 240
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
+
+Show # SSS-MAPS Daggers BUILD SPECIAL Rare
+	Class == "Daggers"
+	BaseType == "Cinquedea" "Crescent Dagger" "Hexed Blade" "Honed Dagger" "Midnight Dirk" "Ornate Knife" "Plate Piercer" "Ritual Dagger" "Spectral Kris" "Storm Dagger"
+	Rarity Rare
+	SetTextColor 255 255 119 255
+	SetFontSize 45
+	SetBorderColor 80 240 255 255
+	SetBackgroundColor 0 70 140 255
+	PlayAlertSound 2 300
+	PlayEffect Cyan
+	MinimapIcon 0 Cyan Diamond
 
 # Wands: NeverSink's top rare base tier (stand-in until poe.ninja usage data)
 Show # SSS-MAPS Wands NEVERSINK-TOP Normal

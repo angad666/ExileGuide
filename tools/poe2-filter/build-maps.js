@@ -19,8 +19,9 @@
 //   4. Every other Normal / Magic / Rare weapon or armour is hidden, unless unidentified with UnidentifiedItemTier >=
 //      minUnidTier: those go on to NeverSink's [[0800]] unidentified-tier rules, and what he does not style there gets
 //      the "unid" look from a rule in front of his [[0900]] (so his later hide layers cannot hide them).
-//   5. (user, 2026-12-16) Normal items: only the top base of each ladder (its endgame band), at any item level.
-//      Untiered Magic / Rare (identified, or unidentified without a tier: UnidentifiedItemTier <= 1) below the item
+//   5. (user, 2026-12-16) Normal items: only the top base of each ladder (its endgame band), and like every untiered
+//      item only from the T1 item level up (gate below). Build weapon classes (cfg.buildWeapons: daggers) also show every
+//      base from minDropLevel up, in the special look. Untiered Normal / Magic / Rare (identified, or unidentified without a tier: UnidentifiedItemTier <= 1) below the item
 //      level where every top mod tier can roll (cfg.t1ItemLevel) are hidden by a gate in front of [[SSS-CRAFT]] and
 //      [[SSS-MAPS]]. Unidentified items with a tier (2-5) skip the gate. Vendor-gold pickups (gold.js) still apply.
 // NeverSink's rules above [[0600]] (exotic bases, exceptional quality / sockets, recombinator mods, rare decorators)
@@ -80,21 +81,21 @@ function t1Gate(cfg, gearClasses) {
   for (const c of gearClasses) (byLevel[t1Level(cfg, c)] = byLevel[t1Level(cfg, c)] || []).push(c);
   const out = [
     '#===============================================================================================================',
-    `# [[${MARK}-T1GATE]] Untiered Magic / Rare weapons and armour (identified, or unidentified with no tier) below the item`,
+    `# [[${MARK}-T1GATE]] Untiered Normal / Magic / Rare weapons and armour (Normal, identified, or unidentified with no tier) below the item`,
     '#   level where every top mod tier can roll are hidden. Unidentified items with a tier (2-5) are not. maps-config.json t1ItemLevel.',
     '#===============================================================================================================',
     '',
   ];
   for (const [lvl, classes] of Object.entries(byLevel)) {
-    for (const [title, conds] of [['identified', ['Identified True']], ['unidentified, no tier', ['Identified False', 'UnidentifiedItemTier <= 1']]]) {
-      out.push(`Hide # ${MARK} T1GATE ${title}, item level below ${lvl}`, ...conds.map((c) => `\t${c}`), '\tRarity Magic Rare',
+    for (const [title, conds, rar] of [['Normal', [], 'Normal'], ['identified', ['Identified True'], 'Magic Rare'], ['unidentified, no tier', ['Identified False', 'UnidentifiedItemTier <= 1'], 'Magic Rare']]) {
+      out.push(`Hide # ${MARK} T1GATE ${title}, item level below ${lvl}`, ...conds.map((c) => `\t${c}`), `\tRarity ${rar}`,
         `\tItemLevel < ${lvl}`, `\tClass == ${q(classes)}`, ...cfg.styles.hidden.map((l) => `\t${l}`), '');
     }
   }
   return out;
 }
 
-const isSpecial = (cfg, b) => cfg.special.some((s) => s.class === b.class && defenceTag(b) === s.tag);
+const isSpecial = (cfg, b) => cfg.special.some((s) => s.class === b.class && (!s.tag || defenceTag(b) === s.tag));
 
 // NeverSink's top rare base tier ($type->rr $tier->t1_top), switched on or not at this strictness
 function neverSinkTop(soft) {
@@ -190,6 +191,13 @@ function main() {
     const end = bands[bands.length - 1];
     if (end && cfg.rarities.includes('Normal')) block.push(...showRules(cfg, `${g.id} TOP`, g.class, end.best.concat(end.second), [], ['Normal']));
   }
+  // build weapon classes (user, 2026-12-16: "there should be more daggers"): every base from minDropLevel up
+  const build = (cfg.buildWeapons || []).map((w) => ({ ...w, bases: eligible.filter((b) => b.class === w.class && (b.detail && b.detail.dropLevel || b.reqLevel) >= w.minDropLevel) }));
+  for (const w of build) {
+    if (!w.bases.length) throw new Error(`buildWeapons: no verified ${w.class} from drop level ${w.minDropLevel}`);
+    for (const b of w.bases) if (!b.verified || ggg.removed.has(b.name)) throw new Error(`unverified base ${b.class} ${b.name}`);
+    block.push(`# ${w.class}: the build's weapon class, every base from drop level ${w.minDropLevel}`, ...showRules(cfg, `${w.class} BUILD`, w.class, w.bases));
+  }
   const byClass = (list) => list.reduce((m, x) => ((m[x.b.class] = m[x.b.class] || []).push(x.b), m), {});
   for (const [cls, list] of Object.entries(byClass(caster))) block.push(`# ${cls}: used by >= ${cfg.usage.casterShare * 100}% of its users (poe.ninja)`, ...showRules(cfg, `${cls} CASTER-USAGE`, cls, list));
   for (const [cls, list] of Object.entries(standIn)) if (list.length) block.push(`# ${cls}: NeverSink's top rare base tier (stand-in until poe.ninja usage data)`, ...showRules(cfg, `${cls} NEVERSINK-TOP`, cls, list));
@@ -220,7 +228,7 @@ function main() {
   lines.splice(at600, 0, ...t1Gate(cfg, gearClasses), ...cb.lines, ...block);
 
   const gold = cfg.vendorGold ? addGoldRules(lines) : { lines, rules: 0 };
-  const report = renderReport(cfg, ns, results, { pop, caster, standIn, usage, usageFile }, game.patch) + (gold.rules ? goldReport().join('\n') : '');
+  const report = renderReport(cfg, ns, results, { pop, caster, standIn, usage, usageFile, build }, game.patch) + (gold.rules ? goldReport().join('\n') : '');
   const { out, text } = finish(cfg, prep, gold.lines, [
     ...(cb.cfg ? [`# + [[${craft.MARK}]] crafting starter bases (filter-poe2/craft-bases.json): ${cb.cfg.bases.map((b) => b.name).join(', ')}.`] : []),
     `# + [[${MARK}]] best weapon / armour bases of every class, the rest hidden unless unidentified tier ${cfg.minUnidTier}+. %BUILT%`,
@@ -246,8 +254,9 @@ function renderReport(cfg, ns, results, u, patch) {
     `Every other Normal / Magic / Rare weapon or armour is hidden unless it is unidentified with tier ${cfg.minUnidTier}+. Jewellery follows NeverSink.`,
     `Stats: GGG's game data ${patch || '?'}. Special look: ${cfg.special.map((s) => `${s.class} ${s.tag}`).join(', ')}.`,
     ...(cfg.neverSinkT1Rares ? ['Also shown: rares on NeverSink\'s tier 1 rare bases (item level 65+), with his own rule and look (his `$type->rr $tier->t1_top` / `t1_other` list).'] : []),
-    'Normal items: only the top base of each table below (its last row), at any item level.',
-    ...(cfg.t1ItemLevel ? [`Untiered Magic / Rare (identified, or unidentified with no tier) are hidden below the item level where every top mod tier can roll: ${cfg.t1ItemLevel.default}${Object.entries(cfg.t1ItemLevel.classes || {}).map(([c, l]) => `, ${c} ${l}`).join('')}. This also covers the crafting bases and NeverSink's tier 1 rares. Unidentified items with a tier (2-5) keep the item level ladder below.`] : []),
+    'Normal items: only the top base of each table below (its last row).',
+    ...(u.build || []).map((w) => `${w.class} (the build's weapon): every base from drop level ${w.minDropLevel}, in the special look: ${w.bases.map((b) => b.name).join(', ')}.`),
+    ...(cfg.t1ItemLevel ? [`Untiered Normal / Magic / Rare (Normal, identified, or unidentified with no tier) are hidden below the item level where every top mod tier can roll: ${cfg.t1ItemLevel.default}${Object.entries(cfg.t1ItemLevel.classes || {}).map(([c, l]) => `, ${c} ${l}`).join('')}. This also covers the crafting bases and NeverSink's tier 1 rares. Unidentified items with a tier (2-5) keep the item level ladder below.`] : []),
     '',
     '## Popular bases (poe.ninja)',
     '',
@@ -267,7 +276,7 @@ function renderReport(cfg, ns, results, u, patch) {
   }
   L.push('## Best base stats by item level', '', 'Top base an item of that level can be (base drop level <= item level), ties included.', '');
   for (const { g, bands } of results) {
-    L.push(`### ${g.label}${cfg.special.some((s) => s.class === g.class && s.tag === g.tag) ? ' (special look)' : ''}`, '', '| Item level | Best |', '|---|---|');
+    L.push(`### ${g.label}${cfg.special.some((s) => s.class === g.class && (!s.tag || s.tag === g.tag)) ? ' (special look)' : ''}`, '', '| Item level | Best |', '|---|---|');
     for (const b of bands) L.push(`| ${b.from}${b.to ? '-' + b.to : '+'} | ${b.bases.map((x) => `${x.name} (L${x.reqLevel}, ${metricText(g, x)})`).join(', ')} |`);
     L.push('');
   }

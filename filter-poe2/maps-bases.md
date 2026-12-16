@@ -2,10 +2,11 @@
 
 `SSS-PoE2-Maps.filter`, built by `tools/poe2-filter/build-maps.js`: NeverSink 1.0.0b.2026.350.5 (poe2-profile LnlDQocB) at STRICT, except weapon and armour bases.
 Every other Normal / Magic / Rare weapon or armour is hidden unless it is unidentified with tier 4+. Jewellery follows NeverSink.
-Stats: GGG's game data 1.0.0.4.3. Special look: Body Armours dex_armour, Body Armours dex_int_armour, Helmets dex_int_armour, Gloves dex_int_armour, Boots dex_int_armour.
+Stats: GGG's game data 1.0.0.4.3. Special look: Body Armours dex_armour, Body Armours dex_int_armour, Helmets dex_int_armour, Gloves dex_int_armour, Boots dex_int_armour, Daggers undefined.
 Also shown: rares on NeverSink's tier 1 rare bases (item level 65+), with his own rule and look (his `$type->rr $tier->t1_top` / `t1_other` list).
-Normal items: only the top base of each table below (its last row), at any item level.
-Untiered Magic / Rare (identified, or unidentified with no tier) are hidden below the item level where every top mod tier can roll: 82, Wands 80, Staves 80. This also covers the crafting bases and NeverSink's tier 1 rares. Unidentified items with a tier (2-5) keep the item level ladder below.
+Normal items: only the top base of each table below (its last row).
+Daggers (the build's weapon): every base from drop level 61, in the special look: Cinquedea, Hexed Blade, Honed Dagger, Crescent Dagger, Ornate Knife, Midnight Dirk, Ritual Dagger, Plate Piercer, Spectral Kris, Storm Dagger.
+Untiered Normal / Magic / Rare (Normal, identified, or unidentified with no tier) are hidden below the item level where every top mod tier can roll: 82, Wands 80, Staves 80. This also covers the crafting bases and NeverSink's tier 1 rares. Unidentified items with a tier (2-5) keep the item level ladder below.
 
 ## Popular bases (poe.ninja)
 
@@ -638,7 +639,7 @@ Top base an item of that level can be (base drop level <= item level), ties incl
 | 65-76 | Trarthan Cannon (L65, 123.2 pDPS) |
 | 77+ | Infernal Crossbow (L77, 144.8 pDPS) |
 
-### Daggers: physical DPS
+### Daggers: physical DPS (special look)
 
 | Item level | Best |
 |---|---|

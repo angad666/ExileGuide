@@ -97,13 +97,17 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
      weapons by **physical DPS**; caster weapons (wands, staves, sceptres) by **poe.ninja: bases >= 10% of that class's users use**;
    - or it is **worn by >= 2% of characters on poe.ninja** (an important implicit can make a lower base popular).
 3. **Special look** (the main filter's loud cyan armour style): **pure Evasion body armours** and **Evasion/ES hybrid**
-   body armours (added 2026-12-15), helmets, gloves, boots. No weapon is special. Every other shown base: a quiet look without sound.
+   body armours (added 2026-12-15), helmets, gloves, boots, and **daggers** (2026-12-16). Every other shown base: a quiet look
+   without sound. The user (2026-12-16): build bases are just highlighted differently; every other class / defence type
+   follows the same rules, because all bases can be sold.
 4. **NeverSink's tier 1 rare bases are shown** (2026-12-16, `neverSinkT1Rares` in maps-config.json): his
    `$type->rr $tier->t1_top` (item level 82+) and `t1_other` (65-81) rules are copied, with his look, into [[SSS-MAPS]]
    in front of the hide rules. Before this the maps filter hid his T1 rares on non-best bases (e.g. Akoyan Spear,
    Crescent Dagger, Falconer's Jacket). His T2 and lower stay hidden like any other non-best base.
 4b. **Narrowed 2026-12-16 (user)**: **Normal** items only on the **top base of each ladder** (its last band: the best base
-   of the class / defence type), at any item level. **Untiered Magic / Rare** weapons and armour (identified, or
+   of the class / defence type), and only from the T1 item level up ("whites are also only relevant if they can roll t1
+   mods"). **Daggers** (`buildWeapons`, "there should be more daggers"): every dagger base from drop level 61 (Cinquedea,
+   Hexed Blade and all endgame daggers) in the special look, all rarities. **Untiered Normal / Magic / Rare** weapons and armour (Normal, identified, or
    unidentified with no tier shown: `UnidentifiedItemTier <= 1`; shown tiers are 2-5) are hidden below the item level
    where every top mod tier can roll (`t1ItemLevel` in maps-config.json: 82, wands / staves 80; from RePoE's 1.0.0.4
    mods). A `[[SSS-MAPS-T1GATE]]` hide block in front of [[SSS-CRAFT]] does it, so it also covers the craft daggers

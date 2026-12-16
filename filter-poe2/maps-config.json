@@ -8,14 +8,17 @@
   "martialClasses": ["Bows", "Crossbows", "Daggers", "Claws", "Flails", "One Hand Axes", "One Hand Maces", "One Hand Swords", "Quarterstaves", "Spears", "Talismans", "Traps", "Two Hand Axes", "Two Hand Maces", "Two Hand Swords"],
   "casterClasses": ["Wands", "Staves", "Sceptres"],
   "usageOnlyClasses": ["Quivers"],
-  "_special": "the user's own build: pure Evasion body armours and Evasion/ES hybrid body armours, helmets, gloves and boots get the loud style (hybrid body armours added 2026-12-15). No weapon is special.",
+  "_special": "the user's own build: pure Evasion body armours and Evasion/ES hybrid body armours, helmets, gloves and boots get the loud style (hybrid body armours added 2026-12-15); daggers too since 2026-12-16 (no tag = the whole class).",
   "special": [
     { "class": "Body Armours", "tag": "dex_armour" },
     { "class": "Body Armours", "tag": "dex_int_armour" },
     { "class": "Helmets", "tag": "dex_int_armour" },
     { "class": "Gloves", "tag": "dex_int_armour" },
-    { "class": "Boots", "tag": "dex_int_armour" }
+    { "class": "Boots", "tag": "dex_int_armour" },
+    { "class": "Daggers" }
   ],
+  "_buildWeapons": "2026-12-16 (user: 'there should be more daggers'; build = daggers + Evasion/ES gear, 'just highlighted differently, all bases can be sold'): every dagger base from drop level 61 (Cinquedea, Hexed Blade and the endgame daggers) is shown in the special look, not only the top physical DPS one. Still behind the T1 item level gate.",
+  "buildWeapons": [{ "class": "Daggers", "minDropLevel": 61 }],
   "_usage": "poe.ninja build data (filter-poe2/maps-usage.json): a base worn by >= minShare of all characters is shown at every item level; a caster weapon base used by >= casterShare of the characters using that class is best. While the file is missing, caster weapons and quivers use NeverSink's top rare base tier (his rr t1) for that class as a stand-in.",
   "usage": { "file": "maps-usage.json", "minShare": 0.02, "casterShare": 0.10 },
   "_vendorGold": "vendor-gold pickups from filter-poe2/gold.json (2026-12-15). Only this filter: SSS-PoE2 is for levelling.",
@@ -23,7 +26,7 @@
   "_neverSinkT1Rares": "2026-12-16 (user): rares on NeverSink's tier 1 rare bases ($type->rr $tier->t1_top / t1_other, item level 65+) are shown with his own rule and look, copied into [[SSS-MAPS]] in front of the hide rules. His T2 and lower stay hidden like other non-best bases.",
   "neverSinkT1Rares": true,
   "minUnidTier": 4,
-  "_t1ItemLevel": "2026-12-16 (user): 'hide all untiered magic and rare items that cannot roll T1 mods; for unid tiered magic and rare items don't keep this restriction'. Untiered = identified, or unidentified with no tier shown (UnidentifiedItemTier <= 1; tiers shown are 2-5). Level = the highest required level of any prefix/suffix that can spawn on the class (RePoE export of GGG's 1.0.0.4 game data, mods.min.json + base_items.min.json): 82 everywhere (resistances, % physical damage, movement speed...), 80 on wands and staves. A hide gate in front of [[SSS-CRAFT]] and [[SSS-MAPS]], so it also covers the crafting bases and NeverSink's T1 rares; NeverSink's rules above [[0600]] (exotic bases, exceptional quality/sockets, identified top mods, twice corrupted) and the vendor-gold pickups still show. Same day: Normal items only on the top base of each ladder (best for its class / defence type), at any item level.",
+  "_t1ItemLevel": "2026-12-16 (user): 'hide all untiered magic and rare items that cannot roll T1 mods; for unid tiered magic and rare items don't keep this restriction'. Untiered = identified, or unidentified with no tier shown (UnidentifiedItemTier <= 1; tiers shown are 2-5). Level = the highest required level of any prefix/suffix that can spawn on the class (RePoE export of GGG's 1.0.0.4 game data, mods.min.json + base_items.min.json): 82 everywhere (resistances, % physical damage, movement speed...), 80 on wands and staves. A hide gate in front of [[SSS-CRAFT]] and [[SSS-MAPS]], so it also covers the crafting bases and NeverSink's T1 rares; NeverSink's rules above [[0600]] (exotic bases, exceptional quality/sockets, identified top mods, twice corrupted) and the vendor-gold pickups still show. Same day: Normal items only on the top base of each ladder (best for its class / defence type); later that day (user: \"whites are also only relevant if they can roll t1 mods\") Normal items go through the same gate.",
   "t1ItemLevel": { "default": 82, "classes": { "Wands": 80, "Staves": 80 } },
   "untieredUniques": {
     "enabled": true,
