@@ -19,6 +19,10 @@
 //   4. Every other Normal / Magic / Rare weapon or armour is hidden, unless unidentified with UnidentifiedItemTier >=
 //      minUnidTier: those go on to NeverSink's [[0800]] unidentified-tier rules, and what he does not style there gets
 //      the "unid" look from a rule in front of his [[0900]] (so his later hide layers cannot hide them).
+//   5. (user, 2026-12-16) Normal items: only the top base of each ladder (its endgame band), at any item level.
+//      Untiered Magic / Rare (identified, or unidentified without a tier: UnidentifiedItemTier <= 1) below the item
+//      level where every top mod tier can roll (cfg.t1ItemLevel) are hidden by a gate in front of [[SSS-CRAFT]] and
+//      [[SSS-MAPS]]. Unidentified items with a tier (2-5) skip the gate. Vendor-gold pickups (gold.js) still apply.
 // NeverSink's rules above [[0600]] (exotic bases, exceptional quality / sockets, recombinator mods, rare decorators)
 // stay as he has them: they are about the item, not its base.
 const fs = require('fs');
@@ -64,6 +68,32 @@ function neverSinkT1Rules(lines) {
   return out;
 }
 
+// item level at which every top mod tier can roll, per class (cfg.t1ItemLevel)
+const t1Level = (cfg, cls) => (cfg.t1ItemLevel.classes || {})[cls] || cfg.t1ItemLevel.default;
+
+// (user, 2026-12-16) hide untiered Magic / Rare weapons and armour that cannot roll every T1 mod yet. Goes in front of
+// [[SSS-CRAFT]] and [[SSS-MAPS]]; NeverSink's rules above [[0600]] (exotic bases, exceptional quality / sockets,
+// identified top mods, twice corrupted) are about the item and still come first.
+function t1Gate(cfg, gearClasses) {
+  if (!cfg.t1ItemLevel) return [];
+  const byLevel = {};
+  for (const c of gearClasses) (byLevel[t1Level(cfg, c)] = byLevel[t1Level(cfg, c)] || []).push(c);
+  const out = [
+    '#===============================================================================================================',
+    `# [[${MARK}-T1GATE]] Untiered Magic / Rare weapons and armour (identified, or unidentified with no tier) below the item`,
+    '#   level where every top mod tier can roll are hidden. Unidentified items with a tier (2-5) are not. maps-config.json t1ItemLevel.',
+    '#===============================================================================================================',
+    '',
+  ];
+  for (const [lvl, classes] of Object.entries(byLevel)) {
+    for (const [title, conds] of [['identified', ['Identified True']], ['unidentified, no tier', ['Identified False', 'UnidentifiedItemTier <= 1']]]) {
+      out.push(`Hide # ${MARK} T1GATE ${title}, item level below ${lvl}`, ...conds.map((c) => `\t${c}`), '\tRarity Magic Rare',
+        `\tItemLevel < ${lvl}`, `\tClass == ${q(classes)}`, ...cfg.styles.hidden.map((l) => `\t${l}`), '');
+    }
+  }
+  return out;
+}
+
 const isSpecial = (cfg, b) => cfg.special.some((s) => s.class === b.class && defenceTag(b) === s.tag);
 
 // NeverSink's top rare base tier ($type->rr $tier->t1_top), switched on or not at this strictness
@@ -97,12 +127,12 @@ function rule(cfg, title, conds, rarity, style) {
 }
 
 // one rule per rarity for a list of bases of one class, split into special / normal look
-function showRules(cfg, title, cls, bases, extra = []) {
+function showRules(cfg, title, cls, bases, extra = [], rarities = cfg.rarities) {
   const out = [];
   for (const [kind, list] of [['special', bases.filter((b) => isSpecial(cfg, b))], ['best', bases.filter((b) => !isSpecial(cfg, b))]]) {
     if (!list.length) continue;
     const names = [...new Set(list.map((b) => b.name))].sort();
-    for (const r of cfg.rarities) out.push(...rule(cfg, `${title}${kind === 'special' ? ' SPECIAL' : ''}`, [...extra, `Class == "${cls}"`, `BaseType == ${q(names)}`], r, cfg.styles[kind][r]));
+    for (const r of rarities) out.push(...rule(cfg, `${title}${kind === 'special' ? ' SPECIAL' : ''}`, [...extra, `Class == "${cls}"`, `BaseType == ${q(names)}`], r, cfg.styles[kind][r]));
   }
   return out;
 }
@@ -150,10 +180,15 @@ function main() {
   for (const { g, bands, provisional } of results) {
     block.push(`# ${g.label}`);
     if (provisional.length) block.push(...showRules(cfg, `${g.id} NEW-UNRANKED`, g.class, provisional));
+    // Magic / Rare on the item level ladder (untiered ones below the T1 item level never get here: gate)
+    const mr = cfg.rarities.filter((r) => r !== 'Normal');
     for (const band of bands) {
       block.push(...showRules(cfg, `${g.id} IL${band.from}${band.to ? '-' + band.to : '+'} BEST`, g.class,
-        band.best.concat(band.second), [`ItemLevel >= ${band.from}`, ...(band.to ? [`ItemLevel <= ${band.to}`] : [])]));
+        band.best.concat(band.second), [`ItemLevel >= ${band.from}`, ...(band.to ? [`ItemLevel <= ${band.to}`] : [])], mr));
     }
+    // Normal: only the top base of the class / defence type (user, 2026-12-16), at any item level
+    const end = bands[bands.length - 1];
+    if (end && cfg.rarities.includes('Normal')) block.push(...showRules(cfg, `${g.id} TOP`, g.class, end.best.concat(end.second), [], ['Normal']));
   }
   const byClass = (list) => list.reduce((m, x) => ((m[x.b.class] = m[x.b.class] || []).push(x.b), m), {});
   for (const [cls, list] of Object.entries(byClass(caster))) block.push(`# ${cls}: used by >= ${cfg.usage.casterShare * 100}% of its users (poe.ninja)`, ...showRules(cfg, `${cls} CASTER-USAGE`, cls, list));
@@ -182,7 +217,7 @@ function main() {
   if (at900 < 0 || at600 < 0 || at900 < at600) throw new Error('NeverSink [[0600]] / [[0900]] sections not found: his layout changed, check build-maps.js');
   lines.splice(at900, 0, ...unid, '');
   const cb = craft.craftBlock(eligible); // crafting starter bases first: they win over the best-base rules and the hide rules
-  lines.splice(at600, 0, ...cb.lines, ...block);
+  lines.splice(at600, 0, ...t1Gate(cfg, gearClasses), ...cb.lines, ...block);
 
   const gold = cfg.vendorGold ? addGoldRules(lines) : { lines, rules: 0 };
   const report = renderReport(cfg, ns, results, { pop, caster, standIn, usage, usageFile }, game.patch) + (gold.rules ? goldReport().join('\n') : '');
@@ -211,6 +246,8 @@ function renderReport(cfg, ns, results, u, patch) {
     `Every other Normal / Magic / Rare weapon or armour is hidden unless it is unidentified with tier ${cfg.minUnidTier}+. Jewellery follows NeverSink.`,
     `Stats: GGG's game data ${patch || '?'}. Special look: ${cfg.special.map((s) => `${s.class} ${s.tag}`).join(', ')}.`,
     ...(cfg.neverSinkT1Rares ? ['Also shown: rares on NeverSink\'s tier 1 rare bases (item level 65+), with his own rule and look (his `$type->rr $tier->t1_top` / `t1_other` list).'] : []),
+    'Normal items: only the top base of each table below (its last row), at any item level.',
+    ...(cfg.t1ItemLevel ? [`Untiered Magic / Rare (identified, or unidentified with no tier) are hidden below the item level where every top mod tier can roll: ${cfg.t1ItemLevel.default}${Object.entries(cfg.t1ItemLevel.classes || {}).map(([c, l]) => `, ${c} ${l}`).join('')}. This also covers the crafting bases and NeverSink's tier 1 rares. Unidentified items with a tier (2-5) keep the item level ladder below.`] : []),
     '',
     '## Popular bases (poe.ninja)',
     '',

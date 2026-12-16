@@ -23,6 +23,8 @@
   "_neverSinkT1Rares": "2026-12-16 (user): rares on NeverSink's tier 1 rare bases ($type->rr $tier->t1_top / t1_other, item level 65+) are shown with his own rule and look, copied into [[SSS-MAPS]] in front of the hide rules. His T2 and lower stay hidden like other non-best bases.",
   "neverSinkT1Rares": true,
   "minUnidTier": 4,
+  "_t1ItemLevel": "2026-12-16 (user): 'hide all untiered magic and rare items that cannot roll T1 mods; for unid tiered magic and rare items don't keep this restriction'. Untiered = identified, or unidentified with no tier shown (UnidentifiedItemTier <= 1; tiers shown are 2-5). Level = the highest required level of any prefix/suffix that can spawn on the class (RePoE export of GGG's 1.0.0.4 game data, mods.min.json + base_items.min.json): 82 everywhere (resistances, % physical damage, movement speed...), 80 on wands and staves. A hide gate in front of [[SSS-CRAFT]] and [[SSS-MAPS]], so it also covers the crafting bases and NeverSink's T1 rares; NeverSink's rules above [[0600]] (exotic bases, exceptional quality/sockets, identified top mods, twice corrupted) and the vendor-gold pickups still show. Same day: Normal items only on the top base of each ladder (best for its class / defence type), at any item level.",
+  "t1ItemLevel": { "default": 82, "classes": { "Wands": 80, "Staves": 80 } },
   "untieredUniques": {
     "enabled": true,
     "style": [

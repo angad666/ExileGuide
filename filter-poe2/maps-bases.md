@@ -4,6 +4,8 @@
 Every other Normal / Magic / Rare weapon or armour is hidden unless it is unidentified with tier 4+. Jewellery follows NeverSink.
 Stats: GGG's game data 1.0.0.4.3. Special look: Body Armours dex_armour, Body Armours dex_int_armour, Helmets dex_int_armour, Gloves dex_int_armour, Boots dex_int_armour.
 Also shown: rares on NeverSink's tier 1 rare bases (item level 65+), with his own rule and look (his `$type->rr $tier->t1_top` / `t1_other` list).
+Normal items: only the top base of each table below (its last row), at any item level.
+Untiered Magic / Rare (identified, or unidentified with no tier) are hidden below the item level where every top mod tier can roll: 82, Wands 80, Staves 80. This also covers the crafting bases and NeverSink's tier 1 rares. Unidentified items with a tier (2-5) keep the item level ladder below.
 
 ## Popular bases (poe.ninja)
 
