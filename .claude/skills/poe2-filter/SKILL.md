@@ -114,9 +114,11 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
    (their 75-81 band now only shows tiered unid ones) and NeverSink's T1 rares. **Unidentified tier 3+ skips the
    gate** (tier 2 is gated too since 2026-12-17, `t1ItemLevel.unidTierMax` = 2) (the item-level ladder still applies to them). NeverSink's rules above [[0600]] and the vendor-gold pickups
    (which gold.js puts in front of the gate) still show. Jewellery unchanged (NeverSink).
-5. **Every other Normal / Magic / Rare weapon or armour is hidden**, unless **unidentified with UnidentifiedItemTier >= 4**
-   (higher = better, 5 is the top). Those go on to NeverSink's [[0800]] unidentified-tier rules; what he does not style
-   there gets the `unid` look from a rule in front of his [[0900]] (before his later hide layers).
+5. **Every other Normal / Magic / Rare weapon or armour is hidden.** **Unidentified tier 4-5** (`minUnidTier`) shows
+   only on the **top 2 bases of each class / defence type** on the item-level ladder (user, 2026-12-17: "t4 and 5
+   shouldn't show on any base, only the top 2 of each offence/defence class"; before that tier 4+ went on to NeverSink's
+   [[0800]] rules on any base). Look: special on build bases, else `unid`. Daggers still show every base from drop level
+   61 (buildWeapons), any tier.
 
 Checks: outside the [[SSS-MAPS]] block, the unid block and the untiered-unique rule, the output equals
 `applyStrictness(neversink-soft.filter, 'STRICT')` with GGG's fixes (2026-12-14: identical except the two names the game
