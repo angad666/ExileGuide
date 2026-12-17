@@ -6,7 +6,7 @@ Stats: GGG's game data 1.0.0.4.3. Special look: Body Armours dex_armour, Body Ar
 Also shown: rares on NeverSink's tier 1 rare bases (item level 65+), with his own rule and look (his `$type->rr $tier->t1_top` / `t1_other` list).
 Normal items: only the top base of each table below (its last row).
 Daggers (the build's weapon): every base from drop level 61, in the special look: Cinquedea, Hexed Blade, Honed Dagger, Crescent Dagger, Ornate Knife, Midnight Dirk, Ritual Dagger, Plate Piercer, Spectral Kris, Storm Dagger.
-Untiered Normal / Magic / Rare (Normal, identified, or unidentified with no tier) are hidden below the item level where every top mod tier can roll: 82, Wands 80, Staves 80. This also covers the crafting bases and NeverSink's tier 1 rares. Unidentified items with a tier (2-5) keep the item level ladder below.
+Untiered Normal / Magic / Rare (Normal, identified, or unidentified tier 2 or lower) are hidden below the item level where every top mod tier can roll: 82, Wands 80, Staves 80. This also covers the crafting bases and NeverSink's tier 1 rares. Unidentified tier 3+ keeps the item level ladder below.
 
 ## Popular bases (poe.ninja)
 

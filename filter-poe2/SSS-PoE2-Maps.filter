@@ -1,7 +1,7 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.0b.2026.350.5 (poe2-profile LnlDQocB) at STRICT
 # + [[SSS-CRAFT]] crafting starter bases (filter-poe2/craft-bases.json): Storm Dagger, Hexed Blade, Cinquedea.
-# + [[SSS-MAPS]] best weapon / armour bases of every class, the rest hidden unless unidentified tier 4+. Built 2026-12-16T13:21:06Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class, the rest hidden unless unidentified tier 4+. Built 2026-12-17T00:26:32Z.
 #   Bases from poe2db (2026-12-16), stats from GGG's game data 1.0.0.4.3; usage: none yet.
 # + [[SSS-GOLD]] 8 vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -699,8 +699,8 @@ Show # $type->decorators->rareeg $tier->corruptedraresimplicit !exotics_corrupth
 	Continue
 
 #===============================================================================================================
-# [[SSS-MAPS-T1GATE]] Untiered Normal / Magic / Rare weapons and armour (Normal, identified, or unidentified with no tier) below the item
-#   level where every top mod tier can roll are hidden. Unidentified items with a tier (2-5) are not. maps-config.json t1ItemLevel.
+# [[SSS-MAPS-T1GATE]] Untiered Normal / Magic / Rare weapons and armour (Normal, identified, or unidentified tier <= 2) below the item
+#   level where every top mod tier can roll are hidden. Unidentified tier 3+ is not. maps-config.json t1ItemLevel.
 #===============================================================================================================
 
 Hide # SSS-MAPS T1GATE Normal, item level below 80
@@ -720,9 +720,9 @@ Hide # SSS-MAPS T1GATE identified, item level below 80
 	SetBorderColor 0 0 0 0
 	SetBackgroundColor 20 20 0 0
 
-Hide # SSS-MAPS T1GATE unidentified, no tier, item level below 80
+Hide # SSS-MAPS T1GATE unidentified, tier 2 or lower, item level below 80
 	Identified False
-	UnidentifiedItemTier <= 1
+	UnidentifiedItemTier <= 2
 	Rarity Magic Rare
 	ItemLevel < 80
 	Class == "Wands" "Staves"
@@ -758,11 +758,11 @@ Hide # SSS-MAPS T1GATE identified, item level below 82
 	SetBorderColor 0 0 0 0
 	SetBackgroundColor 20 20 0 0
 
-Show # SSS-GOLD Rare vendor-gold pickup (would be hidden by: SSS-MAPS T1GATE unidentified, no tier, item level below 82)
+Show # SSS-GOLD Rare vendor-gold pickup (would be hidden by: SSS-MAPS T1GATE unidentified, tier 2 or lower, item level below 82)
 	Rarity Rare
 	Class == "Daggers"
 	Identified False
-	UnidentifiedItemTier <= 1
+	UnidentifiedItemTier <= 2
 	ItemLevel < 82
 	SetFontSize 34
 	SetTextColor 255 255 119 255
@@ -770,9 +770,9 @@ Show # SSS-GOLD Rare vendor-gold pickup (would be hidden by: SSS-MAPS T1GATE uni
 	SetBackgroundColor 60 38 0 230
 	MinimapIcon 2 Yellow Hexagon
 
-Hide # SSS-MAPS T1GATE unidentified, no tier, item level below 82
+Hide # SSS-MAPS T1GATE unidentified, tier 2 or lower, item level below 82
 	Identified False
-	UnidentifiedItemTier <= 1
+	UnidentifiedItemTier <= 2
 	Rarity Magic Rare
 	ItemLevel < 82
 	Class == "Body Armours" "Helmets" "Gloves" "Boots" "Tower Shields" "Crest Shields" "Targes" "Bucklers" "Foci" "Bows" "Crossbows" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Traps" "Two Hand Axes" "Two Hand Maces" "Two Hand Swords" "Sceptres" "Quivers"

@@ -111,8 +111,8 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
    unidentified with no tier shown: `UnidentifiedItemTier <= 1`; shown tiers are 2-5) are hidden below the item level
    where every top mod tier can roll (`t1ItemLevel` in maps-config.json: 82, wands / staves 80; from RePoE's 1.0.0.4
    mods). A `[[SSS-MAPS-T1GATE]]` hide block in front of [[SSS-CRAFT]] does it, so it also covers the craft daggers
-   (their 75-81 band now only shows tiered unid ones) and NeverSink's T1 rares. **Unidentified items with a tier skip the
-   gate** (the item-level ladder still applies to them). NeverSink's rules above [[0600]] and the vendor-gold pickups
+   (their 75-81 band now only shows tiered unid ones) and NeverSink's T1 rares. **Unidentified tier 3+ skips the
+   gate** (tier 2 is gated too since 2026-12-17, `t1ItemLevel.unidTierMax` = 2) (the item-level ladder still applies to them). NeverSink's rules above [[0600]] and the vendor-gold pickups
    (which gold.js puts in front of the gate) still show. Jewellery unchanged (NeverSink).
 5. **Every other Normal / Magic / Rare weapon or armour is hidden**, unless **unidentified with UnidentifiedItemTier >= 4**
    (higher = better, 5 is the top). Those go on to NeverSink's [[0800]] unidentified-tier rules; what he does not style

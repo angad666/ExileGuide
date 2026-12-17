@@ -77,17 +77,19 @@ const t1Level = (cfg, cls) => (cfg.t1ItemLevel.classes || {})[cls] || cfg.t1Item
 // identified top mods, twice corrupted) are about the item and still come first.
 function t1Gate(cfg, gearClasses) {
   if (!cfg.t1ItemLevel) return [];
+  // unidentified items up to this tier count as untiered (1 = no tier shown; user 2026-12-17: tier 2 too)
+  const unidMax = cfg.t1ItemLevel.unidTierMax || 1;
   const byLevel = {};
   for (const c of gearClasses) (byLevel[t1Level(cfg, c)] = byLevel[t1Level(cfg, c)] || []).push(c);
   const out = [
     '#===============================================================================================================',
-    `# [[${MARK}-T1GATE]] Untiered Normal / Magic / Rare weapons and armour (Normal, identified, or unidentified with no tier) below the item`,
-    '#   level where every top mod tier can roll are hidden. Unidentified items with a tier (2-5) are not. maps-config.json t1ItemLevel.',
+    `# [[${MARK}-T1GATE]] Untiered Normal / Magic / Rare weapons and armour (Normal, identified, or unidentified tier <= ${unidMax}) below the item`,
+    `#   level where every top mod tier can roll are hidden. Unidentified tier ${unidMax + 1}+ is not. maps-config.json t1ItemLevel.`,
     '#===============================================================================================================',
     '',
   ];
   for (const [lvl, classes] of Object.entries(byLevel)) {
-    for (const [title, conds, rar] of [['Normal', [], 'Normal'], ['identified', ['Identified True'], 'Magic Rare'], ['unidentified, no tier', ['Identified False', 'UnidentifiedItemTier <= 1'], 'Magic Rare']]) {
+    for (const [title, conds, rar] of [['Normal', [], 'Normal'], ['identified', ['Identified True'], 'Magic Rare'], [`unidentified, tier ${unidMax} or lower`, ['Identified False', `UnidentifiedItemTier <= ${unidMax}`], 'Magic Rare']]) {
       out.push(`Hide # ${MARK} T1GATE ${title}, item level below ${lvl}`, ...conds.map((c) => `\t${c}`), `\tRarity ${rar}`,
         `\tItemLevel < ${lvl}`, `\tClass == ${q(classes)}`, ...cfg.styles.hidden.map((l) => `\t${l}`), '');
     }
@@ -256,7 +258,7 @@ function renderReport(cfg, ns, results, u, patch) {
     ...(cfg.neverSinkT1Rares ? ['Also shown: rares on NeverSink\'s tier 1 rare bases (item level 65+), with his own rule and look (his `$type->rr $tier->t1_top` / `t1_other` list).'] : []),
     'Normal items: only the top base of each table below (its last row).',
     ...(u.build || []).map((w) => `${w.class} (the build's weapon): every base from drop level ${w.minDropLevel}, in the special look: ${w.bases.map((b) => b.name).join(', ')}.`),
-    ...(cfg.t1ItemLevel ? [`Untiered Normal / Magic / Rare (Normal, identified, or unidentified with no tier) are hidden below the item level where every top mod tier can roll: ${cfg.t1ItemLevel.default}${Object.entries(cfg.t1ItemLevel.classes || {}).map(([c, l]) => `, ${c} ${l}`).join('')}. This also covers the crafting bases and NeverSink's tier 1 rares. Unidentified items with a tier (2-5) keep the item level ladder below.`] : []),
+    ...(cfg.t1ItemLevel ? [`Untiered Normal / Magic / Rare (Normal, identified, or unidentified tier ${cfg.t1ItemLevel.unidTierMax || 1} or lower) are hidden below the item level where every top mod tier can roll: ${cfg.t1ItemLevel.default}${Object.entries(cfg.t1ItemLevel.classes || {}).map(([c, l]) => `, ${c} ${l}`).join('')}. This also covers the crafting bases and NeverSink's tier 1 rares. Unidentified tier ${(cfg.t1ItemLevel.unidTierMax || 1) + 1}+ keeps the item level ladder below.`] : []),
     '',
     '## Popular bases (poe.ninja)',
     '',
