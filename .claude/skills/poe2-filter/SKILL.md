@@ -184,6 +184,11 @@ Before a patch GGG posts "Item Filter Information" (class splits, new, renamed, 
   works from a page on the wiki). Its `drop_enabled` said 0 for Arcing, Barbarous, Reaching, Warding Quarterstaff
   on launch day (poe2db and trade still list them; not acted on).
 
+Renames that GGG only mentions in ordinary patch notes (no Item Filter Information post) can be added by hand as a
+post file in the same format: `filter-poe2/ggg/post-12865.txt` (1.0.0c, 2026-12-17: Crimson Copper / Leather / Silver
+-> Sanguar Resin / Thread / Oil). Check the new names in `gamedata-names.txt` first. NeverSink's 1.0.1a already had
+them, so it was a no-op that day; it is there for the gap between a patch and his update.
+
 Why it matters: an unknown BaseType or Class can stop the game loading the filter. On 1.0 launch day (2026-12-11)
 NeverSink's 1.0.0 still named 88 removed items (611 times) and the old "Shields" class (86 times; now Tower Shields,
 Crest Shields, Targes), and 18 of our highlighted bases had been removed. NeverSink replied on the post that he was
