@@ -1,0 +1,5 @@
+# GGG "1.0.0c Patch Notes" (2026-12-17T00:06:01+00:00), renames only (added by hand: not an Item Filter Information post)
+# https://pathofexile2.com/community/post/12865  "Crimson Copper has been renamed to Sanguar Resin" etc.
+# Checked against the 1.0.0c game data (gamedata-names.txt): the Sanguar names exist, the Crimson ones are gone.
+# C:<old class>><new classes>  S:<class>=<bases>  N:<class>=<new gear items>  R:<old>><new>|...  X:<removed>|...
+R:Crimson Copper>Sanguar Resin|Crimson Leather>Sanguar Thread|Crimson Silver>Sanguar Oil

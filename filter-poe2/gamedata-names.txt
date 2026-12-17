@@ -1,4 +1,4 @@
-# patch 1.0.0.4.3: every item name in GGG's BaseItemTypes (fetch-gamedata.js)
+# patch 1.0.0.5: every item name in GGG's BaseItemTypes (fetch-gamedata.js)
 "O' Eternal"
 "The Kiss Goodnight"
 "The Nameless Play"
@@ -819,10 +819,7 @@ Crest of Ezomyr
 Crest of the Elderslayers
 Crested Golden Idol
 Crimson Amulet
-Crimson Copper
 Crimson Iron
-Crimson Leather
-Crimson Silver
 Crimson Watchstone
 Critical Wand
 Crone Knife
@@ -3814,6 +3811,9 @@ Sandstorm
 Sandsworn Cuirass
 Sandsworn Sandals
 Sandsworn Tiara
+Sanguar Oil
+Sanguar Resin
+Sanguar Thread
 Sanguar Vault Key
 Sanguine Iron
 Sanguine Revelry

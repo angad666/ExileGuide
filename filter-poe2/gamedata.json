@@ -1,5 +1,5 @@
-{"patch": "1.0.0.4.3", "fetched": "2026-12-15T22:20:36.830Z",
-"source": "GGG patch CDN https://patch-poe2.poecdn.com/1.0.0.4.3/Bundles2/ (game data: BaseItemTypes, WeaponTypes, ArmourTypes)",
+{"patch": "1.0.0.5", "fetched": "2026-12-17T02:52:49.710Z",
+"source": "GGG patch CDN https://patch-poe2.poecdn.com/1.0.0.5/Bundles2/ (game data: BaseItemTypes, WeaponTypes, ArmourTypes)",
 "bases": [
 {"class":"Body Armours","name":"Chain Mail","id":"Metadata/Items/Armours/BodyArmours/FourBodyStrDex1","dropLevel":1,"tags":["str_dex_armour","ezomyte_basetype"],"armour":25,"evasion":16,"es":null},
 {"class":"Body Armours","name":"Garment","id":"Metadata/Items/Armours/BodyArmours/FourBodyStrDexIntBase","dropLevel":1,"tags":["str_dex_int_armour"],"armour":null,"evasion":null,"es":null},
@@ -440,7 +440,6 @@
 {"class":"Boots","name":"Runemastered Hunting Shoes","id":"Metadata/Items/Armours/Boots/FourBootsDexInt3VerisiumUnique1","dropLevel":40,"tags":["dex_int_armour","vaal_basetype","runeforged"],"armour":null,"evasion":70,"es":23},
 {"class":"Boots","name":"Runemastered Lizardscale Boots","id":"Metadata/Items/Armours/Boots/FourBootsDex5VerisiumUnique1","dropLevel":40,"tags":["dex_armour","vaal_basetype","runeforged"],"armour":null,"evasion":99,"es":null},
 {"class":"Boots","name":"Runemastered Stacked Sabatons","id":"Metadata/Items/Armours/Boots/FourBootsStrDex3VerisiumUnique1","dropLevel":40,"tags":["str_dex_armour","vaal_basetype","runeforged"],"armour":173,"evasion":155,"es":null},
-{"class":"Boots","name":"Runemastered Studded Boots","id":"Metadata/Items/Armours/Boots/FourBootsDex4VerisiumUnique1","dropLevel":40,"tags":["dex_armour","maraketh_basetype","runeforged"],"armour":null,"evasion":113,"es":null},
 {"class":"Boots","name":"Runemastered Trimmed Greaves","id":"Metadata/Items/Armours/Boots/FourBootsStr4VerisiumUnique1","dropLevel":40,"tags":["str_armour","maraketh_basetype","runeforged"],"armour":79,"evasion":null,"es":null},
 {"class":"Boots","name":"Adherent Leggings","id":"Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel","dropLevel":45,"tags":["str_int_armour"],"armour":96,"evasion":null,"es":28},
 {"class":"Boots","name":"Bound Boots","id":"Metadata/Items/Armours/Boots/FourBootsDex2Cruel","dropLevel":45,"tags":["dex_armour"],"armour":null,"evasion":157,"es":null},
@@ -460,6 +459,7 @@
 {"class":"Boots","name":"Steelpoint Shoes","id":"Metadata/Items/Armours/Boots/FourBootsDexInt4","dropLevel":45,"tags":["dex_int_armour","karui_basetype"],"armour":null,"evasion":86,"es":28},
 {"class":"Boots","name":"Wayfarer Shoes","id":"Metadata/Items/Armours/Boots/FourBootsDexInt1Cruel","dropLevel":45,"tags":["dex_int_armour"],"armour":null,"evasion":86,"es":28},
 {"class":"Boots","name":"Weaver Leggings","id":"Metadata/Items/Armours/Boots/FourBootsStrInt4","dropLevel":45,"tags":["str_int_armour","karui_basetype"],"armour":96,"evasion":null,"es":28},
+{"class":"Boots","name":"Runemastered Studded Boots","id":"Metadata/Items/Armours/Boots/FourBootsDex4VerisiumUnique1","dropLevel":48,"tags":["dex_armour","maraketh_basetype","runeforged"],"armour":null,"evasion":133,"es":null},
 {"class":"Boots","name":"Bangled Sandals","id":"Metadata/Items/Armours/Boots/FourBootsInt3Cruel","dropLevel":51,"tags":["int_armour"],"armour":null,"evasion":null,"es":56},
 {"class":"Boots","name":"Bound Leggings","id":"Metadata/Items/Armours/Boots/FourBootsStrInt2Cruel","dropLevel":51,"tags":["str_int_armour"],"armour":107,"evasion":null,"es":31},
 {"class":"Boots","name":"Goldwork Sabatons","id":"Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel","dropLevel":51,"tags":["str_dex_armour"],"armour":107,"evasion":97,"es":null},
