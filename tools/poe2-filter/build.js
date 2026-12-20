@@ -142,6 +142,30 @@ function renderReport(cfg, ns, results, gamePatch) {
   return lines.join('\n');
 }
 
+// cfg.hideTiers: regexes on a rule's first line ("$type->uniques $tier->hideable"). Each live Show rule that matches
+// becomes a Hide rule without sound, beam or minimap icon, the way FilterBlade hides a tier. A regex that matches
+// no live Show rule fails the build: NeverSink renamed or dropped the tier, so the config needs a look.
+function hideTiers(text, list) {
+  if (!list || !list.length) return text;
+  const eol = text.includes('\r\n') ? '\r\n' : '\n';
+  const lines = text.split(eol);
+  const res = list.map((s) => ({ s, re: new RegExp(s), n: 0 }));
+  const FX = /^\s*(PlayAlertSound|PlayAlertSoundPositional|CustomAlertSound|MinimapIcon|PlayEffect)\b/;
+  for (let i = 0; i < lines.length; i++) {
+    if (!/^Show\b/.test(lines[i])) continue;
+    const r = res.find((x) => x.re.test(lines[i]));
+    if (!r) continue;
+    r.n++;
+    lines[i] = lines[i].replace(/^Show/, 'Hide') + ' !sss_hidden_tier';
+    for (let j = i + 1; j < lines.length && lines[j].trim() !== '' && !/^#?(Show|Hide|Minimal)\b/.test(lines[j]); j++) {
+      if (FX.test(lines[j])) lines[j] = '#' + lines[j];
+    }
+  }
+  const none = res.filter((x) => !x.n).map((x) => x.s);
+  if (none.length) throw new Error(`hideTiers: no live NeverSink rule matches ${none.join(', ')} (his tiers changed?)`);
+  return lines.join(eol);
+}
+
 // Shared by build.js and build-maps.js: config checks, bases, and NeverSink's filter at cfg.strictness with GGG's
 // patch fixes and the untiered-unique rule. Returns lines (no header yet) and what the caller needs to add its block.
 function prepare(cfg) {
@@ -160,7 +184,7 @@ function prepare(cfg) {
   // GGG's patch data first: NeverSink's filter may still name removed items or split classes
   // cfg.stricterRules: [{ match: <regex on the rule's first line>, levels: n }] puts those NeverSink rules n levels stricter
   const steps = (cfg.stricterRules || []).map((s) => [new RegExp(s.match), s.levels]);
-  const strict = applyStrictness(soft, cfg.strictness, steps);
+  const strict = hideTiers(applyStrictness(soft, cfg.strictness, steps), cfg.hideTiers);
   // then the game's own item list: names neither GGG's post nor NeverSink has caught up with yet
   const unknown = game.names ? [...unknownNames(strict, game.names)].filter((n) => !ggg.renamed[n] && !ggg.removed.has(n)) : [];
   if (unknown.length) console.log(`Not in the game data ${game.patch}, taken out of NeverSink's part: ${unknown.join(', ')}`);

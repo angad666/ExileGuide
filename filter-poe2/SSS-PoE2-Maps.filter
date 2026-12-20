@@ -1,7 +1,7 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.2.2026.354.1 (poe2-profile LnlDQocB) at STRICT
 # + [[SSS-CRAFT]] crafting starter bases (filter-poe2/craft-bases.json): Storm Dagger, Hexed Blade, Cinquedea.
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-20T06:03:15Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-20T13:26:21Z.
 #   Bases from poe2db (2026-12-20), stats from GGG's game data 1.0.0.5.3; usage: none yet.
 # + [[SSS-GOLD]] 8 vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -32484,16 +32484,16 @@ Show # %H5 $type->currency $tier->d !currency_d
 	PlayEffect White
 	MinimapIcon 2 White Circle
 
-Show # %H3 $type->currency $tier->e !currency_e
+Hide # %H3 $type->currency $tier->e !currency_e !sss_hidden_tier
 	Class == "Incubators" "Stackable Currency"
 	BaseType == "Lesser Jeweller's Orb" "Orb of Transmutation"
 	SetFontSize 40
 	SetTextColor 240 207 132
 	SetBorderColor 240 207 132
-	PlayEffect White Temp
-	MinimapIcon 2 Grey Circle
+#	PlayEffect White Temp
+#	MinimapIcon 2 Grey Circle
 
-Show # %H3 $type->currency $tier->supplymagic !currency_supply2
+Hide # %H3 $type->currency $tier->supplymagic !currency_supply2 !sss_hidden_tier
 	Class == "Incubators" "Stackable Currency"
 	BaseType == "Orb of Augmentation"
 	SetFontSize 38
@@ -32564,16 +32564,16 @@ Show # %H6 $type->currency->emotions $tier->c !currency_c
 	PlayEffect White
 	MinimapIcon 1 Yellow Circle
 
-Show # %H5 $type->currency->emotions $tier->d !currency_d
+Hide # %H5 $type->currency->emotions $tier->d !currency_d !sss_hidden_tier
 	Class == "Stackable Currency"
 	BaseType == "Ancient Diluted Liquid Ire" "Diluted Liquid Ire"
 	SetFontSize 40
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 240 180 100 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
+#	PlayAlertSound 2 300
+#	PlayEffect White
+#	MinimapIcon 2 White Circle
 
 #Show # %H4 $type->currency->emotions $tier->e !currency_e
 #	Class == "Stackable Currency"
@@ -32648,16 +32648,16 @@ Show # %H6 $type->currency->catalysts $tier->c !currency_c
 	PlayEffect White
 	MinimapIcon 1 Yellow Circle
 
-Show # %HS4 $type->currency->catalysts $tier->d !currency_d
+Hide # %HS4 $type->currency->catalysts $tier->d !currency_d !sss_hidden_tier
 	Class == "Stackable Currency"
 	BaseType == "Refined Adaptive Catalyst"
 	SetFontSize 40
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 240 180 100 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
+#	PlayAlertSound 2 300
+#	PlayEffect White
+#	MinimapIcon 2 White Circle
 
 #Show # %HS2 $type->currency->catalysts $tier->e !currency_e
 #	Class == "Stackable Currency"
@@ -32744,14 +32744,14 @@ Show # %H5 $type->currency->essence $tier->d !currency_d
 	PlayEffect White
 	MinimapIcon 2 White Circle
 
-Show # %H4 $type->currency->essence $tier->e !currency_e
+Hide # %H4 $type->currency->essence $tier->e !currency_e !sss_hidden_tier
 	Class == "Stackable Currency"
 	BaseType == "Greater Essence of the Mind"
 	SetFontSize 40
 	SetTextColor 240 207 132
 	SetBorderColor 240 207 132
-	PlayEffect White Temp
-	MinimapIcon 2 Grey Circle
+#	PlayEffect White Temp
+#	MinimapIcon 2 Grey Circle
 
 Hide # $type->currency->essence $tier->exhide !utility_minimize
 	Class == "Stackable Currency"
@@ -32819,16 +32819,16 @@ Show # %H6 $type->currency->omen $tier->c !currency_c
 	PlayEffect White
 	MinimapIcon 1 Yellow Circle
 
-Show # %H5 $type->currency->omen $tier->d !currency_d
+Hide # %H5 $type->currency->omen $tier->d !currency_d !sss_hidden_tier
 	Class == "Omen"
 	BaseType == "Omen of the Sovereign"
 	SetFontSize 40
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 240 180 100 255
-	PlayAlertSound 2 300
-	PlayEffect White
-	MinimapIcon 2 White Circle
+#	PlayAlertSound 2 300
+#	PlayEffect White
+#	MinimapIcon 2 White Circle
 
 #Show # %H4 $type->currency->omen $tier->e !currency_e
 #	Class == "Omen"
@@ -33112,14 +33112,14 @@ Show # %H5 $type->uniques $tier->t3 !uniques_b
 #   [2906] Tier 4 uniques
 #------------------------------------
 
-Show # %H4 $type->uniques $tier->hideable !uniques_c
+Hide # %H4 $type->uniques $tier->hideable !uniques_c !sss_hidden_tier
 	Rarity Unique
 	BaseType == "Acrid Wand" "Aged Cuffs" "Ancient Mail" "Arcane Raiment" "Arced Blade" "Artillery Bow" "Ashen Staff" "Attuned Wand" "Barbed Spear" "Barricade Tower Shield" "Barrier Quarterstaff" "Bastard Sword" "Beaded Circlet" "Blazon Crest Shield" "Blunt Quiver" "Bold Sabatons" "Bone Raiment" "Bone Wand" "Braced Sabatons" "Braced Tower Shield" "Buckled Wraps" "Burnished Gauntlets" "Chain Mail" "Changeling Talisman" "Chieftain Cuirass" "Chiming Staff" "Clasped Sceptre" "Cleric Vestments" "Cloaked Mail" "Covered Sabatons" "Cowled Helm" "Crescent Quarterstaff" "Crescent Targe" "Crone Knife" "Crumbling Maul" "Crystal Focus" "Cultist Crown" "Cultist Greathammer" "Death Mask" "Destroyer Mitts" "Doubled Gauntlets" "Druidic Staff" "Dualstring Bow" "Dyad Crossbow" "Effigial Tower Shield" "Elementalist Robe" "Elite Greathelm" "Emblem Crest Shield" "Embossed Boots" "Emerald Ring" "Engraved Focus" "Execratus Hammer" "Familial Talisman" "Feathered Robe" "Feathered Tiara" "Felled Greatclub" "Fire Quiver" "Firm Bracers" "Forge Maul" "Frayed Shoes" "Frigid Wand" "Full Plate" "Galvanic Wand" "Gelid Staff" "Gladiator Armour" "Goliath Greathelm" "Gothic Quarterstaff" "Guarded Helm" "Havoc Raiment" "Helix Spear" "Hermit Garb" "Hewn Mask" "Hexer's Robe" "Hooded Mask" "Horned Crown" "Hunter Hood" "Hunting Spear" "Intricate Gloves" "Iron Buckler" "Iron Cuirass" "Ironhead Spear" "Jingling Crest Shield" "Kalguuran Cuffs" "Kalguuran Forgehammer" "Keth Raiment" "Laced Boots" "Laminate Buckler" "Layered Gauntlets" "Leather Buckler" "Leatherbound Hood" "Linen Wraps" "Lizardscale Boots" "Loaded Belt" "Long Quarterstaff" "Lumbering Talisman" "Mail Sabatons" "Mail Vestments" "Makeshift Crossbow" "Marabout Garb" "Maraketh Cuirass" "Monument Greaves" "Nettle Talisman" "Omen Sceptre" "Ornate Buckler" "Painted Tower Shield" "Pathfinder Coat" "Penetrating Quiver" "Piercing Crossbow" "Pilgrim Vestments" "Plate Gauntlets" "Plated Buckler" "Pointed Maul" "Quilted Vest" "Raider Plate" "Rampart Tower Shield" "Rattling Sceptre" "Rawhide Belt" "Recurve Bow" "Reefsteel Greaves" "Rhoahide Coat" "Ridged Buckler" "Ringmail Gauntlets" "Roaring Staff" "Rogue Armour" "Rough Greaves" "Ruby Ring" "Rusted Cuirass" "Rusted Greathelm" "Scale Mail" "Scholar's Raiment" "Scout's Vest" "Sectioned Bracers" "Serpentscale Coat" "Shabby Hood" "Shielded Helm" "Shortsword" "Shrouded Vest" "Sickle Sword" "Sigil Crest Shield" "Silk Slippers" "Slim Mace" "Smithing Hammer" "Soldier Greathelm" "Spiked Buckler" "Splintered Tower Shield" "Stacked Sabatons" "Steel Plate" "Steelpoint Quarterstaff" "Stitched Gloves" "Straw Sandals" "Strider Vest" "Studded Greatclub" "Studded Vest" "Suede Bracers" "Tempered Mitts" "Temple Maul" "Tenebrous Crown" "Tense Crossbow" "Threaded Shoes" "Tideseer Mantle" "Titan Mitts" "Tonal Focus" "Topaz Ring" "Toxic Quiver" "Twig Circlet" "Twig Focus" "Vaal Tower Shield" "Vagabond Armour" "Veiled Mask" "Velour Shoes" "Vicious Talisman" "Visored Helm" "Volant Quiver" "Volatile Wand" "Voltaic Staff" "Votive Raiment" "War Spear" "Warden Bow" "Warpick" "Warrior Greathelm" "Waxed Jacket" "Wayfarer Jacket" "Wicker Tiara" "Winged Spear" "Withered Wand" "Wooden Buckler" "Wooden Club" "Woven Focus" "Wrapped Quarterstaff" "Wrapped Sandals" "Zealot Bow"
 	SetFontSize 40
 	SetTextColor 188 96 37 255
-	PlayAlertSound 3 300
-	PlayEffect Brown
-	MinimapIcon 2 Brown Star
+#	PlayAlertSound 3 300
+#	PlayEffect Brown
+#	MinimapIcon 2 Brown Star
 
 Show # SSS-UNTIERED-UNIQUE (unique gear on a base NeverSink's unique tiers don't list yet)
 	Rarity Unique
@@ -33195,15 +33195,15 @@ Show # %H6 $type->currency->splinter $tier->t4 !fragments_splinter4
 	PlayEffect Purple Temp
 	MinimapIcon 1 Yellow Kite
 
-Show # %H6 $type->currency->splinter $tier->t5 !fragments_splinter5
+Hide # %H6 $type->currency->splinter $tier->t5 !fragments_splinter5 !sss_hidden_tier
 	Class == "Stackable Currency"
 	BaseType == "Breach Splinter" "Simulacrum Splinter"
 	SetFontSize 38
 	SetTextColor 200 75 200 255
 	SetBorderColor 200 75 200 255
-	PlayAlertSound 2 100
-	PlayEffect Purple Temp
-	MinimapIcon 1 White Kite
+#	PlayAlertSound 2 100
+#	PlayEffect Purple Temp
+#	MinimapIcon 1 White Kite
 
 Show # $type->fragments->generic $tier->s !apex_stier
 	BaseType == "An Audience with the King" "Breachlord Sac" "Delirium Tablet" "Kulemak's Invitation" "Origin Cradle" "Origin Spark" "Raven's Reflection" "Simulacrum" "Victorious Fate"
