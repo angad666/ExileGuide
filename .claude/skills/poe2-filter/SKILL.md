@@ -120,6 +120,19 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
    [[0800]] rules on any base). Look: special on build bases, else `unid`. Daggers still show every base from drop level
    61 (buildWeapons), any tier.
 
+6. **Stricter, 2026-12-20** (user: "I want to see less skill and support gems. also hide some normals, magics and
+   rares which won't sell for much or aren't worth crafting on"):
+   - **Off-build bases** (`offBuild` in maps-config.json: every base not in the special look, i.e. all weapons but
+     daggers and all armour but Evasion / Evasion-ES): the best-base, stand-in and NeverSink T1 rare rules show only
+     **Rares, unidentified tier 3+**. Normal, Magic, identified and untiered rares there are hidden. Build bases
+     (special look), the daggers, the crafting block and the unid tier 4-5 top-2 rules are unchanged.
+   - **Gems** (`gems`, `[[SSS-MAPS-GEMS]]` block in front of NeverSink's [[2200]], area level 65+): uncut skill gems
+     below level 19 and uncut support gems below level 5 hidden; level 5 support gems shown quietly (no sound or icon).
+     poe.ninja that day: skill 20 = 70c, 19 = 2.1c, 18 and below <= 0.6c; support gems 0.4-0.5c at every level
+     (1 chaos ~ 14 exalted). Spirit, lineage and corrupted gems stay NeverSink's.
+   - **Jewellery and charms** (`stricterRules`, applied by build.js `prepare` through `applyStrictness` steps):
+     NeverSink's `$type->endgame->jewellery` / `charms` (Normal / Magic) two levels stricter, i.e. UBER-STRICT for them.
+
 Checks: outside the [[SSS-MAPS]] block, the unid block and the untiered-unique rule, the output equals
 `applyStrictness(neversink-soft.filter, 'STRICT')` with GGG's fixes (2026-12-14: identical except the two names the game
 lacks). Claws are in the game files but not in GGG's trade data (not droppable in 1.0): left out automatically.

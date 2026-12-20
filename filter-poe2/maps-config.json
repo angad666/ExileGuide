@@ -30,6 +30,19 @@
   "_t1ItemLevel": "2026-12-16 (user): 'hide all untiered magic and rare items that cannot roll T1 mods; for unid tiered magic and rare items don't keep this restriction'. Untiered = identified, or unidentified with no tier shown (UnidentifiedItemTier <= 1; tiers shown are 2-5). Level = the highest required level of any prefix/suffix that can spawn on the class (RePoE export of GGG's 1.0.0.4 game data, mods.min.json + base_items.min.json): 82 everywhere (resistances, % physical damage, movement speed...), 80 on wands and staves. A hide gate in front of [[SSS-CRAFT]] and [[SSS-MAPS]], so it also covers the crafting bases and NeverSink's T1 rares; NeverSink's rules above [[0600]] (exotic bases, exceptional quality/sockets, identified top mods, twice corrupted) and the vendor-gold pickups still show. Same day: Normal items only on the top base of each ladder (best for its class / defence type); later that day (user: \"whites are also only relevant if they can roll t1 mods\") Normal items go through the same gate.",
   "_unidTierMax": "2026-12-17 (user): 'hide t2 unid'd items unless they are capable of rolling t1 mods': unidentified tier 2 goes through the gate too (was only tier 1 / no tier). Tier 3+ still skips it.",
   "t1ItemLevel": { "default": 82, "classes": { "Wands": 80, "Staves": 80 }, "unidTierMax": 2 },
+  "_offBuild": "2026-12-20 (user: 'hide some normals, magics and rares which won't sell for much or aren't worth crafting on'): on bases outside the build's special look (every non-Evasion / non-EV-ES armour, every weapon class but daggers), the best-base rules show only Rares, and only unidentified with tier >= minUnidTier. Normal and Magic and untiered rares there are hidden. Also applies to NeverSink's T1 rare rules. The unid tier 4+ top-2 rules, build bases (special) and the crafting daggers are unchanged.",
+  "offBuild": { "rarities": ["Rare"], "minUnidTier": 3 },
+  "_gems": "2026-12-20 (user: 'I want to see less skill and support gems'). poe.ninja that day (Conquerors of Wraeclast, 1 chaos ~ 14 exalted): uncut skill gem 20 = 70c, 19 = 2.1c, 18 and below <= 0.6c; uncut support gems 0.4-0.5c at every level. In maps (area 65+): skill gems below 19 and support gems below 5 hidden, level 5 support gems shown quietly (no sound / icon). Uncut spirit gems, lineage and corrupted gems stay NeverSink's.",
+  "gems": {
+    "areaLevel": 65,
+    "skillMinLevel": 19,
+    "supportMinLevel": 5,
+    "supportStyle": ["SetFontSize 35", "SetTextColor 20 240 240", "SetBorderColor 20 240 240 150"]
+  },
+  "_stricterRules": "2026-12-20 (same request): NeverSink's endgame Normal / Magic jewellery and charm rules two levels stricter (UBER-STRICT for them): magic rings / amulets / belts only on his jt1 bases (any item level) and jt2 at 82+; charms only quality 18+ or his top charms at 83+. Rare jewellery is unchanged (vendor-gold pickups show it anyway).",
+  "stricterRules": [
+    { "match": "\\$type->endgame->(jewellery|charms)\\b", "levels": 2 }
+  ],
   "untieredUniques": {
     "enabled": true,
     "style": [

@@ -56,15 +56,18 @@ function groups(cfg, eligible) {
 }
 
 // NeverSink's T1 rare base rules at this strictness (switched on if the strictness had them off), retitled for our block
-function neverSinkT1Rules(lines) {
+function neverSinkT1Rules(lines, cfg) {
   const out = [];
+  const ob = cfg.offBuild;
   for (let i = 0; i < lines.length; i++) {
     const m = /^#?Show # .*\$type->rr \$tier->(t1_\w+)/.exec(lines[i]);
     if (!m) continue;
     let j = i + 1;
     const body = [];
     while (j < lines.length && lines[j].trim() !== '' && !/^#?(Show|Hide|Minimal)\b/.test(lines[j])) body.push(lines[j++].replace(/^#/, ''));
-    out.push(`Show # ${MARK} NEVERSINK-T1 ${m[1]} (his rare base tier 1 rule and look)`, ...body, '');
+    // (user, 2026-12-20) like other off-build bases: only unidentified with a mod tier
+    const tier = ob && ob.minUnidTier ? ['\tIdentified False', `\tUnidentifiedItemTier >= ${ob.minUnidTier}`] : [];
+    out.push(`Show # ${MARK} NEVERSINK-T1 ${m[1]}${tier.length ? ` UNID-TIER-${ob.minUnidTier}+` : ''} (his rare base tier 1 rule and look)`, ...tier, ...body, '');
   }
   return out;
 }
@@ -135,8 +138,35 @@ function showRules(cfg, title, cls, bases, extra = [], rarities = cfg.rarities) 
   for (const [kind, list] of [['special', bases.filter((b) => isSpecial(cfg, b))], ['best', bases.filter((b) => !isSpecial(cfg, b))]]) {
     if (!list.length) continue;
     const names = [...new Set(list.map((b) => b.name))].sort();
-    for (const r of rarities) out.push(...rule(cfg, `${title}${kind === 'special' ? ' SPECIAL' : ''}`, [...extra, `Class == "${cls}"`, `BaseType == ${q(names)}`], r, cfg.styles[kind][r]));
+    const ob = kind === 'best' && cfg.offBuild; // (user, 2026-12-20) "hide normals, magics and rares which won't sell or aren't worth crafting on"
+    for (const r of rarities) {
+      if (ob && !ob.rarities.includes(r)) continue;
+      const tier = ob && r !== 'Normal' && ob.minUnidTier ? ['Identified False', `UnidentifiedItemTier >= ${ob.minUnidTier}`] : [];
+      out.push(...rule(cfg, `${title}${kind === 'special' ? ' SPECIAL' : ''}${tier.length ? ` UNID-TIER-${ob.minUnidTier}+` : ''}`, [...tier, ...extra, `Class == "${cls}"`, `BaseType == ${q(names)}`], r, cfg.styles[kind][r]));
+    }
   }
+  return out;
+}
+
+// (user, 2026-12-20: "I want to see less skill and support gems") cfg.gems: in maps, uncut skill / support gems below a
+// gem level are hidden (poe.ninja: below level 19 skill gems and every support gem level are worth under 1 chaos), and
+// the support gems left are shown without sound. Uncut spirit gems, lineage and corrupted gems stay NeverSink's.
+function gemBlock(cfg) {
+  const g = cfg.gems;
+  if (!g) return [];
+  const out = [
+    '#===============================================================================================================',
+    `# [[${MARK}-GEMS]] Uncut gems in maps (area level ${g.areaLevel}+): skill gems below level ${g.skillMinLevel} and support gems below level`,
+    `#   ${g.supportMinLevel} hidden; support gems from level ${g.supportMinLevel} without sound. maps-config.json gems.`,
+    '#===============================================================================================================',
+    '',
+  ];
+  for (const [kind, min] of [['Skill', g.skillMinLevel], ['Support', g.supportMinLevel]]) {
+    out.push(`Hide # ${MARK}-GEMS Uncut ${kind} Gem below level ${min}`, `\tGemLevel < ${min}`, `\tBaseType == "Uncut ${kind} Gem"`,
+      `\tAreaLevel >= ${g.areaLevel}`, ...cfg.styles.hidden.map((l) => `\t${l}`), '');
+  }
+  if (g.supportStyle) out.push(`Show # ${MARK}-GEMS Uncut Support Gem level ${g.supportMinLevel}+, quiet`, `\tGemLevel >= ${g.supportMinLevel}`,
+    '\tBaseType == "Uncut Support Gem"', `\tAreaLevel >= ${g.areaLevel}`, ...g.supportStyle.map((l) => `\t${l}`), '');
   return out;
 }
 
@@ -223,7 +253,7 @@ function main() {
   for (const [cls, list] of Object.entries(byClass(pop))) block.push(`# ${cls}: worn by >= ${cfg.usage.minShare * 100}% of characters (poe.ninja)`, ...showRules(cfg, `${cls} POPULAR`, cls, list));
 
   // NeverSink's T1 rare bases, before the hide rules (user, 2026-12-16)
-  const t1 = cfg.neverSinkT1Rares ? neverSinkT1Rules(lines) : [];
+  const t1 = cfg.neverSinkT1Rares ? neverSinkT1Rules(lines, cfg) : [];
   if (cfg.neverSinkT1Rares && !t1.length) throw new Error('NeverSink rare tier 1 rules ($type->rr $tier->t1_*) not found: his layout changed, check build-maps.js');
   if (t1.length) block.push("# NeverSink's tier 1 rare bases (his rules and look)", ...t1);
 
@@ -238,6 +268,13 @@ function main() {
   if (at600 < 0) throw new Error('NeverSink [[0600]] section not found: his layout changed, check build-maps.js');
   const cb = craft.craftBlock(eligible); // crafting starter bases first: they win over the best-base rules and the hide rules
   lines.splice(at600, 0, ...t1Gate(cfg, gearClasses), ...cb.lines, ...block);
+
+  const gems = gemBlock(cfg);
+  if (gems.length) {
+    const at2200 = sectionStart(lines, '2200');
+    if (at2200 < 0) throw new Error('NeverSink [[2200]] gems section not found: his layout changed, check build-maps.js');
+    lines.splice(at2200, 0, ...gems);
+  }
 
   const gold = cfg.vendorGold ? addGoldRules(lines) : { lines, rules: 0 };
   const report = renderReport(cfg, ns, results, { pop, caster, standIn, usage, usageFile, build }, game.patch) + (gold.rules ? goldReport().join('\n') : '');

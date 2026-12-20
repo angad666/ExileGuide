@@ -158,7 +158,9 @@ function prepare(cfg) {
   const game = loadGameData();
 
   // GGG's patch data first: NeverSink's filter may still name removed items or split classes
-  const strict = applyStrictness(soft, cfg.strictness);
+  // cfg.stricterRules: [{ match: <regex on the rule's first line>, levels: n }] puts those NeverSink rules n levels stricter
+  const steps = (cfg.stricterRules || []).map((s) => [new RegExp(s.match), s.levels]);
+  const strict = applyStrictness(soft, cfg.strictness, steps);
   // then the game's own item list: names neither GGG's post nor NeverSink has caught up with yet
   const unknown = game.names ? [...unknownNames(strict, game.names)].filter((n) => !ggg.renamed[n] && !ggg.removed.has(n)) : [];
   if (unknown.length) console.log(`Not in the game data ${game.patch}, taken out of NeverSink's part: ${unknown.join(', ')}`);
