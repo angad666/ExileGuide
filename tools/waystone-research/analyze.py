@@ -1,6 +1,6 @@
 import json, math, sys, statistics as st
 D = sys.argv[1]
-RATE = {"exalted": 1.0, "divine": 270.2, "chaos": 270.2 / 19.66}
+RATE = {"exalted": 1.0, "divine": 302.6, "chaos": 302.6 / 22.5}
 rows, seen = [], set()
 for line in open(f"{D}/samples.jsonl", encoding="utf8"):
     d = json.loads(line)
@@ -50,9 +50,12 @@ def ols(X, y):
                 A[r] = [A[r][c] - f * A[i][c] for c in range(m)]; B[r] -= f * B[i]
     return [B[i] / A[i][i] for i in range(m)]
 
-feats = STATS + ["t16", "revives"]
-def x(d): return [1.0] + [d[k] for k in STATS] + [1.0 if d["tier"] == 16 else 0.0, d["revives"]]
+FEAT = {**{k: (lambda d, k=k: d[k]) for k in STATS},
+        "t16": lambda d: 1.0 if d["tier"] == 16 else 0.0, "revives": lambda d: d["revives"]}
 for name, sel in (("all unique", U), ("newest only", new)):
+    # drop features that never vary in this sample (e.g. t16 in a T15-only run): they make the system singular
+    feats = [k for k, fn in FEAT.items() if len({fn(d) for d in sel}) > 1]
+    x = lambda d: [1.0] + [FEAT[k](d) for k in feats]
     y = [math.log(d["ex"]) for d in sel]
     b = ols([x(d) for d in sel], y)
     pred = [sum(bi * xi for bi, xi in zip(b, x(d))) for d in sel]
