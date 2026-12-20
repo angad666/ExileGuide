@@ -136,7 +136,8 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
      his item tiers, not prices): `hideTiers` in maps-config.json (build.js `hideTiers()`, after the strictness) turns the
      lowest tier still shown at STRICT into Hide rules: uniques `hideable`; currency `e` + `supplymagic` (both his %H3
      bottom layer: Lesser Jeweller's, Transmutation, Augmentation); essence `e`; catalysts, omens, liquid emotions `d`;
-     splinters `t5` (single Breach / Simulacrum splinters). Wombgifts left alone. A pattern that matches no live rule
+     splinters `t5` (single Breach splinters; single **Simulacrum Splinters stay shown** in his t5 look, user: "they're
+     rare", via the entry's `keep` list). Wombgifts left alone. A pattern that matches no live rule
      fails the build. If the strictness changes, re-pick the lowest shown tiers.
 
 Checks: outside the [[SSS-MAPS]] block, the unid block and the untiered-unique rule, the output equals

@@ -43,7 +43,7 @@
   "stricterRules": [
     { "match": "\\$type->endgame->(jewellery|charms)\\b", "levels": 2 }
   ],
-  "_hideTiers": "2026-12-20 (user: 'stricten the filter for uniques and currencies as well by 1 tier ... by tier I mean NeverSink tier'): the lowest NeverSink tier still shown at STRICT in each unique / currency group is hidden (build.js hideTiers). Uniques: hideable (his tier c; t3 and t3boss stay). Currency: e (Lesser Jeweller's Orb, Orb of Transmutation) and supplymagic (Orb of Augmentation), his bottom layer (both %H3). Essence e, catalysts d, omens d, liquid emotions d, splinters t5 (single Breach / Simulacrum splinters). Wombgifts (class Wombgifts, Genesis Tree) left alone. If the strictness changes, re-check which tier is the lowest shown.",
+  "_hideTiers": "2026-12-20 (user: 'stricten the filter for uniques and currencies as well by 1 tier ... by tier I mean NeverSink tier'): the lowest NeverSink tier still shown at STRICT in each unique / currency group is hidden (build.js hideTiers). Uniques: hideable (his tier c; t3 and t3boss stay). Currency: e (Lesser Jeweller's Orb, Orb of Transmutation) and supplymagic (Orb of Augmentation), his bottom layer (both %H3). Essence e, catalysts d, omens d, liquid emotions d, splinters t5 (single Breach splinters; single Simulacrum Splinters are kept in his t5 look, user 2026-12-20: 'they're rare'). Wombgifts (class Wombgifts, Genesis Tree) left alone. If the strictness changes, re-check which tier is the lowest shown.",
   "hideTiers": [
     "\\$type->uniques \\$tier->hideable\\b",
     "\\$type->currency \\$tier->(e|supplymagic)\\b",
@@ -51,7 +51,7 @@
     "\\$type->currency->catalysts \\$tier->d\\b",
     "\\$type->currency->omen \\$tier->d\\b",
     "\\$type->currency->emotions \\$tier->d\\b",
-    "\\$type->currency->splinter \\$tier->t5\\b"
+    { "match": "\\$type->currency->splinter \\$tier->t5\\b", "keep": ["Simulacrum Splinter"] }
   ],
   "untieredUniques": {
     "enabled": true,

@@ -145,25 +145,33 @@ function renderReport(cfg, ns, results, gamePatch) {
 // cfg.hideTiers: regexes on a rule's first line ("$type->uniques $tier->hideable"). Each live Show rule that matches
 // becomes a Hide rule without sound, beam or minimap icon, the way FilterBlade hides a tier. A regex that matches
 // no live Show rule fails the build: NeverSink renamed or dropped the tier, so the config needs a look.
+// An entry can be { match, keep: [names] }: a copy of the Show rule for just those BaseType names goes in front of the
+// Hide, so they keep NeverSink's look (user 2026-12-20: single Simulacrum Splinters, which are rare).
 function hideTiers(text, list) {
   if (!list || !list.length) return text;
   const eol = text.includes('\r\n') ? '\r\n' : '\n';
   const lines = text.split(eol);
-  const res = list.map((s) => ({ s, re: new RegExp(s), n: 0 }));
+  const res = list.map((e) => (typeof e === 'string' ? { match: e } : e)).map((e) => ({ s: e.match, re: new RegExp(e.match), keep: e.keep || [], n: 0 }));
+  const out = [];
   const FX = /^\s*(PlayAlertSound|PlayAlertSoundPositional|CustomAlertSound|MinimapIcon|PlayEffect)\b/;
   for (let i = 0; i < lines.length; i++) {
-    if (!/^Show\b/.test(lines[i])) continue;
-    const r = res.find((x) => x.re.test(lines[i]));
-    if (!r) continue;
+    const r = /^Show\b/.test(lines[i]) && res.find((x) => x.re.test(lines[i]));
+    if (!r) { out.push(lines[i]); continue; }
     r.n++;
-    lines[i] = lines[i].replace(/^Show/, 'Hide') + ' !sss_hidden_tier';
-    for (let j = i + 1; j < lines.length && lines[j].trim() !== '' && !/^#?(Show|Hide|Minimal)\b/.test(lines[j]); j++) {
-      if (FX.test(lines[j])) lines[j] = '#' + lines[j];
+    let end = i + 1;
+    while (end < lines.length && lines[end].trim() !== '' && !/^#?(Show|Hide|Minimal)\b/.test(lines[end])) end++;
+    const rule = lines.slice(i, end);
+    const names = ((rule.find((l) => /^\s*BaseType\b/.test(l)) || '').match(/"[^"]+"/g) || []).filter((n) => r.keep.includes(n.slice(1, -1)));
+    if (r.keep.length && names.length !== r.keep.length) throw new Error(`hideTiers: ${r.s} no longer names all of ${r.keep.join(', ')}`);
+    if (names.length) {
+      out.push(rule[0] + ' !sss_kept', ...rule.slice(1).map((l) => (/^\s*BaseType\b/.test(l) ? l.replace(/(BaseType\s*(==)?\s*).*/, `$1${names.join(' ')}`) : l)), '');
     }
+    out.push(rule[0].replace(/^Show/, 'Hide') + ' !sss_hidden_tier', ...rule.slice(1).map((l) => (FX.test(l) ? '#' + l : l)));
+    i = end - 1;
   }
   const none = res.filter((x) => !x.n).map((x) => x.s);
   if (none.length) throw new Error(`hideTiers: no live NeverSink rule matches ${none.join(', ')} (his tiers changed?)`);
-  return lines.join(eol);
+  return out.join(eol);
 }
 
 // Shared by build.js and build-maps.js: config checks, bases, and NeverSink's filter at cfg.strictness with GGG's

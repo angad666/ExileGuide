@@ -1,7 +1,7 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.2.2026.354.1 (poe2-profile LnlDQocB) at STRICT
 # + [[SSS-CRAFT]] crafting starter bases (filter-poe2/craft-bases.json): Storm Dagger, Hexed Blade, Cinquedea.
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-20T13:26:21Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-20T13:28:10Z.
 #   Bases from poe2db (2026-12-20), stats from GGG's game data 1.0.0.5.3; usage: none yet.
 # + [[SSS-GOLD]] 8 vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -33194,6 +33194,16 @@ Show # %H6 $type->currency->splinter $tier->t4 !fragments_splinter4
 	PlayAlertSound 2 100
 	PlayEffect Purple Temp
 	MinimapIcon 1 Yellow Kite
+
+Show # %H6 $type->currency->splinter $tier->t5 !fragments_splinter5 !sss_kept
+	Class == "Stackable Currency"
+	BaseType == "Simulacrum Splinter"
+	SetFontSize 38
+	SetTextColor 200 75 200 255
+	SetBorderColor 200 75 200 255
+	PlayAlertSound 2 100
+	PlayEffect Purple Temp
+	MinimapIcon 1 White Kite
 
 Hide # %H6 $type->currency->splinter $tier->t5 !fragments_splinter5 !sss_hidden_tier
 	Class == "Stackable Currency"
