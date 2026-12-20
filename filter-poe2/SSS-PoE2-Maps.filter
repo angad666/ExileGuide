@@ -1,8 +1,8 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.2.2026.354.1 (poe2-profile LnlDQocB) at STRICT
 # + [[SSS-CRAFT]] crafting starter bases (filter-poe2/craft-bases.json): Storm Dagger, Hexed Blade, Cinquedea.
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-20T01:25:06Z.
-#   Bases from poe2db (2026-12-19), stats from GGG's game data 1.0.0.5.3; usage: none yet.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-20T03:45:34Z.
+#   Bases from poe2db (2026-12-20), stats from GGG's game data 1.0.0.5.3; usage: none yet.
 # + [[SSS-GOLD]] 8 vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
 # GGG patch fixes on NeverSink's part (filter-poe2/ggg): 2 removed item names taken out, 0 renamed, 0 "Shields"-style split classes expanded, 0 emptied rules off.
