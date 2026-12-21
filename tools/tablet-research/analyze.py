@@ -48,8 +48,11 @@ for i, d in enumerate(rows):
 rows = [d for i, d in enumerate(rows) if i >= latest[d["tag"]] and
         all(rows[j]["tag"] == d["tag"] for j in range(latest[d["tag"]], i))]
 totals = json.load(open(f"{D}/totals.json"))
+CEIL = 10   # divines: asks above this are treated as fake / price-fixing (user, 2026-12-21)
 for d in rows:
     d["ex"] = ex(d["price"])
+    if d["ex"] is not None and d["ex"] > CEIL * EX_PER_DIV:
+        d["ex"] = None
 skipped = Counter(d["price"]["currency"] for d in rows if d["ex"] is None)
 by_tag = defaultdict(list)
 for d in rows:
@@ -86,8 +89,8 @@ def full_only(tag):
 
 names = {(b, m["stat"]): m for b, ms in POOL.items() for m in ms}
 COMMON = set.intersection(*[{x["family"] for x in v} for v in POOL.values()])   # mods every tablet can roll
-out = {"market": "securable", "rates": {"ex_per_div": EX_PER_DIV, "ex_per_chaos": EX_PER_CHAOS}, "bases": {}, "uniques": {}}
-print(f"1 div = {EX_PER_DIV:.0f} ex, 1 chaos = {EX_PER_CHAOS:.1f} ex. Listings in unknown currencies skipped: {dict(skipped)}\n")
+out = {"market": "securable", "rates": {"ex_per_div": EX_PER_DIV, "ex_per_chaos": EX_PER_CHAOS}, "bases": {}}   # unique tablets are not analysed (user, 2026-12-21)
+print(f"1 div = {EX_PER_DIV:.0f} ex, 1 chaos = {EX_PER_CHAOS:.1f} ex. Listings skipped (unknown currency, or asking over {CEIL} div): {dict(skipped)}\n")
 
 for base, mods in POOL.items():
     new = by_tag.get(f"new|{base}", [])
@@ -125,7 +128,8 @@ for base, mods in POOL.items():
               f"{fmt(r['quick_ex'])} | {fmt(r['floor_ex'])} |")
     print()
     wt = f"white|{base}"
-    print(f"White (Normal), {totals.get(wt, {}).get('total')} listed: quick sale **{fmt(quick(wt))}**, "
+    if wt in totals:   # only runs before white searches were dropped (2026-12-21) have this
+        print(f"White (Normal), {totals.get(wt, {}).get('total')} listed: quick sale **{fmt(quick(wt))}**, "
           f"median of 10 cheapest {fmt(floor(wt))}{'' if full_only(wt) else ' (part-used listings)'}.\n")
     out["bases"][base] = {"listed": btot, "floor_ex": bf, "quick_ex": quick(f"floor|{base}|-"), "newest_n": len(new), "rarity": dict(rar),
                           "newest_median_ex": st.median(newp) if newp else None,
@@ -146,11 +150,4 @@ for tag in sorted(t for t in totals if t.startswith("high|")):
           f"{fmt(quick(anyt))} / {fmt(floor(anyt))} |")
 print()
 
-print("## Unique tablets\n\n| Unique | Listed | Quick sale | Median of 10 cheapest |\n|---|---|---|---|")
-for tag in sorted(t for t in totals if t.startswith("unique|")):
-    u = tag.split("|", 1)[1]
-    f = floor(tag)
-    out["uniques"][u] = {"listed": totals[tag]["total"], "floor_ex": f}
-    out["uniques"][u]["quick_ex"] = quick(tag)
-    print(f"| {u} | {totals[tag]['total']} | {fmt(quick(tag))} | {fmt(f)} |")
 json.dump(out, open(f"{D}/tablet-values.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)

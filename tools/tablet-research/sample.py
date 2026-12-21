@@ -2,10 +2,10 @@
 
 For every tablet base it records
   1. the newest listings (what is actually on the market, with mods, rolls, uses, rarity),
-  2. the price floor of the base with no mod filter, and of white (Normal) tablets of the base,
+  2. the price floor of the base with no mod filter (white tablets are not searched, user 2026-12-21),
   3. the price floor of the base with each mod of its pool (poe2-data/tablet-mods.json),
   4. the floor of a few mods whose high rolls ask far more than low ones (HIGH_ROLLS),
-and the floor of every unique tablet. Instant Buyout listings only (status "securable", user rule 2026-12-21).
+Unique tablets are not researched (user, 2026-12-21). Instant Buyout listings only (status "securable", user rule 2026-12-21).
 Floors fetch the FLOOR_N cheapest: there is no uses-remaining filter, and part-used tablets ask much less, so
 analyze.py prices from the 10-use listings among them.
 
@@ -32,23 +32,31 @@ UNIQUES = ["Clear Skies", "Cruel Hegemony", "Forgotten By Time", "Freedom of Fai
            "Season of the Hunt", "The Grand Project", "Unforeseen Consequences", "Visions of Paradise",
            "Wraeclast Besieged"]
 # GGG limits (2026-12): search 5/10s, 15/60s, 30/300s (30 min lockout), 600/6h; fetch 16/12s, 50/300s.
-# These spacings use ~70% of the 5-minute budgets so the trade overlay still works alongside.
-SPACING = {"search": 14.0, "fetch": 8.0}
+# Staying under the published rules is not enough: after repeated 429s GGG imposes 10-minute IP lockouts
+# that come without rate-limit headers and trip sooner each time (2026-12-21, about every 8 searches at 14 s/8 s).
+# So pace well below the rules, and slow down 1.5x after every 429.
+SPACING = {"search": 30.0, "fetch": 15.0}
 last = {"search": 0.0, "fetch": 0.0}
+state = {"search": "", "fetch": ""}   # last X-Rate-Limit-Ip-State seen, logged to diagnose lockouts
+
+
+def log(msg):
+    print(time.strftime("%H:%M:%S ") + msg, flush=True)
 
 
 def backoff(kind, headers):
     lim, st = headers.get("X-Rate-Limit-Ip", ""), headers.get("X-Rate-Limit-Ip-State", "")
+    state[kind] = f"{st} (rules {lim})"
     for l, s in zip(lim.split(","), st.split(",")):
         if not l:
             continue
         cap, win, _ = map(int, l.split(":"))
         hits, _, pen = map(int, s.split(":"))
         if pen > 0:
-            print(f"[{kind}] penalty {pen}s, sleeping", flush=True)
+            log(f"[{kind}] penalty {pen}s, sleeping")
             time.sleep(pen + 5)
         elif win <= 600 and hits >= cap - 2:
-            print(f"[{kind}] near limit {hits}/{cap} in {win}s, sleeping {win}s", flush=True)
+            log(f"[{kind}] near limit {hits}/{cap} in {win}s, sleeping {win}s")
             time.sleep(win)
         elif win > 600 and hits >= cap - 20:
             sys.exit(f"[{kind}] {hits}/{cap} used in the {win}s window; stopping, re-run later to resume")
@@ -71,8 +79,14 @@ def req(kind, url, body=None):
             last[kind] = time.time()
             if e.code == 429:
                 ra = int(e.headers.get("Retry-After", "120"))
-                print(f"429 on {kind}, sleeping {ra}s", flush=True)
+                log(f"429 on {kind}, sleeping {ra}s. In 429: policy {e.headers.get('X-Rate-Limit-Policy')} "
+                    f"rules {e.headers.get('X-Rate-Limit-Rules')} ip {e.headers.get('X-Rate-Limit-Ip')} "
+                    f"state {e.headers.get('X-Rate-Limit-Ip-State')} account {e.headers.get('X-Rate-Limit-Account')} "
+                    f"account-state {e.headers.get('X-Rate-Limit-Account-State')}. Last OK state: {state[kind]}")
                 time.sleep(ra + 5)
+                for k in SPACING:
+                    SPACING[k] = min(SPACING[k] * 1.5, 120.0)
+                log(f"spacing now search {SPACING['search']:.0f}s, fetch {SPACING['fetch']:.0f}s")
                 continue
             print(f"HTTP {e.code} on {kind}: {e.read()[:300]}", flush=True)
             return None
@@ -137,15 +151,13 @@ done = set(json.load(open(done_p))) if os.path.exists(done_p) else set()
 totals = json.load(open(tot_p)) if os.path.exists(tot_p) else {}
 
 jobs = []
-for base in POOL:
-    jobs.append((f"white|{base}", dict(base=base, rarity="normal"), FLOOR_N))
+# white (Normal) tablets are not searched any more (user, 2026-12-21)
 for base, stat, vmin in HIGH_ROLLS:
     jobs.append((f"high|{base}|{stat}|{vmin}", dict(base=base, stat=stat, vmin=vmin), FLOOR_N))
 for base in POOL:
     jobs.append((f"new|{base}", dict(base=base, sort={"indexed": "desc"}), NEWEST))
     jobs.append((f"floor|{base}|-", dict(base=base), FLOOR_N))
-for u in UNIQUES:
-    jobs.append((f"unique|{u}", dict(base=None, name=u), FLOOR_N))
+# unique tablets are not researched (user, 2026-12-21); UNIQUES stays listed for reference
 for base, mods in POOL.items():
     for stat in dict.fromkeys(m["stat"] for m in mods):
         jobs.append((f"floor|{base}|{stat}", dict(base=base, stat=stat), FLOOR_N))
@@ -169,5 +181,6 @@ with open(f"{OUT}/samples.jsonl", "a", encoding="utf8") as f:
         done.add(tag)
         json.dump(totals, open(tot_p, "w"), indent=0)
         json.dump(sorted(done), open(done_p, "w"))
-        print(f"[{n}/{len(todo)}] {tag}: total {s['total']} fetched {len(got)}", flush=True)
+        log(f"[{n}/{len(todo)}] {tag}: total {s['total']} fetched {len(got)}  "
+            f"search {state['search'].split(' ')[0]} fetch {state['fetch'].split(' ')[0]}")
 print("DONE", flush=True)

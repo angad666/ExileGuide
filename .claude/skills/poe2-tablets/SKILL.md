@@ -1,6 +1,6 @@
 ---
 name: poe2-tablets
-description: Value Path of Exile 2 Precursor Tablets - say which mods on which tablet base (Abyss, Breach, Delirium, Expedition, Irradiated, Overseer, Ritual, Temple, and the unique tablets) are worth money, check a tablet the user pasted or copied in game, and refresh the tablet price research from the trade API. Use for "is this tablet worth anything", "what tablet mods should I keep", "price my tablets", "rerun the tablet research", on any PC with this repo.
+description: Value Path of Exile 2 Precursor Tablets - say which mods on which tablet base (Abyss, Breach, Delirium, Expedition, Irradiated, Overseer, Ritual, Temple; unique tablets are deliberately not covered) are worth money, check a tablet the user pasted or copied in game, and refresh the tablet price research from the trade API. Use for "is this tablet worth anything", "what tablet mods should I keep", "price my tablets", "rerun the tablet research", on any PC with this repo.
 ---
 
 # PoE2 tablet values (ExileGuide repo)
@@ -13,7 +13,7 @@ this lookup.
 
 - `poe2-data/tablet-values.md`: the human-readable answer: what is worth money, per base, and the full price tables.
   Read it first for any general question.
-- `poe2-data/tablet-values.json`: the same numbers for `check.py` (base floor, per-mod quick-sale and median floor, listing counts, uniques).
+- `poe2-data/tablet-values.json`: the same numbers for `check.py` (base floor, per-mod quick-sale and median floor, listing counts, white prices, high rolls).
 - `poe2-data/tablet-mods.json`: every mod each base can roll (from poe2db) with its trade-API stat id.
 - `tools/tablet-research/check.py`: checks one tablet. Clipboard by default; `-` reads stdin; or a file path.
 - `tools/tablet-research/sample.py` + `analyze.py`: refresh the research (below).
@@ -33,10 +33,12 @@ Notes:
 ## Refreshing the research
 
 1. Check the league name (`LEAGUE` in `sample.py` and `analyze.py`).
-2. `python tools/tablet-research/sample.py <outdir>`: about 280 trade searches. It spaces requests (14 s search,
-   8 s fetch), backs off on rate-limit headers and is resumable (re-run with the same outdir). Expect 1.5-4 hours:
-   the trade API limit is **per IP**, so the user's trade overlay and the other PC on the same network share it and
-   trigger 10-minute lockouts. Ask the user (and tell the other PC's session) to avoid trade searches meanwhile.
+2. `python tools/tablet-research/sample.py <outdir>`: about 270 trade searches, **Instant Buyout only** (status
+   "securable": user rule). It paces at 30 s per search and 15 s per fetch and slows 1.5x after every 429, and it is
+   resumable (re-run with the same outdir). Expect 3-6 hours. GGG adds hidden 10-minute IP lockouts (no rate-limit
+   headers) that trip sooner the more often they are hit, even well under the published limits, so slow is faster.
+   The limit is per IP: the user's trade overlay and the other PC share it. White and unique tablets are not
+   searched (user, 2026-12-21).
 3. `python tools/tablet-research/analyze.py <outdir> > <outdir>/report.md`: fetches poe.ninja rates, writes
    `<outdir>/tablet-values.json`.
 4. Copy `tablet-values.json` to `poe2-data/`, update the summary in `poe2-data/tablet-values.md` from the report,

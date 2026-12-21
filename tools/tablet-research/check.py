@@ -14,7 +14,7 @@ DATA = os.path.join(HERE, "..", "..", "poe2-data")
 POOL = json.load(open(os.path.join(DATA, "tablet-mods.json"), encoding="utf8"))
 VAL = json.load(open(os.path.join(DATA, "tablet-values.json"), encoding="utf8"))
 EXD, EXC = VAL["rates"]["ex_per_div"], VAL["rates"]["ex_per_chaos"]
-HIGH, WORTH = 0.5 * EXD, 3 * EXC          # verdict thresholds in exalted
+HIGH, WORTH = 0.5 * EXD, 4 * EXC          # verdict thresholds in exalted; user sells nothing under 4 chaos
 
 
 def fmt(x):
@@ -61,14 +61,14 @@ if VAL.get("market") != "securable":   # research run before 2026-12-21 searched
     print("WARNING: these prices are from in-person trade listings, not Instant Buyout (the real 1.0 market):\n"
           "         they can be far too low. Re-run the research (sample.py now uses Instant Buyout).\n")
 print(f"{rarity} {base}  ·  {uses if uses is not None else '?'} uses{'  ·  corrupted' if corrupted else ''}")
-print(f"Plain {base} sells for about {fmt(B.get('quick_ex'))} ({B.get('listed')} listed).")
+print(f"Cheapest {base}s of any rarity sell for about {fmt(B.get('quick_ex'))} ({B.get('listed')} listed).")
+W = B.get("white") or {}
+if W.get("quick_ex") is not None:
+    print(f"White (Normal) {base}: about {fmt(W['quick_ex'])} quick sale, {fmt(W.get('floor_ex'))} median "
+          f"({W.get('listed')} listed){'' if W.get('ten_use', True) else ', part-used listings'}.")
 
 if rarity == "Unique":
-    name = next((l for l in lines if l in VAL["uniques"]), None)
-    u = VAL["uniques"].get(name or "", {})
-    print(f"Unique {name or '?'}: quick sale about {fmt(u.get('quick_ex'))}, median of the 10 cheapest "
-          f"{fmt(u.get('floor_ex'))} ({u.get('listed')} listed).")
-    sys.exit()
+    sys.exit("Unique tablets are not covered by this research: price-check it on trade.")
 
 vals = {m["stat"]: m for m in B.get("mods", [])}
 bykey = {}
@@ -93,8 +93,16 @@ for l in lines:
     if len(cands) > 1 and not named:
         l += f"  (could be {' or '.join(c['name'] for c in cands)}: copy with Ctrl+Alt+C to tell)"
     v = vals.get(m["stat"], {})
+    # a few mods ask far more at high rolls (analyze.py "high_rolls"): use that price when the roll qualifies
+    num = re.search(r"-?\d+", l.split("  (could be")[0])
+    x = int(num.group()) if num else (1 if re.search(r"\ban additional\b", l) else None)
+    for h in sorted(B.get("high_rolls", []), key=lambda h: -h["min"]):
+        if h["stat"] == m["stat"] and x is not None and x >= h["min"] and h.get("quick_ex") is not None:
+            v = {**v, "quick_ex": h["quick_ex"], "floor_ex": h["floor_ex"], "listed": h["listed"],
+                 "note": f"high roll ({h['min']:g}+) price"}
+            break
     hits.append((v.get("quick_ex") or 0, l, m, v))
-if not hits:
+if not hits and rarity != "Normal":
     print("No explicit mods recognised (a normal tablet, or text the checker doesn't know).")
 hits.sort(key=lambda h: -h[0])
 for f, l, m, v in hits:
@@ -107,11 +115,17 @@ for f, l, m, v in hits:
         if lo != hi:
             roll = f", roll {round(100 * (x - lo) / (hi - lo))}% of range ({min(lo, hi)}-{max(lo, hi)})"
     print(f"  [{tag}] {l}\n          quick sale {fmt(v.get('quick_ex'))}, median of 10 cheapest {fmt(v.get('floor_ex'))}, "
-          f"{v.get('listed', '?')} listed{thin}{roll}")
+          f"{v.get('listed', '?')} listed{thin}{roll}{', ' + v['note'] if v.get('note') else ''}")
 
 top = hits[0][0] if hits else 0
 good = [h for h in hits if h[0] >= WORTH]
-if top >= HIGH:
+wq = W.get("quick_ex") or 0
+if rarity == "Normal" and W.get("quick_ex") is None:
+    verdict = "White tablet: this data has no white-tablet price yet (re-run the research)."
+elif rarity == "Normal":
+    verdict = (f"White tablet: sells for about {fmt(wq)} as a crafting base. "
+               + ("VALUABLE: do not vendor." if wq >= HIGH else "Worth listing." if wq >= WORTH else "Low value."))
+elif top >= HIGH:
     verdict = "VALUABLE: do not vendor. Price-check it on trade (the prices above are for the mod alone)."
 elif good:
     verdict = "Worth listing: at least one mod sells above the plain base."
