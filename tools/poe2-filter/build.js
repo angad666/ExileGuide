@@ -144,7 +144,8 @@ function renderReport(cfg, ns, results, gamePatch) {
 
 // cfg.hideTiers: regexes on a rule's first line ("$type->uniques $tier->hideable"). Each live Show rule that matches
 // becomes a Hide rule without sound, beam or minimap icon, the way FilterBlade hides a tier. A regex that matches
-// no live Show rule fails the build: NeverSink renamed or dropped the tier, so the config needs a look.
+// no Show rule at all fails the build (NeverSink renamed or dropped the tier: the config needs a look); one whose only
+// rule is commented out (#Show, tier emptied by an economy build) is skipped with a note.
 // An entry can be { match, keep: [names] }: a copy of the Show rule for just those BaseType names goes in front of the
 // Hide, so they keep NeverSink's look (user 2026-12-20: single Simulacrum Splinters, which are rare).
 function hideTiers(text, list) {
@@ -169,8 +170,13 @@ function hideTiers(text, list) {
     out.push(rule[0].replace(/^Show/, 'Hide') + ' !sss_hidden_tier', ...rule.slice(1).map((l) => (FX.test(l) ? '#' + l : l)));
     i = end - 1;
   }
-  const none = res.filter((x) => !x.n).map((x) => x.s);
-  if (none.length) throw new Error(`hideTiers: no live NeverSink rule matches ${none.join(', ')} (his tiers changed?)`);
+  // an economy build can empty a tier (its items re-tiered elsewhere): NeverSink then comments the rule out (#Show).
+  // Nothing to hide that day; only a tier that is gone altogether (renamed / dropped) needs a look at the config.
+  const unmatched = res.filter((x) => !x.n);
+  const empty = unmatched.filter((x) => lines.some((l) => /^#Show\b/.test(l) && x.re.test(l)));
+  if (empty.length) console.log(`hideTiers: tier empty in this NeverSink build (rule commented out), nothing to hide: ${empty.map((x) => x.s).join(', ')}`);
+  const none = unmatched.filter((x) => !empty.includes(x)).map((x) => x.s);
+  if (none.length) throw new Error(`hideTiers: no NeverSink rule matches ${none.join(', ')} (his tiers changed?)`);
   return out.join(eol);
 }
 
