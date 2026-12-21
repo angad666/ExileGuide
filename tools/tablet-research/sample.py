@@ -2,9 +2,12 @@
 
 For every tablet base it records
   1. the newest listings (what is actually on the market, with mods, rolls, uses, rarity),
-  2. the price floor of the base with no mod filter,
+  2. the price floor of the base with no mod filter, and of white (Normal) tablets of the base,
   3. the price floor of the base with each mod of its pool (poe2-data/tablet-mods.json),
-and the floor of every unique tablet.
+  4. the floor of a few mods whose high rolls ask far more than low ones (HIGH_ROLLS),
+and the floor of every unique tablet. Instant Buyout listings only (status "securable", user rule 2026-12-21).
+Floors fetch the FLOOR_N cheapest: there is no uses-remaining filter, and part-used tablets ask much less, so
+analyze.py prices from the 10-use listings among them.
 
 Usage: python sample.py <outdir> [newest_per_base]
 Resumable: re-running with the same outdir skips searches already done (done.json).
@@ -16,6 +19,12 @@ OUT = sys.argv[1]
 NEWEST = int(sys.argv[2]) if len(sys.argv) > 2 else 50
 LEAGUE = "Conquerors of Wraeclast"
 UA = "tablet-research/0.1"
+FLOOR_N = 20
+# (base, stat, min roll): mods whose high rolls ask far more than their any-roll floor (checked 2026-12-21)
+HIGH_ROLLS = [("Delirium Tablet", "explicit.stat_3836551197", 25),   # Simulacrum Splinter stack size 15-30%
+              ("Delirium Tablet", "explicit.stat_3962960008", 25),   # Unique Bosses chance 15-30%
+              ("Ritual Tablet", "explicit.stat_4219853180", 60),     # Favours are Omens 35-70%
+              ("Ritual Tablet", "explicit.stat_120737942", 3)]       # of Prayers, 1-3 rerolls
 BASE = "https://www.pathofexile.com/api/trade2"
 HERE = os.path.dirname(os.path.abspath(__file__))
 POOL = json.load(open(os.path.join(HERE, "..", "..", "poe2-data", "tablet-mods.json"), encoding="utf8"))
@@ -73,14 +82,15 @@ def req(kind, url, body=None):
     return None
 
 
-def search(base, stat=None, name=None, sort=None):
+def search(base, stat=None, name=None, sort=None, rarity="nonunique", vmin=None):
+    f = {"id": stat, **({"value": {"min": vmin}} if vmin is not None else {})}
     q = {"status": {"option": "securable"}, "type": base,
          "filters": {"trade_filters": {"filters": {"sale_type": {"option": "priced"}}}},
-         "stats": [{"type": "and", "filters": [{"id": stat}] if stat else []}]}
+         "stats": [{"type": "and", "filters": [f] if stat else []}]}
     if name:
         q["name"] = name
     else:   # uniques share the base type and some stats (e.g. Wraeclast Besieged): keep them out
-        q["filters"]["type_filters"] = {"filters": {"rarity": {"option": "nonunique"}}}
+        q["filters"]["type_filters"] = {"filters": {"rarity": {"option": rarity}}}
     return req("search", f"{BASE}/search/poe2/{urllib.parse.quote(LEAGUE)}",
                {"query": q, "sort": sort or {"price": "asc"}})
 
@@ -128,13 +138,17 @@ totals = json.load(open(tot_p)) if os.path.exists(tot_p) else {}
 
 jobs = []
 for base in POOL:
+    jobs.append((f"white|{base}", dict(base=base, rarity="normal"), FLOOR_N))
+for base, stat, vmin in HIGH_ROLLS:
+    jobs.append((f"high|{base}|{stat}|{vmin}", dict(base=base, stat=stat, vmin=vmin), FLOOR_N))
+for base in POOL:
     jobs.append((f"new|{base}", dict(base=base, sort={"indexed": "desc"}), NEWEST))
-    jobs.append((f"floor|{base}|-", dict(base=base), 10))
+    jobs.append((f"floor|{base}|-", dict(base=base), FLOOR_N))
 for u in UNIQUES:
-    jobs.append((f"unique|{u}", dict(base=None, name=u), 10))
+    jobs.append((f"unique|{u}", dict(base=None, name=u), FLOOR_N))
 for base, mods in POOL.items():
     for stat in dict.fromkeys(m["stat"] for m in mods):
-        jobs.append((f"floor|{base}|{stat}", dict(base=base, stat=stat), 10))
+        jobs.append((f"floor|{base}|{stat}", dict(base=base, stat=stat), FLOOR_N))
 
 UBASE = {"Clear Skies": "Delirium Tablet", "Cruel Hegemony": "Overseer Tablet", "Forgotten By Time": "Expedition Tablet",
          "Freedom of Faith": "Ritual Tablet", "Mastered Domain": "Irradiated Tablet", "Season of the Hunt": "Overseer Tablet",

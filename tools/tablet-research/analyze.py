@@ -58,16 +58,30 @@ for d in rows:
         by_tag[d["tag"]].append(d)
 
 
+def pick(tag):
+    """The listings a price is taken from: the 10-use ones among the cheapest fetched (part-used tablets ask
+    much less on Instant Buyout), or all of them when fewer than 3 have 10 uses (thin market)."""
+    ds = by_tag.get(tag, [])
+    full = [d for d in ds if d["uses"] == 10]
+    return full if len(full) >= 3 else ds
+
+
 def floor(tag):
-    p = sorted(d["ex"] for d in by_tag.get(tag, []))
+    """Median of the 10 cheapest (10-use where possible)."""
+    p = sorted(d["ex"] for d in pick(tag))[:10]
     return st.median(p) if p else None
 
 
 def quick(tag):
     """3rd-cheapest ask: what the item realistically sells for fast (the median of 10 is close to
     the typical ask when only 10-20 are listed)."""
-    p = sorted(d["ex"] for d in by_tag.get(tag, []))
+    p = sorted(d["ex"] for d in pick(tag))[:10]
     return p[min(2, (len(p) - 1) // 2)] if p else None   # never above the median when few are listed
+
+
+def full_only(tag):
+    ds = by_tag.get(tag, [])
+    return sum(d["uses"] == 10 for d in ds) >= 3
 
 
 names = {(b, m["stat"]): m for b, ms in POOL.items() for m in ms}
@@ -101,16 +115,36 @@ for base, mods in POOL.items():
                     "gen": m["gen"], "specific": m["family"] not in COMMON,
                     "listed": t["total"], "n": len(sel), "floor_ex": f, "quick_ex": quick(tag),
                     "x_base": (f / bf) if (f and bf) else None,
-                    "floor_uses": st.median([d["uses"] for d in sel if d["uses"]]) if sel else None})
+                    "floor_uses": st.median([d["uses"] for d in sel if d["uses"]]) if sel else None,
+                    "ten_use": full_only(tag)})
     res.sort(key=lambda r: (-(r["quick_ex"] or 0), -(r["floor_ex"] or 0)))
     print("| Mod | Text | Listed | Quick sale (3rd cheapest) | Median of 10 cheapest |\n|---|---|---|---|---|")
     for r in res:
-        thin = " (thin)" if r["listed"] < 10 else ""
+        thin = (" (thin)" if r["listed"] < 10 else "") + ("" if r["ten_use"] else " (part-used)")
         print(f"| {r['mod']}{' ★' if r['specific'] else ''} | {r['text']} | {r['listed']}{thin} | "
               f"{fmt(r['quick_ex'])} | {fmt(r['floor_ex'])} |")
     print()
+    wt = f"white|{base}"
+    print(f"White (Normal), {totals.get(wt, {}).get('total')} listed: quick sale **{fmt(quick(wt))}**, "
+          f"median of 10 cheapest {fmt(floor(wt))}{'' if full_only(wt) else ' (part-used listings)'}.\n")
     out["bases"][base] = {"listed": btot, "floor_ex": bf, "quick_ex": quick(f"floor|{base}|-"), "newest_n": len(new), "rarity": dict(rar),
-                          "newest_median_ex": st.median(newp) if newp else None, "mods": res}
+                          "newest_median_ex": st.median(newp) if newp else None,
+                          "white": {"listed": totals.get(wt, {}).get("total"), "floor_ex": floor(wt), "quick_ex": quick(wt),
+                                    "ten_use": full_only(wt)},
+                          "high_rolls": [], "mods": res}
+
+print("## High rolls\n\n| Base | Mod | Min roll | Listed | Quick sale | Median of 10 cheapest | Any roll (quick / median) |\n|---|---|---|---|---|---|---|")
+for tag in sorted(t for t in totals if t.startswith("high|")):
+    _, base, stat, vmin = tag.split("|")
+    m = names.get((base, stat), {})
+    anyt = f"floor|{base}|{stat}"
+    h = {"stat": stat, "mod": m.get("name"), "text": m.get("text"), "min": float(vmin), "listed": totals[tag]["total"],
+         "floor_ex": floor(tag), "quick_ex": quick(tag), "ten_use": full_only(tag)}
+    if base in out["bases"]:
+        out["bases"][base]["high_rolls"].append(h)
+    print(f"| {base} | {m.get('name')}: {m.get('text')} | {vmin} | {h['listed']} | {fmt(h['quick_ex'])} | {fmt(h['floor_ex'])} | "
+          f"{fmt(quick(anyt))} / {fmt(floor(anyt))} |")
+print()
 
 print("## Unique tablets\n\n| Unique | Listed | Quick sale | Median of 10 cheapest |\n|---|---|---|---|")
 for tag in sorted(t for t in totals if t.startswith("unique|")):
