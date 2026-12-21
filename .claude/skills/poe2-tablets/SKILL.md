@@ -1,0 +1,48 @@
+---
+name: poe2-tablets
+description: Value Path of Exile 2 Precursor Tablets - say which mods on which tablet base (Abyss, Breach, Delirium, Expedition, Irradiated, Overseer, Ritual, Temple, and the unique tablets) are worth money, check a tablet the user pasted or copied in game, and refresh the tablet price research from the trade API. Use for "is this tablet worth anything", "what tablet mods should I keep", "price my tablets", "rerun the tablet research", on any PC with this repo.
+---
+
+# PoE2 tablet values (ExileGuide repo)
+
+The user wants to **never undervalue a tablet by mistake**. Most tablets sell for 1 ex to a few chaos; a few mods
+on a few bases make a tablet worth 0.5-5+ div. A stash regex can't capture base-specific mods, so the answer is
+this lookup.
+
+## Files
+
+- `poe2-data/tablet-values.md`: the human-readable answer: what is worth money, per base, and the full price tables.
+  Read it first for any general question.
+- `poe2-data/tablet-values.json`: the same numbers for `check.py` (base floor, per-mod quick-sale and median floor, listing counts, uniques).
+- `poe2-data/tablet-mods.json`: every mod each base can roll (from poe2db) with its trade-API stat id.
+- `tools/tablet-research/check.py`: checks one tablet. Clipboard by default; `-` reads stdin; or a file path.
+- `tools/tablet-research/sample.py` + `analyze.py`: refresh the research (below).
+
+## Checking a tablet
+
+If the user pastes tablet text, pipe it in:
+`python tools/tablet-research/check.py - <<'EOF'` … `EOF`. If they say "check the one on my clipboard",
+run it without arguments (reads the Windows clipboard). Relay the verdict and the HIGH/worth lines.
+Notes:
+- Prices are for the mod alone on that base. A rare with two or more "worth" mods is worth more than either:
+  tell them to price-check the combination on trade (or with the Exiled Exchange 2 overlay).
+- Ctrl+Alt+C copies the affix names, which separates Overseer's "of the Devoted" (+1 Shrine) from "of Worship" (+1-2).
+  With plain Ctrl+C the checker assumes the pricier one.
+- "thin market" = under 10 listed: the price is a handful of asks, maybe price-fixers. Say so.
+
+## Refreshing the research
+
+1. Check the league name (`LEAGUE` in `sample.py` and `analyze.py`).
+2. `python tools/tablet-research/sample.py <outdir>`: about 280 trade searches. It spaces requests (14 s search,
+   8 s fetch), backs off on rate-limit headers and is resumable (re-run with the same outdir). Expect 1.5-4 hours:
+   the trade API limit is **per IP**, so the user's trade overlay and the other PC on the same network share it and
+   trigger 10-minute lockouts. Ask the user (and tell the other PC's session) to avoid trade searches meanwhile.
+3. `python tools/tablet-research/analyze.py <outdir> > <outdir>/report.md`: fetches poe.ninja rates, writes
+   `<outdir>/tablet-values.json`.
+4. Copy `tablet-values.json` to `poe2-data/`, update the summary in `poe2-data/tablet-values.md` from the report,
+   commit and push (`main`).
+
+New league or patch: rebuild `tablet-mods.json` from poe2db (`https://poe2db.tw/us/<Base>_Tablet`, the JSON in
+`new ModsView(...)`) and match mod texts to `https://www.pathofexile.com/api/trade2/data/stats`. Several mods share
+wording (e.g. "Map contains an additional Shrine" exists as two stat ids); after a sample run, compare the pool's ids
+with the `stat` the fetched listings carry and fix any that differ, then re-sample those.
