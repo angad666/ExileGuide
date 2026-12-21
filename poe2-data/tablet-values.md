@@ -20,6 +20,25 @@ Lights up every Delirium tablet (all ~0.4-0.9 div) and the three mods that are w
 Exiled and Undertaking are only ~1-5 c on some bases (see below), so run the checker on what it highlights.
 Checked against 6,000 Instant Buyout listings: it matches only these mods (and Delirium tablets).
 
+## Stash highlight per tablet type
+
+Each is two terms (both must match): the base, then the mods worth clearly more than a typical tablet of that base.
+Checked against the 2026-12-21 Instant Buyout sample: each matches exactly the tablets of its base with those mods (no other bases, nothing missed).
+
+| Base | Highlights | Regex |
+|---|---|---|
+| Abyss | Exiled (~0.7 div), of Undertaking (~0.6 div), of the Depths (8 c) | `"abyss t" "inhabited\|random modi\|abyssal dep"` |
+| Breach | of Undertaking (4 c), the only Breach mod over 3 c | `"breach t" "random modi"` |
+| Delirium | of Shattering (~0.85 div), of Undertaking, Exiled (~0.7 div), of Contest (~0.6 div), Simulacrum Splinters 25%+ (~0.6 div) | `"delirium t" "mirror sh\|random modi\|inhabited\|l rare modi\|(2[5-9]\|30)% increased stack"` |
+| Expedition | of Remnants (7 c), of Undertaking (4 c) | `"expedition t" "additional verisium r\|random modi"` |
+| Irradiated | of Undertaking (1+ div), Exiled (4 c) | `"irradiated t" "random modi\|inhabited"` |
+| Overseer | Exiled (~0.67 div), of Wisps at 2 Spirits (8 c), of Undertaking (7 c), of Contest (5 c) | `"overseer t" "inhabited\|2 additional az\|random modi\|l rare modi"` |
+| Ritual | of Prayers (2+ div), Omens 60%+ (6 c), of Contest (5 c), of Undertaking (4 c) | `"ritual t" "allow rerol\|(6\d\|70)% increased chance to be o\|l rare modi\|random modi"` |
+| Temple | additional Vaal Beacon Crystal (10 c), of Undertaking (5 c), of Contest (5 c) | `"temple t" "additional cry\|random modi\|l rare modi"` |
+
+Every Delirium tablet is worth ~0.4-0.6 div anyway; that regex picks out the best of them.
+Overseer's of Wisps with 1 Spirit reads the same as the cheap Azmeri's mod, so only the 2-Spirit roll is highlighted.
+
 ## By base
 
 Quick sale = 3rd-cheapest ask; median = median of the 10 cheapest. A "wall" means many sellers ask the same price, so a
