@@ -72,7 +72,7 @@ def quick(tag):
 
 names = {(b, m["stat"]): m for b, ms in POOL.items() for m in ms}
 COMMON = set.intersection(*[{x["family"] for x in v} for v in POOL.values()])   # mods every tablet can roll
-out = {"rates": {"ex_per_div": EX_PER_DIV, "ex_per_chaos": EX_PER_CHAOS}, "bases": {}, "uniques": {}}
+out = {"market": "securable", "rates": {"ex_per_div": EX_PER_DIV, "ex_per_chaos": EX_PER_CHAOS}, "bases": {}, "uniques": {}}
 print(f"1 div = {EX_PER_DIV:.0f} ex, 1 chaos = {EX_PER_CHAOS:.1f} ex. Listings in unknown currencies skipped: {dict(skipped)}\n")
 
 for base, mods in POOL.items():
