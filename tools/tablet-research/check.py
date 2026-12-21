@@ -57,6 +57,9 @@ rarity = next((l.split(":", 1)[1].strip() for l in lines if l.startswith("Rarity
 uses = next((int(m.group(1)) for l in lines if (m := re.search(r"(\d+) uses? remaining", l))), None)
 corrupted = any(l == "Corrupted" for l in lines)
 B = VAL["bases"].get(base, {})
+if VAL.get("market") != "securable":   # research run before 2026-12-21 searched in-person listings
+    print("WARNING: these prices are from in-person trade listings, not Instant Buyout (the real 1.0 market):\n"
+          "         they can be far too low. Re-run the research (sample.py now uses Instant Buyout).\n")
 print(f"{rarity} {base}  ·  {uses if uses is not None else '?'} uses{'  ·  corrupted' if corrupted else ''}")
 print(f"Plain {base} sells for about {fmt(B.get('quick_ex'))} ({B.get('listed')} listed).")
 
