@@ -1,5 +1,9 @@
 # T15 waystone stash regex (Conquerors of Wraeclast)
 
+> **Warning (2026-12-21): these prices come from in-person ("online") trade listings, not Instant Buyout.** In 1.0 the real
+> market is Instant Buyout (e.g. white Delirium tablets: 107 in person, many cheap and days old, vs 1,714 Instant Buyout at
+> ~170 ex for 10 uses). Treat the numbers below as unreliable until the research is re-run; the samplers now use Instant Buyout.
+
 Paste into the stash or vendor search box (include the quotes). Each regex highlights a waystone if **any** one of its stats reaches the threshold.
 Last researched **2026-12-20** (first run 2026-12-19, see the bottom).
 

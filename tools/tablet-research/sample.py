@@ -74,7 +74,7 @@ def req(kind, url, body=None):
 
 
 def search(base, stat=None, name=None, sort=None):
-    q = {"status": {"option": "online"}, "type": base,
+    q = {"status": {"option": "securable"}, "type": base,
          "filters": {"trade_filters": {"filters": {"sale_type": {"option": "priced"}}}},
          "stats": [{"type": "and", "filters": [{"id": stat}] if stat else []}]}
     if name:

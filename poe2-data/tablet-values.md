@@ -1,5 +1,9 @@
 # PoE2 tablet values (Conquerors of Wraeclast)
 
+> **Warning (2026-12-21): these prices come from in-person ("online") trade listings, not Instant Buyout.** In 1.0 the real
+> market is Instant Buyout (e.g. white Delirium tablets: 107 in person, many cheap and days old, vs 1,714 Instant Buyout at
+> ~170 ex for 10 uses). Treat the numbers below as unreliable until the research is re-run; the samplers now use Instant Buyout.
+
 Researched **2026-12-21** from the PoE2 trade API (online sellers, priced listings, uniques excluded from base and mod searches).
 1 div = 323 ex = 24 chaos (poe.ninja, 2026-12-21).
 

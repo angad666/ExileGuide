@@ -55,7 +55,7 @@ def req(kind, url, body=None):
 
 
 def search(map_filters, sort):
-    q = {"query": {"status": {"option": "online"},
+    q = {"query": {"status": {"option": "securable"},
                    "stats": [{"type": "and", "filters": []}],
                    "filters": {"type_filters": {"filters": {"category": {"option": "map.waystone"}}},
                                "trade_filters": {"filters": {"sale_type": {"option": "priced"}}},
