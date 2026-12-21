@@ -18,6 +18,32 @@ To check a tablet: copy it in game (Ctrl+C, or Ctrl+Alt+C for affix names) and r
 Highlights the mods below that are valuable on most bases. They are flags, not verdicts: an extra Essence/Shrine/Strongbox/Spirit/Circle is ~0.5-1 div on Delirium or Breach but ~1 chaos on Expedition. Run the checker on anything it lights up.
 Checked against 3,000 sampled tablets: it matches only these mods and none of the unique tablets' lines.
 
+## White (Normal) tablets
+
+Checked 2026-12-21 (20 cheapest priced online white listings per base, all with 10 uses). White tablets ask more than
+the "any mods" floor above on some bases, because they can still be crafted.
+
+| Base | White listed | Quick sale (3rd cheapest) | Median of 10 cheapest |
+|---|---|---|---|
+| Delirium | 104 | 10 ex | 12 ex |
+| Abyss | 383 | 5 ex | 10 ex |
+| Ritual | 458 | 10 ex | 10 ex |
+| Breach | 392 | 5 ex | 7 ex |
+| Irradiated | 1,202 | 1 ex | 2 ex |
+| Temple | 888 | 1 ex | 1 ex |
+| Expedition | 3,100 | 1 ex | 1 ex |
+| Overseer | 0 (none listed white) | – | – |
+
+## High rolls (2026-12-21 follow-up)
+
+The per-mod tables use the cheapest listing at any roll. Re-checked with a minimum roll:
+
+| Mod | Roll range | Any roll (quick / median) | High roll | High roll quick / median |
+|---|---|---|---|---|
+| Delirium: increased Stack size of Simulacrum Splinters | 15-30% | 10 ex / 1.8 c | >= 25% (20 listed) | **0.5 div / 1 div** |
+| Delirium: more likely to spawn Unique Bosses | 15-30% | 3 c / 5 c | >= 25% (27 listed) | **5 c / 0.37 div** |
+| Ritual: Favours have increased chance to be Omens | 35-70% | 1 c / 2 c | >= 60% (69 listed) | **4 c / 5 c** |
+
 ## The watch list
 
 **Quick sale** is the 3rd-cheapest ask, what a tablet sells for fast. **Median** is the median of the 10 cheapest asks.
@@ -64,7 +90,8 @@ When they differ a lot, few are listed and asks are spread out: the real value i
 ## What the numbers mean (and don't)
 
 - They are **asking prices for a tablet with that mod**, not sale prices, so treat them as estimates. A rare tablet with two or more of these mods is worth more than either alone: price-check the combination.
-- Rolls matter less than which mod it is. The exception is of Prayers, where 3 rerolls clearly asks more than 1.
+- Rolls matter for some mods: the tables below are the cheapest listing at **any** roll, so a high roll can be worth far more
+  (see "High rolls" below). Known cases: of Prayers (3 rerolls), Delirium Simulacrum Splinters and Unique Bosses, Ritual Omens.
 - Uses left: almost all listings have the full 10 uses. Scale down for part-used tablets.
 - Several "1 additional X" mods only exist in 10-50 listings per base, so one seller can move them. The thin flags say where.
 
