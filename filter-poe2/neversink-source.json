@@ -1,16 +1,16 @@
 {
- "version": "1.0.2.2026.356.5",
- "source": "poe2-profile LnlDQocB",
- "url": "https://pathofexile2.com/internal-api/item-filters/LnlDQocB",
- "fetched": "2026-12-22T06:28:04.799Z",
+ "version": "1.0.2.2026.357.1",
+ "source": "fb-economy",
+ "url": "https://www.filterblade.xyz/datafilesPoe2/filters/NeverSink_AutoEcoUpdate_tmpstandard/NeverSink%27s%20filter%202%20-%200-SOFT.filter",
+ "fetched": "2026-12-23T03:45:35.419Z",
  "candidates": [
   {
-   "source": "poe2-profile LnlDQocB",
-   "version": "1.0.2.2026.356.5"
+   "source": "fb-economy",
+   "version": "1.0.2.2026.357.1"
   },
   {
-   "source": "fb-economy",
-   "version": "1.0.2.2026.356.1"
+   "source": "poe2-profile LnlDQocB",
+   "version": "1.0.2.2026.357.1"
   },
   {
    "source": "fb-base",
