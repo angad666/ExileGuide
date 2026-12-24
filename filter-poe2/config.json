@@ -3,11 +3,6 @@
   "outputName": "SSS-PoE2.filter",
   "strictness": "SEMI-STRICT",
   "neversinkEconomy": "tmpstandard",
-  "_hideTiers": "2026-12-24 (user: 'hide ultimatums and djinn barya from the filter'): every NeverSink rule for Djinn Barya (trialkeysanctum*) and Inscribed Ultimatum (trialkeyultimatum*, incl. his reward tier) is hidden at every item level. Same entries in maps-config.json.",
-  "hideTiers": [
-    "\\$type->miscmapitemsextra \\$tier->trialkeysanctum",
-    "\\$type->miscmapitemsextra \\$tier->trialkeyultimatum"
-  ],
   "highlightRarities": [
     "Normal",
     "Magic",

@@ -9,6 +9,12 @@ The user plays PoE2 with **daggers and quarterstaffs** (a Dex/Int character). Th
 NeverSink's newest PoE2 filter at a strictness they choose + our highlight block for the best bases.
 Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`), so any PC with a clone can run it.
 
+## Which filter a change request is for
+
+**Every filter change the user asks for goes into the maps filter only** (`maps-config.json` -> SSS-PoE2-Maps), unless they
+mention the leveling filter (`config.json` -> SSS-PoE2). User, 2026-12-24: "all changes are for the mapping filter unless i
+mention the leveling filter". Shared code or data (build.js, craft-bases.json, ggg.js) must not change SSS-PoE2 as a side effect.
+
 ## The user's standing rules (do not change without them asking)
 
 1. **Weapons**: daggers with the **top 2 physical DPS** bases available at the character's level
@@ -42,10 +48,6 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
    patch CDN by `fetch-gamedata.js`) and beat poe2db's; a name that is not in the game's item list
    (`filter-poe2/gamedata-names.txt`) is never used and is taken out of NeverSink's part. Runeforged /
    Runemastered bases are excluded (crafted from a base + Verisium, not drops; poe2db lists several stat variants).
-5b. **Djinn Barya and Inscribed Ultimatum are hidden in both filters** (2026-12-24, user: "hide ultimatums and djinn barya
-   from the filter"), at every item level, incl. NeverSink's Magic/Rare/Unique Ultimatum reward rule: `hideTiers` entries
-   `trialkeysanctum` / `trialkeyultimatum` in config.json and maps-config.json. The four "Test of ... Barya" are separate
-   items (`trialspecial`) and still follow NeverSink.
 6. **Updates once a day**, and **every update is committed and pushed** to git.
 
 "At my level" is done with an **ItemLevel** ladder (since 2026-12-12): for each item level, the top bases whose drop
@@ -143,6 +145,10 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
      splinters `t5` (single Breach splinters; single **Simulacrum Splinters stay shown** in his t5 look, user: "they're
      rare", via the entry's `keep` list). Wombgifts left alone. A pattern that matches no live rule
      fails the build. If the strictness changes, re-pick the lowest shown tiers.
+
+7. **Djinn Barya and Inscribed Ultimatum hidden** (2026-12-24, user: "hide ultimatums and djinn barya from the filter"; maps
+   filter only) at every item level, incl. NeverSink's Magic/Rare/Unique Ultimatum reward rule: `hideTiers` entries
+   `trialkeysanctum` / `trialkeyultimatum`. The four "Test of ... Barya" are separate items (`trialspecial`) and still show.
 
 Checks: outside the [[SSS-MAPS]] block, the unid block and the untiered-unique rule, the output equals
 `applyStrictness(neversink-soft.filter, 'STRICT')` with GGG's fixes (2026-12-14: identical except the two names the game
