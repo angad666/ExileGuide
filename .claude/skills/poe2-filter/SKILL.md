@@ -42,6 +42,10 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
    patch CDN by `fetch-gamedata.js`) and beat poe2db's; a name that is not in the game's item list
    (`filter-poe2/gamedata-names.txt`) is never used and is taken out of NeverSink's part. Runeforged /
    Runemastered bases are excluded (crafted from a base + Verisium, not drops; poe2db lists several stat variants).
+5b. **Djinn Barya and Inscribed Ultimatum are hidden in both filters** (2026-12-24, user: "hide ultimatums and djinn barya
+   from the filter"), at every item level, incl. NeverSink's Magic/Rare/Unique Ultimatum reward rule: `hideTiers` entries
+   `trialkeysanctum` / `trialkeyultimatum` in config.json and maps-config.json. The four "Test of ... Barya" are separate
+   items (`trialspecial`) and still follow NeverSink.
 6. **Updates once a day**, and **every update is committed and pushed** to git.
 
 "At my level" is done with an **ItemLevel** ladder (since 2026-12-12): for each item level, the top bases whose drop

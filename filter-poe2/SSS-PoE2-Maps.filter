@@ -1,7 +1,7 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.3.2026.358.1 (fb-economy) at STRICT
 # + [[SSS-CRAFT]] crafting starter bases (filter-poe2/craft-bases.json): Storm Dagger, Hexed Blade, Cinquedea.
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-24T03:45:57Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-24T10:28:39Z.
 #   Bases from poe2db (2026-12-24), stats from GGG's game data 1.0.1.2; usage: none yet.
 # + [[SSS-GOLD]] 8 vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -33287,48 +33287,48 @@ Show # $type->fragments->generic $tier->restex !utility_unknownitem
 #===============================================================================================================
 # !! Waypoint c10.ascendancy.all : "Trial Keys" : "Fragments"
 
-Show # $type->miscmapitemsextra $tier->trialkeyultimatumreward !fragments_a
+Hide # $type->miscmapitemsextra $tier->trialkeyultimatumreward !fragments_a !sss_hidden_tier
 	Rarity Magic Rare Unique
 	BaseType == "Inscribed Ultimatum"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
 	SetBackgroundColor 220 0 255 255
-	PlayAlertSound 1 300
-	PlayEffect Red
-	MinimapIcon 0 Red Hexagon
+#	PlayAlertSound 1 300
+#	PlayEffect Red
+#	MinimapIcon 0 Red Hexagon
 
-Show # %HS4 $type->miscmapitemsextra $tier->trialkeysanctumtop !fragments_c
+Hide # %HS4 $type->miscmapitemsextra $tier->trialkeysanctumtop !fragments_c !sss_hidden_tier
 	ItemLevel >= 80
 	BaseType == "Djinn Barya"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 180 75 225 255
-	PlayAlertSound 2 300
-	PlayEffect Purple Temp
-	MinimapIcon 1 White Hexagon
+#	PlayAlertSound 2 300
+#	PlayEffect Purple Temp
+#	MinimapIcon 1 White Hexagon
 
-Show # %H4 $type->miscmapitemsextra $tier->trialkeysanctum3 !fragments_c
+Hide # %H4 $type->miscmapitemsextra $tier->trialkeysanctum3 !fragments_c !sss_hidden_tier
 	ItemLevel >= 60
 	BaseType == "Djinn Barya"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 180 75 225 255
-	PlayAlertSound 2 300
-	PlayEffect Purple Temp
-	MinimapIcon 1 White Hexagon
+#	PlayAlertSound 2 300
+#	PlayEffect Purple Temp
+#	MinimapIcon 1 White Hexagon
 
-Show # %HS3 $type->miscmapitemsextra $tier->trialkeysanctum2 !fragments_fragdmuted
+Hide # %HS3 $type->miscmapitemsextra $tier->trialkeysanctum2 !fragments_fragdmuted !sss_hidden_tier
 	ItemLevel >= 45
 	BaseType == "Djinn Barya"
 	SetFontSize 40
 	SetTextColor 200 75 200 255
 	SetBorderColor 200 75 200 255
 	SetBackgroundColor 50 0 75
-	PlayEffect Purple Temp
-	MinimapIcon 2 White Hexagon
+#	PlayEffect Purple Temp
+#	MinimapIcon 2 White Hexagon
 
 Hide # %H2 $type->miscmapitemsextra $tier->trialkeysanctum1 !fragments_fragdmuted
 	BaseType == "Djinn Barya"
@@ -33347,29 +33347,29 @@ Show # %HS5 $type->miscmapitemsextra $tier->trialspecial !fragments_c
 	PlayEffect Purple Temp
 	MinimapIcon 1 White Hexagon
 
-Show # %HS4 $type->miscmapitemsextra $tier->trialkeyultimatumtop !fragments_c
+Hide # %HS4 $type->miscmapitemsextra $tier->trialkeyultimatumtop !fragments_c !sss_hidden_tier
 	ItemLevel >= 80
 	BaseType == "Inscribed Ultimatum"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 180 75 225 255
-	PlayAlertSound 2 300
-	PlayEffect Purple Temp
-	MinimapIcon 1 White Hexagon
+#	PlayAlertSound 2 300
+#	PlayEffect Purple Temp
+#	MinimapIcon 1 White Hexagon
 
-Show # %H4 $type->miscmapitemsextra $tier->trialkeyultimatumhigh !fragments_c
+Hide # %H4 $type->miscmapitemsextra $tier->trialkeyultimatumhigh !fragments_c !sss_hidden_tier
 	ItemLevel >= 75
 	BaseType == "Inscribed Ultimatum"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 180 75 225 255
-	PlayAlertSound 2 300
-	PlayEffect Purple Temp
-	MinimapIcon 1 White Hexagon
+#	PlayAlertSound 2 300
+#	PlayEffect Purple Temp
+#	MinimapIcon 1 White Hexagon
 
-Show # %HS2 $type->miscmapitemsextra $tier->trialkeyultimatumlow !fragments_fragdmuted
+Hide # %HS2 $type->miscmapitemsextra $tier->trialkeyultimatumlow !fragments_fragdmuted !sss_hidden_tier
 	BaseType == "Inscribed Ultimatum"
 	SetFontSize 40
 	SetTextColor 200 75 200 255
