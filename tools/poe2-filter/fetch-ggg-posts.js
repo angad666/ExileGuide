@@ -77,8 +77,12 @@ async function main() {
   fs.mkdirSync(DIR, { recursive: true });
   const posts = [];
   for (const tag of ['announcement', 'patch-notes']) {
-    const j = await getJson(`${API}/posts?tags[]=${tag}`);
-    posts.push(...(j.data || []));
+    // the list is oldest first, 20 per page: page through it with limit (max 40) + offset, or new posts are never seen
+    for (let offset = 0, total = 1; offset < total; offset += 40) {
+      const j = await getJson(`${API}/posts?tags[]=${tag}&limit=40&offset=${offset}`);
+      posts.push(...(j.data || []));
+      total = ((j.meta || {}).pagination || {}).total || 0;
+    }
   }
   const wanted = posts.filter((p) => p.author && p.author.staff && /item filter/i.test(p.title));
   let saved = 0;

@@ -193,7 +193,8 @@ quivers use NeverSink's top rare base tier (`$type->rr $tier->t1_top`) for their
 Before a patch GGG posts "Item Filter Information" (class splits, new, renamed, removed items) on pathofexile2.com.
 `fetch-ggg-posts.js` (run by daily.js) reads them from pathofexile2.com's own JSON API, no login or browser needed:
 - `https://pathofexile2.com/internal-api/community/posts?tags[]=announcement` (News; also `tags[]=patch-notes`;
-  the bracket form is required, `tags=x` is a 400) -> `/internal-api/community/posts/<id>` = ProseMirror JSON.
+  the bracket form is required, `tags=x` is a 400; the list is **oldest first**, 20 per page:
+  only `limit` (max 40) + `offset` page through it, fixed in the fetcher 2026-12-25, `page`/`perPage` are ignored) -> `/internal-api/community/posts/<id>` = ProseMirror JSON.
 - `https://pathofexile2.com/internal-api/item-filters/ladder?sortBy=followers` and `/internal-api/item-filters/<id>`:
   public online filters incl. NeverSink's profile (owner `NeverSink#3349`: 0toosoft=SOFT `LnlDQocB`, 1regular `2gQ1Mofj`,
   2semistr `ER174xSj`, 3strict `XjNoVxsq`, 4verystr `nN3jOauR`, 5uberstr `A2Oe47SM`, 6uberplu `4pQrzmUJ`); the `filter`
@@ -218,6 +219,10 @@ Renames that GGG only mentions in ordinary patch notes (no Item Filter Informati
 post file in the same format: `filter-poe2/ggg/post-12865.txt` (1.0.0c, 2026-12-17: Crimson Copper / Leather / Silver
 -> Sanguar Resin / Thread / Oil). Check the new names in `gamedata-names.txt` first. NeverSink's 1.0.1a already had
 them, so it was a no-op that day; it is there for the gap between a patch and his update.
+
+1.0.1 (2026-12-23, post 24252, no Item Filter Information post): checked 2026-12-25 against game data 1.0.1.2.2. NeverSink
+1.0.3 already tiers Bat Idol, Bloodbound Essence, Essence of the Sanguar and the two Enriched amulets; the newly droppable
+uniques Goldshaper, Gatecrasher and Zalatl's Ire show through SSS-UNTIERED-UNIQUE. Nothing had to be added by hand.
 
 Why it matters: an unknown BaseType or Class can stop the game loading the filter. On 1.0 launch day (2026-12-11)
 NeverSink's 1.0.0 still named 88 removed items (611 times) and the old "Shields" class (86 times; now Tower Shields,
