@@ -1,5 +1,5 @@
-{"patch": "1.0.1.2", "fetched": "2026-12-24T03:45:19.543Z",
-"source": "GGG patch CDN https://patch-poe2.poecdn.com/1.0.1.2/Bundles2/ (game data: BaseItemTypes, WeaponTypes, ArmourTypes)",
+{"patch": "1.0.1.2.2", "fetched": "2026-12-25T03:24:52.111Z",
+"source": "GGG patch CDN https://patch-poe2.poecdn.com/1.0.1.2.2/Bundles2/ (game data: BaseItemTypes, WeaponTypes, ArmourTypes)",
 "bases": [
 {"class":"Body Armours","name":"Chain Mail","id":"Metadata/Items/Armours/BodyArmours/FourBodyStrDex1","dropLevel":1,"tags":["str_dex_armour","ezomyte_basetype"],"armour":25,"evasion":16,"es":null},
 {"class":"Body Armours","name":"Garment","id":"Metadata/Items/Armours/BodyArmours/FourBodyStrDexIntBase","dropLevel":1,"tags":["str_dex_int_armour"],"armour":null,"evasion":null,"es":null},
