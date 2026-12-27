@@ -60,6 +60,8 @@ Ties for 2nd place are all highlighted (e.g. several endgame robes with the same
 
 ## Vendor-gold pickups (maps filter only, 2026-12-15)
 
+**Since 2026-12-27 only Jewels** (Rare, Magic): Daggers, Rings, Amulets and Belts were dropped, see maps rule 8. The rest of this section is the original research.
+
 The user asked to optimise gold per inventory slot, and wants gold-only items to look different from everything else.
 `filter-poe2/gold.json` lists Class + Rarity pairs (Rare Amulets, Rings, Jewels, Belts, Daggers; Magic Amulets, Jewels);
 `tools/poe2-filter/gold.js` (run when the filter's config has `vendorGold: true`: only maps-config.json; SSS-PoE2 is the levelling filter and gets none) puts a `Show # SSS-GOLD ...` rule with the gold look
@@ -74,6 +76,9 @@ item level 80: rare amulet 8.4k, jewel 6.6k, ring 5.5k, magic amulet 3.8k, rare 
 weapons" holds only for daggers (and wands, which have no base price): other one-hand weapons are 2x3 in PoE2.
 
 ## Crafting starter bases (both filters, 2026-12-15)
+
+**Off in both filters since 2026-12-27** (`enabled: false` in craft-bases.json; user: "my starting bases are exceptional now").
+NeverSink's exceptional rules show those. The rest of this section describes the block if it is switched back on.
 
 The user wants to craft a physical dagger (impale + physical/chaos, Ethereal Knives and Whirling Blades) and asked the
 filter to "highlight the best starter base candidates". `filter-poe2/craft-bases.json` (bases + why, item levels, mods,
@@ -136,7 +141,7 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
      below level 19 and uncut support gems below level 5 hidden; level 5 support gems shown quietly (no sound or icon).
      poe.ninja that day: skill 20 = 70c, 19 = 2.1c, 18 and below <= 0.6c; support gems 0.4-0.5c at every level
      (1 chaos ~ 14 exalted). Spirit, lineage and corrupted gems stay NeverSink's.
-   - **Jewellery and charms** (`stricterRules`, applied by build.js `prepare` through `applyStrictness` steps):
+   - **Jewellery and charms** (jewellery replaced by rule 8 on 2026-12-27; `stricterRules`, applied by build.js `prepare` through `applyStrictness` steps):
      NeverSink's `$type->endgame->jewellery` / `charms` (Normal / Magic) two levels stricter, i.e. UBER-STRICT for them.
    - **Uniques and currency one NeverSink tier stricter** (same day, user: "by 1 tier ... I mean NeverSink tier", i.e.
      his item tiers, not prices): `hideTiers` in maps-config.json (build.js `hideTiers()`, after the strictness) turns the
@@ -149,6 +154,19 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
 7. **Djinn Barya and Inscribed Ultimatum hidden** (2026-12-24, user: "hide ultimatums and djinn barya from the filter"; maps
    filter only) at every item level, incl. NeverSink's Magic/Rare/Unique Ultimatum reward rule: `hideTiers` entries
    `trialkeysanctum` / `trialkeyultimatum`. The four "Test of ... Barya" are separate items (`trialspecial`) and still show.
+
+8. **No build looks; weapons, armour and jewellery only when worth picking up and ID'ing** (2026-12-27, user: "the filter
+   currently has special highlights for my items/build. I don't need that anymore as my starting bases are exceptional
+   now. Update the filter so that only items worth picking up and ID'ing show", then: "that only applies to weapons,
+   armour and jewellery"). This overrides rules 3 and 4b and the build-base exceptions in 5 and 6:
+   - `special` and `buildWeapons` empty, `t1ItemLevel` null, crafting block off: every class follows `offBuild`. Weapons
+     and armour show only unidentified: Rare tier 3+ on the best base / NeverSink's T1 bases, Rare and Magic tier 4+ on the top 2.
+   - **Rings, amulets, belts** (`jewellery`, `[[SSS-MAPS-JEWELLERY]]` in front of [[0600]]): unidentified Rare tier 3+ or
+     Magic tier 4+ on any base (NeverSink's [[0800]] look); unidentified Rares of any tier only on his best bases at item
+     level 82+ (`rr->jewelleryeg t1`); Normal only on his economy crafting bases ([[0700]]). Identified ones hidden.
+   - Always shown, because NeverSink's rules above [[0600]] come first: exceptional (extra sockets, quality 21+),
+     exotic bases, identified top mods, twice corrupted. Economy-priced Normal weapons / armour stay hidden as before.
+   - Currency, gems, uniques, charms, jewels etc. unchanged. SSS-PoE2 (levelling) keeps its ladders, only the crafting block went.
 
 Checks: outside the [[SSS-MAPS]] block, the unid block and the untiered-unique rule, the output equals
 `applyStrictness(neversink-soft.filter, 'STRICT')` with GGG's fixes (2026-12-14: identical except the two names the game

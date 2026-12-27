@@ -8,17 +8,10 @@
   "martialClasses": ["Bows", "Crossbows", "Daggers", "Claws", "Flails", "One Hand Axes", "One Hand Maces", "One Hand Swords", "Quarterstaves", "Spears", "Talismans", "Traps", "Two Hand Axes", "Two Hand Maces", "Two Hand Swords"],
   "casterClasses": ["Wands", "Staves", "Sceptres"],
   "usageOnlyClasses": ["Quivers"],
-  "_special": "the user's own build: pure Evasion body armours and Evasion/ES hybrid body armours, helmets, gloves and boots get the loud style (hybrid body armours added 2026-12-15); daggers too since 2026-12-16 (no tag = the whole class).",
-  "special": [
-    { "class": "Body Armours", "tag": "dex_armour" },
-    { "class": "Body Armours", "tag": "dex_int_armour" },
-    { "class": "Helmets", "tag": "dex_int_armour" },
-    { "class": "Gloves", "tag": "dex_int_armour" },
-    { "class": "Boots", "tag": "dex_int_armour" },
-    { "class": "Daggers" }
-  ],
-  "_buildWeapons": "2026-12-16 (user: 'there should be more daggers'; build = daggers + Evasion/ES gear, 'just highlighted differently, all bases can be sold'): every dagger base from drop level 61 (Cinquedea, Hexed Blade and the endgame daggers) is shown in the special look, not only the top physical DPS one. Still behind the T1 item level gate.",
-  "buildWeapons": [{ "class": "Daggers", "minDropLevel": 61 }],
+  "_special": "2026-12-27 (user: 'the filter has special highlights for my items/build, I don't need that anymore, my starting bases are exceptional now'): empty, no base gets the loud build look, so every class follows offBuild below. Until then: Evasion and Evasion/ES armour and daggers. Entries are { class, tag? } and use styles.special.",
+  "special": [],
+  "_buildWeapons": "2026-12-27: empty (same request). Was [{ class: Daggers, minDropLevel: 61 }]: every endgame dagger base shown.",
+  "buildWeapons": [],
   "_usage": "poe.ninja build data (filter-poe2/maps-usage.json): a base worn by >= minShare of all characters is shown at every item level; a caster weapon base used by >= casterShare of the characters using that class is best. While the file is missing, caster weapons and quivers use NeverSink's top rare base tier (his rr t1) for that class as a stand-in.",
   "usage": { "file": "maps-usage.json", "minShare": 0.02, "casterShare": 0.10 },
   "_vendorGold": "vendor-gold pickups from filter-poe2/gold.json (2026-12-15). Only this filter: SSS-PoE2 is for levelling.",
@@ -27,9 +20,8 @@
   "neverSinkT1Rares": true,
   "_minUnidTier": "unidentified tier >= this shows on the top 2 bases of each class / defence type ladder at its item level, and skips the T1 gate (user, 2026-12-17: 't4 and 5 shouldn't show on any base, only the top 2 of each offence/defence class'; before that it showed on any base).",
   "minUnidTier": 4,
-  "_t1ItemLevel": "2026-12-16 (user): 'hide all untiered magic and rare items that cannot roll T1 mods; for unid tiered magic and rare items don't keep this restriction'. Untiered = identified, or unidentified with no tier shown (UnidentifiedItemTier <= 1; tiers shown are 2-5). Level = the highest required level of any prefix/suffix that can spawn on the class (RePoE export of GGG's 1.0.0.4 game data, mods.min.json + base_items.min.json): 82 everywhere (resistances, % physical damage, movement speed...), 80 on wands and staves. A hide gate in front of [[SSS-CRAFT]] and [[SSS-MAPS]], so it also covers the crafting bases and NeverSink's T1 rares; NeverSink's rules above [[0600]] (exotic bases, exceptional quality/sockets, identified top mods, twice corrupted) and the vendor-gold pickups still show. Same day: Normal items only on the top base of each ladder (best for its class / defence type); later that day (user: \"whites are also only relevant if they can roll t1 mods\") Normal items go through the same gate.",
-  "_unidTierMax": "2026-12-17 (user): 'hide t2 unid'd items unless they are capable of rolling t1 mods': unidentified tier 2 goes through the gate too (was only tier 1 / no tier). Tier 3+ still skips it.",
-  "t1ItemLevel": { "default": 82, "classes": { "Wands": 80, "Staves": 80 }, "unidTierMax": 2 },
+  "_t1ItemLevel": "off since 2026-12-27: with no build bases left, weapons and armour only show unidentified tier 3+ (offBuild), which the gate never touched. It hid untiered gear below the item level where every top mod tier can roll: { default: 82, classes: { Wands: 80, Staves: 80 }, unidTierMax: 2 }.",
+  "t1ItemLevel": null,
   "_offBuild": "2026-12-20 (user: 'hide some normals, magics and rares which won't sell for much or aren't worth crafting on'): on bases outside the build's special look (every non-Evasion / non-EV-ES armour, every weapon class but daggers), the best-base rules show only Rares, and only unidentified with tier >= minUnidTier. Normal and Magic and untiered rares there are hidden. Also applies to NeverSink's T1 rare rules. The unid tier 4+ top-2 rules, build bases (special) and the crafting daggers are unchanged.",
   "offBuild": { "rarities": ["Rare"], "minUnidTier": 3 },
   "_gems": "2026-12-20 (user: 'I want to see less skill and support gems'). poe.ninja that day (Conquerors of Wraeclast, 1 chaos ~ 14 exalted): uncut skill gem 20 = 70c, 19 = 2.1c, 18 and below <= 0.6c; uncut support gems 0.4-0.5c at every level. In maps (area 65+): skill gems below 19 and support gems below 5 hidden, level 5 support gems shown quietly (no sound / icon). Uncut spirit gems, lineage and corrupted gems stay NeverSink's.",
@@ -39,12 +31,15 @@
     "supportMinLevel": 5,
     "supportStyle": ["SetFontSize 35", "SetTextColor 20 240 240", "SetBorderColor 20 240 240 150"]
   },
-  "_stricterRules": "2026-12-20 (same request): NeverSink's endgame Normal / Magic jewellery and charm rules two levels stricter (UBER-STRICT for them): magic rings / amulets / belts only on his jt1 bases (any item level) and jt2 at 82+; charms only quality 18+ or his top charms at 83+. Rare jewellery is unchanged (vendor-gold pickups show it anyway).",
+  "_jewellery": "2026-12-27 (user: 'only items worth picking up and ID'ing show', for weapons, armour and jewellery): [[SSS-MAPS-JEWELLERY]] hides rings, amulets and belts that are identified, Rare below unidentified tier rareMinUnidTier or Magic below magicMinUnidTier. Exception: unidentified Rares of any tier matching the NeverSink rule anyTierRule (his best jewellery bases at item level 82+, where every top mod can roll). What passes gets NeverSink's [[0800]] look. Normal ones: only his economy crafting bases ([[0700]], priced daily). His rules above [[0600]] (exotic bases, identified top mods, twice corrupted) still come first.",
+  "jewellery": { "classes": ["Amulets", "Rings", "Belts"], "rareMinUnidTier": 3, "magicMinUnidTier": 4, "anyTierRule": "\\$type->rr->jewelleryeg \\$tier->t1\\b" },
+  "_stricterRules": "2026-12-20: NeverSink's endgame Normal / Magic charm rules two levels stricter (UBER-STRICT for them): only quality 18+ or his top charms at 83+. Jewellery was in here too until 2026-12-27 (now hidden by hideTiers + jewellery).",
   "stricterRules": [
-    { "match": "\\$type->endgame->(jewellery|charms)\\b", "levels": 2 }
+    { "match": "\\$type->endgame->charms\\b", "levels": 2 }
   ],
-  "_hideTiers": "2026-12-20 (user: 'stricten the filter for uniques and currencies as well by 1 tier ... by tier I mean NeverSink tier'): the lowest NeverSink tier still shown at STRICT in each unique / currency group is hidden (build.js hideTiers). Uniques: hideable (his tier c; t3 and t3boss stay). Currency: e (Lesser Jeweller's Orb, Orb of Transmutation) and supplymagic (Orb of Augmentation), his bottom layer (both %H3). Essence e, catalysts d, omens d, liquid emotions d, splinters t5 (single Breach splinters; single Simulacrum Splinters are kept in his t5 look, user 2026-12-20: 'they're rare'). Wombgifts (class Wombgifts, Genesis Tree) left alone. If the strictness changes, re-check which tier is the lowest shown. 2026-12-24 (user: 'hide ultimatums and djinn barya from the filter'): all Djinn Barya (trialkeysanctum*) and Inscribed Ultimatum (trialkeyultimatum*) rules hidden, in this filter only.",
+  "_hideTiers": "2026-12-20 (user: 'stricten the filter for uniques and currencies as well by 1 tier ... by tier I mean NeverSink tier'): the lowest NeverSink tier still shown at STRICT in each unique / currency group is hidden (build.js hideTiers). Uniques: hideable (his tier c; t3 and t3boss stay). Currency: e (Lesser Jeweller's Orb, Orb of Transmutation) and supplymagic (Orb of Augmentation), his bottom layer (both %H3). Essence e, catalysts d, omens d, liquid emotions d, splinters t5 (single Breach splinters; single Simulacrum Splinters are kept in his t5 look, user 2026-12-20: 'they're rare'). Wombgifts (class Wombgifts, Genesis Tree) left alone. If the strictness changes, re-check which tier is the lowest shown. 2026-12-24 (user: 'hide ultimatums and djinn barya from the filter'): all Djinn Barya (trialkeysanctum*) and Inscribed Ultimatum (trialkeyultimatum*) rules hidden, in this filter only. 2026-12-27: his plain Normal / Magic jewellery rules (endgame->jewellery jt*), see jewellery.",
   "hideTiers": [
+    "\\$type->endgame->jewellery \\$tier->jt",
     "\\$type->uniques \\$tier->hideable\\b",
     "\\$type->currency \\$tier->(e|supplymagic)\\b",
     "\\$type->currency->essence \\$tier->e\\b",
@@ -72,7 +67,7 @@
     "Magic": "136 136 255 255",
     "Normal": "200 200 200 255"
   },
-  "_styles": "special = the main filter's loud armour style (cyan, beam, NeverSink's B/C/D currency sound). best = every other best / popular base: visible, no sound. unid = magic/rare gear on other bases that is unidentified with tier >= minUnidTier and that NeverSink's own tier rules did not style. hidden = NeverSink's hide-layer look (seen with Alt held).",
+  "_styles": "special = the main filter's loud armour style (unused while special is empty). best = every other best / popular base: visible, no sound. unid = magic/rare gear on other bases that is unidentified with tier >= minUnidTier and that NeverSink's own tier rules did not style. hidden = NeverSink's hide-layer look (seen with Alt held).",
   "styles": {
     "special": {
       "Rare": ["SetFontSize 45", "SetBorderColor 80 240 255 255", "SetBackgroundColor 0 70 140 255", "PlayAlertSound 2 300", "PlayEffect Cyan", "MinimapIcon 0 Cyan Diamond"],

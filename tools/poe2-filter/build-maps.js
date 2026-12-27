@@ -24,6 +24,10 @@
 //      base from minDropLevel up, in the special look. Untiered Normal / Magic / Rare (identified, or unidentified without a tier: UnidentifiedItemTier <= 1) below the item
 //      level where every top mod tier can roll (cfg.t1ItemLevel) are hidden by a gate in front of [[SSS-CRAFT]] and
 //      [[SSS-MAPS]]. Unidentified items with a tier (2-5) skip the gate. Vendor-gold pickups (gold.js) still apply.
+//   6. (user, 2026-12-27) "only items worth picking up and ID'ing show" for weapons, armour and jewellery; no build looks:
+//      special / buildWeapons empty, gate and crafting block off, so 3. and the build parts of 4. and 5. are dormant and
+//      weapons / armour show unidentified tier 3+ rares on the best bases (offBuild) and tier 4+ on the top 2. Rings,
+//      amulets and belts get the same treatment (cfg.jewellery, jewelleryBlock).
 // NeverSink's rules above [[0600]] (exotic bases, exceptional quality / sockets, recombinator mods, rare decorators)
 // stay as he has them: they are about the item, not its base.
 const fs = require('fs');
@@ -98,6 +102,32 @@ function t1Gate(cfg, gearClasses) {
     }
   }
   return out;
+}
+
+// (user, 2026-12-27) rings, amulets, belts: only unidentified with a good mod tier. Hide rules in front of NeverSink's
+// [[0600]]; what passes them gets his [[0800]] unidentified-tier look, Normal ones only his [[0700]] economy bases.
+function jewelleryBlock(cfg, lines) {
+  const j = cfg.jewellery;
+  if (!j) return [];
+  const re = new RegExp(j.anyTierRule);
+  const at = lines.findIndex((l) => /^#?Show\b/.test(l) && re.test(l));
+  if (at < 0) throw new Error(`jewellery: no NeverSink rule matches ${j.anyTierRule} (his layout changed?)`);
+  const body = [];
+  for (let k = at + 1; k < lines.length && lines[k].trim() !== '' && !/^#?(Show|Hide|Minimal)\b/.test(lines[k]); k++) body.push(lines[k].replace(/^#/, ''));
+  if (!body.some((l) => /^\s*Rarity Rare\b/.test(l)) || !body.some((l) => /^\s*BaseType\b/.test(l))) throw new Error('jewellery: anyTierRule is not a rare base rule any more');
+  const hide = (title, conds) => [`Hide # ${MARK}-JEWELLERY ${title}`, ...conds.map((c) => `\t${c}`), `\tClass == ${q(j.classes)}`, ...cfg.styles.hidden.map((l) => `\t${l}`), ''];
+  return [
+    '#===============================================================================================================',
+    `# [[${MARK}-JEWELLERY]] ${j.classes.join(', ')}: only unidentified Rare tier ${j.rareMinUnidTier}+ / Magic tier ${j.magicMinUnidTier}+, and Rares of any tier on`,
+    "#   NeverSink's best bases at the item level where every top mod can roll. maps-config.json jewellery.",
+    '#===============================================================================================================',
+    '',
+    `Show # ${MARK}-JEWELLERY Rare, unidentified below tier ${j.rareMinUnidTier}, NeverSink's best bases (his rule and look)`,
+    '\tIdentified False', `\tUnidentifiedItemTier < ${j.rareMinUnidTier}`, ...body, '',
+    ...hide('identified Magic / Rare', ['Identified True', 'Rarity Magic Rare']),
+    ...hide(`Rare, unidentified below tier ${j.rareMinUnidTier}`, ['Identified False', `UnidentifiedItemTier < ${j.rareMinUnidTier}`, 'Rarity Rare']),
+    ...hide(`Magic, unidentified below tier ${j.magicMinUnidTier}`, ['Identified False', `UnidentifiedItemTier < ${j.magicMinUnidTier}`, 'Rarity Magic']),
+  ];
 }
 
 const isSpecial = (cfg, b) => cfg.special.some((s) => s.class === b.class && (!s.tag || defenceTag(b) === s.tag));
@@ -267,7 +297,7 @@ function main() {
   const at600 = sectionStart(lines, '0600');
   if (at600 < 0) throw new Error('NeverSink [[0600]] section not found: his layout changed, check build-maps.js');
   const cb = craft.craftBlock(eligible); // crafting starter bases first: they win over the best-base rules and the hide rules
-  lines.splice(at600, 0, ...t1Gate(cfg, gearClasses), ...cb.lines, ...block);
+  lines.splice(at600, 0, ...t1Gate(cfg, gearClasses), ...cb.lines, ...block, ...jewelleryBlock(cfg, lines));
 
   const gems = gemBlock(cfg);
   if (gems.length) {
@@ -282,7 +312,7 @@ function main() {
     ...(cb.cfg ? [`# + [[${craft.MARK}]] crafting starter bases (filter-poe2/craft-bases.json): ${cb.cfg.bases.map((b) => b.name).join(', ')}.`] : []),
     `# + [[${MARK}]] best weapon / armour bases of every class (unidentified tier ${cfg.minUnidTier}+: top 2), the rest hidden. %BUILT%`,
     `#   Bases from poe2db (${(data.fetched || '').slice(0, 10)})${game.patch ? `, stats from GGG's game data ${game.patch}` : ''}; usage: ${usage ? `poe.ninja ${usage.league} ${String(usage.fetched).slice(0, 10)}, ${usage.characters} characters` : 'none yet'}.`,
-    ...(gold.rules ? [`# + [[${GOLD}]] ${gold.rules} vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.`] : []),
+    ...(gold.rules ? [`# + [[${GOLD}]] ${gold.rules} vendor-gold rules (filter-poe2/gold.json): jewels the filter would hide, in their own amber look.`] : []),
   ], { file: REPORT, text: report }, install);
   if (gold.rules) console.log(`vendor gold: ${gold.rules} rules in front of ${gold.hides} hide rules`);
 
@@ -300,10 +330,12 @@ function renderReport(cfg, ns, results, u, patch) {
     '# PoE2 maps filter: which weapon / armour bases are shown',
     '',
     `\`${cfg.outputName}\`, built by \`tools/poe2-filter/build-maps.js\`: NeverSink ${ns.version} (${ns.source}) at ${cfg.strictness}, except weapon and armour bases.`,
-    `Every other Normal / Magic / Rare weapon or armour is hidden. Unidentified tier ${cfg.minUnidTier}+ shows only on the top 2 bases of each table below at that item level. Jewellery follows NeverSink.`,
-    `Stats: GGG's game data ${patch || '?'}. Special look: ${cfg.special.map((s) => `${s.class} ${s.tag}`).join(', ')}.`,
-    ...(cfg.neverSinkT1Rares ? ['Also shown: rares on NeverSink\'s tier 1 rare bases (item level 65+), with his own rule and look (his `$type->rr $tier->t1_top` / `t1_other` list).'] : []),
-    'Normal items: only the top base of each table below (its last row).',
+    `Every other Normal / Magic / Rare weapon or armour is hidden. Unidentified tier ${cfg.minUnidTier}+ shows only on the top 2 bases of each table below at that item level. ${cfg.jewellery ? '' : ' Jewellery follows NeverSink.'}`,
+    ...(cfg.offBuild ? [`Only ${cfg.offBuild.rarities.join(' / ')}, unidentified tier ${cfg.offBuild.minUnidTier}+${cfg.special.length ? ' (except bases with the special look)' : ''}; NeverSink's exceptional (quality / sockets), exotic, identified-top-mod and twice-corrupted items always show.`] : []),
+    ...(cfg.jewellery ? [`${cfg.jewellery.classes.join(', ')}: unidentified Rare tier ${cfg.jewellery.rareMinUnidTier}+ or Magic tier ${cfg.jewellery.magicMinUnidTier}+; Rares of any tier on NeverSink's best bases at item level 82+; Normal only on his economy crafting bases.`] : []),
+    `Stats: GGG's game data ${patch || '?'}. Special look: ${cfg.special.map((s) => `${s.class} ${s.tag || ''}`.trim()).join(', ') || 'none'}.`,
+    ...(cfg.neverSinkT1Rares ? ['Also shown: rares on NeverSink\'s tier 1 rare bases (item level 65+, same unidentified tier), with his own rule and look (his `$type->rr $tier->t1_top` / `t1_other` list).'] : []),
+    ...(cfg.offBuild && !cfg.special.length && !cfg.offBuild.rarities.includes('Normal') ? [] : ['Normal items: only the top base of each table below (its last row).']),
     ...(u.build || []).map((w) => `${w.class} (the build's weapon): every base from drop level ${w.minDropLevel}, in the special look: ${w.bases.map((b) => b.name).join(', ')}.`),
     ...(cfg.t1ItemLevel ? [`Untiered Normal / Magic / Rare (Normal, identified, or unidentified tier ${cfg.t1ItemLevel.unidTierMax || 1} or lower) are hidden below the item level where every top mod tier can roll: ${cfg.t1ItemLevel.default}${Object.entries(cfg.t1ItemLevel.classes || {}).map(([c, l]) => `, ${c} ${l}`).join('')}. This also covers the crafting bases and NeverSink's tier 1 rares. Unidentified tier ${(cfg.t1ItemLevel.unidTierMax || 1) + 1}+ keeps the item level ladder below.`] : []),
     '',

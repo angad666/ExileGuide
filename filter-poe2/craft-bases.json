@@ -1,4 +1,6 @@
 {
+  "_enabled": "off in both filters since 2026-12-27 (user: 'I don't need that anymore, my starting bases are exceptional now'; NeverSink's exceptional rules show those). true brings the block back.",
+  "enabled": false,
   "_readme": "Crafting starter bases (user, 2026-12-15: wants to craft a physical dagger for an impale + physical/chaos build with Ethereal Knives and Whirling Blades; 'just make the filter highlight the best starter base candidates'). Used by both filters (build.js and build-maps.js via tools/poe2-filter/craft.js): a [[SSS-CRAFT]] block in front of the base highlights, so these looks win over the ladders and the maps filter's hide rules. Mod tiers: RePoE export of GGG's 1.0.0.4 game data (repoe-fork.github.io/poe2/mods.json): on daggers Merciless (170-179% increased Physical Damage) needs item level 82, Dictator's (75-79% phys + accuracy) 81, Flaring (Adds 26-39 to 44-66 Physical, the top added phys) and Tyrannical (155-169% phys) 75.",
   "class": "Daggers",
   "_bases": "Implicits from the same game data; stats from filter-poe2/gamedata.json. Winged Dagger (implicit: Projectile Attacks Chain an additional time) was wanted for Ethereal Knives / Whirling Blades but is not in GGG's 1.0 dagger list (filter-poe2/ggg/post-1420.txt), so it does not drop: left out.",

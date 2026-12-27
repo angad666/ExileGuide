@@ -18,7 +18,7 @@ const q = (names) => names.map((n) => `"${n}"`).join(' ');
 // eligible = verified bases (build.js prepare()); every name written must be one of them
 function craftBlock(eligible) {
   const c = readJson(FILE, null);
-  if (!c) return { lines: [], cfg: null };
+  if (!c || c.enabled === false) return { lines: [], cfg: null };
   const names = c.bases.map((b) => b.name);
   for (const n of names) {
     const b = eligible.find((x) => x.name === n && x.class === c.class);

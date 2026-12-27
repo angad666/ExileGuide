@@ -1,12 +1,11 @@
 # PoE2 maps filter: which weapon / armour bases are shown
 
 `SSS-PoE2-Maps.filter`, built by `tools/poe2-filter/build-maps.js`: NeverSink 1.0.3b.2026.361.5 (poe2-profile LnlDQocB) at STRICT, except weapon and armour bases.
-Every other Normal / Magic / Rare weapon or armour is hidden. Unidentified tier 4+ shows only on the top 2 bases of each table below at that item level. Jewellery follows NeverSink.
-Stats: GGG's game data 1.0.1.2.2. Special look: Body Armours dex_armour, Body Armours dex_int_armour, Helmets dex_int_armour, Gloves dex_int_armour, Boots dex_int_armour, Daggers undefined.
-Also shown: rares on NeverSink's tier 1 rare bases (item level 65+), with his own rule and look (his `$type->rr $tier->t1_top` / `t1_other` list).
-Normal items: only the top base of each table below (its last row).
-Daggers (the build's weapon): every base from drop level 61, in the special look: Cinquedea, Hexed Blade, Honed Dagger, Crescent Dagger, Ornate Knife, Midnight Dirk, Ritual Dagger, Plate Piercer, Spectral Kris, Storm Dagger.
-Untiered Normal / Magic / Rare (Normal, identified, or unidentified tier 2 or lower) are hidden below the item level where every top mod tier can roll: 82, Wands 80, Staves 80. This also covers the crafting bases and NeverSink's tier 1 rares. Unidentified tier 3+ keeps the item level ladder below.
+Every other Normal / Magic / Rare weapon or armour is hidden. Unidentified tier 4+ shows only on the top 2 bases of each table below at that item level. 
+Only Rare, unidentified tier 3+; NeverSink's exceptional (quality / sockets), exotic, identified-top-mod and twice-corrupted items always show.
+Amulets, Rings, Belts: unidentified Rare tier 3+ or Magic tier 4+; Rares of any tier on NeverSink's best bases at item level 82+; Normal only on his economy crafting bases.
+Stats: GGG's game data 1.0.1.2.2. Special look: none.
+Also shown: rares on NeverSink's tier 1 rare bases (item level 65+, same unidentified tier), with his own rule and look (his `$type->rr $tier->t1_top` / `t1_other` list).
 
 ## Popular bases (poe.ninja)
 
@@ -25,7 +24,7 @@ NeverSink's top rare base tier for classes without base stats, shown at every it
 
 Top base an item of that level can be (base drop level <= item level), ties included.
 
-### Body Armours: dex (evasion) (special look)
+### Body Armours: dex (evasion)
 
 | Item level | Best |
 |---|---|
@@ -47,7 +46,7 @@ Top base an item of that level can be (base drop level <= item level), ties incl
 | 67-69 | Swiftstalker Coat (L65, 451 EV), Belted Coat (L67, 451 EV) |
 | 70+ | Slipstrike Vest (L70, 519 EV) |
 
-### Body Armours: dex/int (evasion + es) (special look)
+### Body Armours: dex/int (evasion + es)
 
 | Item level | Best |
 |---|---|
@@ -173,7 +172,7 @@ Top base an item of that level can be (base drop level <= item level), ties incl
 | 75-79 | Trapper Hood (L75, 326 EV) |
 | 80+ | Freebooter Cap (L80, 340 EV) |
 
-### Helmets: dex/int (evasion + es) (special look)
+### Helmets: dex/int (evasion + es)
 
 | Item level | Best |
 |---|---|
@@ -297,7 +296,7 @@ Top base an item of that level can be (base drop level <= item level), ties incl
 | 75-79 | Barbed Bracers (L75, 163 EV) |
 | 80+ | Polished Bracers (L80, 170 EV) |
 
-### Gloves: dex/int (evasion + es) (special look)
+### Gloves: dex/int (evasion + es)
 
 | Item level | Best |
 |---|---|
@@ -400,7 +399,7 @@ Top base an item of that level can be (base drop level <= item level), ties incl
 | 75-79 | Dragonscale Boots (L75, 244 EV) |
 | 80+ | Drakeskin Boots (L80, 255 EV) |
 
-### Boots: dex/int (evasion + es) (special look)
+### Boots: dex/int (evasion + es)
 
 | Item level | Best |
 |---|---|
@@ -639,7 +638,7 @@ Top base an item of that level can be (base drop level <= item level), ties incl
 | 65-76 | Trarthan Cannon (L65, 123.2 pDPS) |
 | 77+ | Infernal Crossbow (L77, 144.8 pDPS) |
 
-### Daggers: physical DPS (special look)
+### Daggers: physical DPS
 
 | Item level | Best |
 |---|---|
@@ -853,7 +852,7 @@ Top base an item of that level can be (base drop level <= item level), ties incl
 ## Vendor-gold pickups (filter-poe2/gold.json)
 
 Shown with the gold look (amber border, yellow hexagon, no sound) only where the filter would otherwise hide them:
-- Rare: Amulets, Rings, Jewels, Belts, Daggers
-- Magic: Amulets, Jewels
+- Rare: Jewels
+- Magic: Jewels
 
 Why: GGG's game data prices items by base + mods, so a rare is worth about the same in every class and size decides gold per slot (numbers in gold.json).
