@@ -1,16 +1,16 @@
 {
- "version": "1.0.3b.2026.361.1",
+ "version": "1.0.3b.2026.361.5",
  "source": "poe2-profile LnlDQocB",
  "url": "https://pathofexile2.com/internal-api/item-filters/LnlDQocB",
- "fetched": "2026-12-27T03:45:34.656Z",
+ "fetched": "2026-12-27T05:59:01.169Z",
  "candidates": [
   {
    "source": "poe2-profile LnlDQocB",
-   "version": "1.0.3b.2026.361.1"
+   "version": "1.0.3b.2026.361.5"
   },
   {
    "source": "fb-economy",
-   "version": "1.0.3b.2026.360.21"
+   "version": "1.0.3b.2026.361.1"
   },
   {
    "source": "fb-base",
