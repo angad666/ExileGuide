@@ -1,0 +1,148 @@
+{
+ "note": "Treacherous Dig Site, Mountain",
+ "requiredPower": 32162,
+ "enemyRowII": [
+  [
+   "Ezomyte Longbowman",
+   685
+  ],
+  [
+   "Shaman Kin",
+   1383
+  ],
+  [
+   "Shaman Kin",
+   1008
+  ],
+  [
+   "Elephant Tortoise",
+   226
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Chained Chimera",
+   180
+  ],
+  [
+   "Subdued Behemoth",
+   280
+  ],
+  [
+   "Wardrum Kin",
+   816
+  ],
+  [
+   "Elephant Tortoise",
+   154
+  ]
+ ],
+ "enemyPower": 48244,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   443
+  ],
+  [
+   "Quadrilla",
+   294
+  ],
+  [
+   "Lost Men Brute",
+   2731
+  ],
+  [
+   "Lost Men Brute",
+   100,
+   "Veteran"
+  ],
+  [
+   "Drudge Osseodon",
+   94
+  ],
+  [
+   "Wardrum Kin",
+   653
+  ],
+  [
+   "Shaman Kin",
+   4111
+  ],
+  [
+   "Feral Kin",
+   250
+  ],
+  [
+   "Gargoyle Demon",
+   146,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   590
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   573
+  ],
+  [
+   "Cultist Archer",
+   839
+  ],
+  [
+   "Ezomyte Cleaver",
+   870
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Faridun Spearwoman",
+   1374
+  ],
+  [
+   "Faridun Javelineer",
+   985
+  ],
+  [
+   "Spearfisher",
+   437
+  ],
+  [
+   "Jade Warrior",
+   602
+  ],
+  [
+   "Ancestral Warrior",
+   503
+  ],
+  [
+   "Blackbark Demolisher",
+   512
+  ],
+  [
+   "Ancestral Guide",
+   2570
+  ],
+  [
+   "Ngamahu Devastator",
+   373
+  ]
+ ],
+ "used": "Ngamahu Devastator,V.Lost Men Brute,Jade Warrior,Drudge Osseodon,Blackbark Demolisher,Shaman Kin,Wardrum Kin,Ancestral Guide",
+ "actualLosses": {
+  "Ngamahu Devastator": 80,
+  "Lost Men Brute V": 100,
+  "Jade Warrior": 352,
+  "Drudge Osseodon": 94,
+  "Blackbark Demolisher": 8,
+  "Shaman Kin": 0,
+  "Wardrum Kin": 272,
+  "Ancestral Guide": 2222
+ }
+}

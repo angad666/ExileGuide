@@ -1,0 +1,140 @@
+{
+ "note": "T15 siege, Faridun",
+ "enemyRowII": [
+  [
+   "Chained Chimera",
+   234
+  ],
+  [
+   "Bewitching Serpent",
+   370
+  ],
+  [
+   "Faridun Tormentor",
+   1190
+  ],
+  [
+   "Faridun Butcher",
+   424
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Faridun Impaler",
+   338
+  ],
+  [
+   "Faridun Impaler",
+   599
+  ],
+  [
+   "Bewitching Serpent",
+   550
+  ],
+  [
+   "Bewitching Serpent",
+   566
+  ]
+ ],
+ "enemyPower": 47749,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   443
+  ],
+  [
+   "Quadrilla",
+   294
+  ],
+  [
+   "Lost Men Brute",
+   3035
+  ],
+  [
+   "Lost Men Brute",
+   100,
+   "Veteran"
+  ],
+  [
+   "Drudge Osseodon",
+   289
+  ],
+  [
+   "Wardrum Kin",
+   653
+  ],
+  [
+   "Shaman Kin",
+   4111
+  ],
+  [
+   "Feral Kin",
+   250
+  ],
+  [
+   "Gargoyle Demon",
+   371,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   590
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   573
+  ],
+  [
+   "Cultist Archer",
+   839
+  ],
+  [
+   "Ezomyte Cleaver",
+   870
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Faridun Spearwoman",
+   1374
+  ],
+  [
+   "Faridun Javelineer",
+   985
+  ],
+  [
+   "Spearfisher",
+   437
+  ],
+  [
+   "Karui Warrior",
+   979
+  ],
+  [
+   "Ancestral Warrior",
+   1164
+  ],
+  [
+   "Ancestral Guide",
+   2535
+  ],
+  [
+   "Ngamahu Devastator",
+   531
+  ]
+ ],
+ "used": "Ngamahu Devastator,Ancestral Warrior,V.Gargoyle Demon,Drudge Osseodon,Shaman Kin,[SIEGE/Wardrum],[Wardrum/SIEGE],Ancestral Guide",
+ "actualLosses": {
+  "Gargoyle Demon V": 213,
+  "Drudge Osseodon": 84,
+  "Ngamahu Devastator": 38,
+  "Ancestral Warrior": 18,
+  "others": 0
+ }
+}

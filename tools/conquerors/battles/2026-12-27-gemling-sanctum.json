@@ -1,0 +1,142 @@
+{
+ "note": "Gemling Sanctum, Forest",
+ "requiredPower": 31339,
+ "enemyRowII": [
+  [
+   "Skeleton Spriggan",
+   850
+  ],
+  [
+   "Seraph of Blind Devotion",
+   182
+  ],
+  [
+   "Spined Necromancer",
+   705
+  ],
+  [
+   "Spined Necromancer",
+   922
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Hedge Knight",
+   1010
+  ],
+  [
+   "Skulking Ghoul",
+   5037
+  ],
+  [
+   "Iron Thaumaturgist",
+   847
+  ],
+  [
+   "Spined Necromancer",
+   829
+  ]
+ ],
+ "enemyPower": 47009,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   443
+  ],
+  [
+   "Quadrilla",
+   840
+  ],
+  [
+   "Lost Men Brute",
+   2731
+  ],
+  [
+   "Wardrum Kin",
+   980
+  ],
+  [
+   "Shaman Kin",
+   4111
+  ],
+  [
+   "Feral Kin",
+   1250
+  ],
+  [
+   "Gargoyle Demon",
+   683
+  ],
+  [
+   "Gargoyle Demon",
+   146,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   590
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   573
+  ],
+  [
+   "Cultist Archer",
+   839
+  ],
+  [
+   "Ezomyte Cleaver",
+   870
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Faridun Spearwoman",
+   2374
+  ],
+  [
+   "Faridun Javelineer",
+   985
+  ],
+  [
+   "Spearfisher",
+   437
+  ],
+  [
+   "Jade Warrior",
+   285
+  ],
+  [
+   "Ancestral Hornbearer",
+   23
+  ],
+  [
+   "Ancestral Warrior",
+   335
+  ],
+  [
+   "Blackbark Demolisher",
+   695
+  ],
+  [
+   "Ancestral Guide",
+   384
+  ],
+  [
+   "Ngamahu Devastator",
+   305
+  ]
+ ],
+ "used": "Jade Warrior,Ngamahu Devastator,Blackbark Demolisher,Gargoyle Demon,Ancestral Guide,Skeleton Spriggan,Wardrum Kin,Shaman Kin",
+ "actualLosses": {
+  "Ngamahu Devastator": 44,
+  "Blackbark Demolisher": 21,
+  "others": 0
+ }
+}

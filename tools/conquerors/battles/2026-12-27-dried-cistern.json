@@ -1,0 +1,147 @@
+{
+ "note": "Dried Cistern, Desert, siege",
+ "requiredPower": 30634,
+ "enemyRowII": [
+  [
+   "Faridun Corpse Strider",
+   204
+  ],
+  [
+   "Faridun Spearwoman",
+   1143
+  ],
+  [
+   "Shaman Kin",
+   952
+  ],
+  [
+   "Faridun Corpse Strider",
+   371
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Faridun Butcher",
+   527
+  ],
+  [
+   "Faridun Corpse Strider",
+   377
+  ],
+  [
+   "Faridun Heavy Infantry",
+   587
+  ],
+  [
+   "Faridun Swordsman",
+   754
+  ]
+ ],
+ "enemyPower": 45951,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   443
+  ],
+  [
+   "Azak Throatcutter",
+   1000
+  ],
+  [
+   "Quadrilla",
+   840
+  ],
+  [
+   "Lost Men Brute",
+   2731
+  ],
+  [
+   "Wardrum Kin",
+   980
+  ],
+  [
+   "Shaman Kin",
+   4111
+  ],
+  [
+   "Feral Kin",
+   1250
+  ],
+  [
+   "Gargoyle Demon",
+   683
+  ],
+  [
+   "Gargoyle Demon",
+   146,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   590
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   573
+  ],
+  [
+   "Cultist Archer",
+   839
+  ],
+  [
+   "Ezomyte Cleaver",
+   870
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Faridun Spearwoman",
+   2374
+  ],
+  [
+   "Faridun Javelineer",
+   985
+  ],
+  [
+   "Spearfisher",
+   437
+  ],
+  [
+   "Jade Warrior",
+   285
+  ],
+  [
+   "Ancestral Hornbearer",
+   23
+  ],
+  [
+   "Ancestral Warrior",
+   335
+  ],
+  [
+   "Blackbark Demolisher",
+   674
+  ],
+  [
+   "Ancestral Guide",
+   384
+  ],
+  [
+   "Ngamahu Devastator",
+   261
+  ]
+ ],
+ "used": "Faridun Javelineer,Blackbark Demolisher,Ancestral Warrior,Jade Warrior,Shaman Kin,Wardrum Kin,-,Ancestral Guide",
+ "actualLosses": {
+  "Blackbark Demolisher": 187,
+  "Ancestral Warrior": 144,
+  "Jade Warrior": 272,
+  "others": 0
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "note": "Rathmire Castle siege",
+ "requiredPower": 32704,
+ "enemyRowII": [
+  [
+   "Seraph of Blind Devotion",
+   181
+  ],
+  [
+   "Druidic Spriggan",
+   465
+  ],
+  [
+   "Iron Thaumaturgist",
+   1061
+  ],
+  [
+   "Druidic Spriggan",
+   700
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Ezomyte Soldier",
+   1201
+  ],
+  [
+   "Hedge Knight",
+   1069
+  ],
+  [
+   "Ezomyte Cleaver",
+   728
+  ],
+  [
+   "Iron Thaumaturgist",
+   640
+  ]
+ ],
+ "enemyPower": 49057,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   443
+  ],
+  [
+   "Quadrilla",
+   294
+  ],
+  [
+   "Lost Men Brute",
+   3035
+  ],
+  [
+   "Lost Men Brute",
+   100,
+   "Veteran"
+  ],
+  [
+   "Drudge Osseodon",
+   205
+  ],
+  [
+   "Wardrum Kin",
+   653
+  ],
+  [
+   "Shaman Kin",
+   4111
+  ],
+  [
+   "Feral Kin",
+   250
+  ],
+  [
+   "Gargoyle Demon",
+   158,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   590
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   573
+  ],
+  [
+   "Cultist Archer",
+   839
+  ],
+  [
+   "Ezomyte Cleaver",
+   870
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Faridun Spearwoman",
+   1374
+  ],
+  [
+   "Faridun Javelineer",
+   985
+  ],
+  [
+   "Spearfisher",
+   437
+  ],
+  [
+   "Karui Warrior",
+   979
+  ],
+  [
+   "Ancestral Warrior",
+   1146
+  ],
+  [
+   "Ancestral Guide",
+   2535
+  ],
+  [
+   "Ngamahu Devastator",
+   493
+  ]
+ ],
+ "used": "Ancestral Warrior,Drudge Osseodon,Ngamahu Devastator,V.Gargoyle Demon,Wardrum Kin,[SIEGE],Shaman Kin,Ancestral Guide",
+ "actualLosses": {
+  "Ancestral Warrior": 88,
+  "Drudge Osseodon": 111,
+  "Ngamahu Devastator": 70,
+  "Gargoyle Demon V": 12,
+  "others": 0
+ }
+}

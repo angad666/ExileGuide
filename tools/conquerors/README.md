@@ -1,0 +1,44 @@
+# Conquerors of Wraeclast: army picker
+
+Goal: from screenshots of the enemy army and Reserve Troops, give the line-up that wins with the fewest units lost.
+
+## Workflow
+1. Identify icons against `portraits.png` (all 77 troops). Gold chevron = Veteran (+50% Life and Damage); Elite = +100%.
+2. Check: sum of enemy count x Power must equal the Enemy Power on screen. If it does not, an icon or count is misread.
+3. Write `battles/<date>-<name>.json` (copy an existing one). Reserve persists between battles minus losses; ask for a new screenshot when stale.
+4. Run 4 seeds in parallel: `node solve.mjs battles/x.json 15 <seed>` (no stack splitting, user preference). If a past suggested battle has real losses, add it to `calibrate.mjs`.
+5. Polish the best few with `node refine.mjs battles/x.json "I1,..,I4,II1,..,II4" 45` (parallel); it also prints losses per stack and which enemy to kill. Set `requiredPower` in the battle file.
+6. Stress-test the finalists: `node evaluate.mjs <output folder> battles/x.json <file prefix>`. `ROBUST=1` before solve/refine/siege makes half the rule sets use double enemy damage; prefer line-ups that still win there.
+7. Update `reserve-latest.json` from every reserve or army screenshot. Castle upgrades and recruiting also change stacks, so only count losses for troops that fought.
+8. Prefer a line-up that several seeds agree on. Report slots by which enemy they face, columns face straight across (best fit).
+
+## Rules (game files 1.0.1 via exalted.gg, `army-data-1.0.1.json`)
+- 8 slots: row I front, row II back. Adjacent = 4 neighbours. Aligned = whole row and column.
+- Fire/Lightning/Cold: x2 vs vulnerable, x0.5 vs resistant. Nearly all Humans are fire-vulnerable; most Beasts lightning-vulnerable.
+- Effective against a tag: x2. Butcher>Human, Hedge/Royal Knight>Undead, Spearfighter>Gargantuan, Tortoise>Lightweight, Spearwoman/Spearfisher/Trawler/Cultist Archer>Beast.
+- Shields: 75% less from Ranged only. Thrown weapons (Javelineer, Corpse Strider, Spearfisher) count as Melee. Quadrilla/Ancestral Warrior/Demolisher in row I break the shield opposite.
+- Ancestral Guide in row II: only the stack directly in front is Intangible (90% less physical); nine real battles fit this best. Does not help vs fire/lightning/cold.
+- Wardrum Kin / Hornbearer: aligned +50% damage. Soothsayer: in front +100% damage. Officer/Adventurer/Seraph: adjacent +50% Life.
+- Vampiric: +20% Life and Damage per other Vampiric stack (player army only since 1.0.1).
+- After a win the dead are gone; after a loss, "Reattempt" restores all troops.
+
+## Unverified, varied in the solver
+How many melee can fight at once, share of ranged that fires, how long Daze lasts. Loss counts are for comparing line-ups, not predictions. Not modelled: Necromancers raising the dead, the siege weapon being attacked, the player fighting. Only calibrate from a battle the user says was fought with the suggested line-up.
+
+Front stacks below 500,000 total Life (`MINLIFE`) are penalised: at the Dig Site 94 Osseodons stood in front of 2,570 Guides, and the reserve then showed 2,222 fewer Guides. Cause unproven (an upgrade is possible).
+
+## Results fought with a suggested line-up (all 2026-12-27)
+| Battle | Enemy Power | Estimated | Real |
+|---|---|---|---|
+| Ezomyte | 47,238 | 175 | 269 |
+| Vulnerable Colony | 72,797 | 1,000 | 488 + unknown Osseodons |
+| Siege | 47,749 | 390 | 353 |
+| Rathmire Castle (siege) | 49,057 | 170 | 281 |
+| Morukoa Castle (siege) | 47,649 | 330 | 786 |
+| Treacherous Dig Site | 48,244 | 140 | 3,128 (906 without the Guides) |
+| Gemling Sanctum | 47,009 | 470 | 65 |
+| Dried Cistern (siege) | 45,951 | 675 (970 for the slots actually used) | 603 |
+| Necromancer's Gathering | 41,831 | 415 | 553 |
+
+## Siege battles
+Siege weapon uses a slot, usually back 2 or 3: `node siege.mjs battles/x.json "<8-unit start>" 5 15` (and 6).

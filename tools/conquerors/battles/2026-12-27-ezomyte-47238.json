@@ -1,0 +1,156 @@
+{
+ "note": "Ezomyte army, enemy power 47238",
+ "enemyRowII": [
+  [
+   "Hedge Knight",
+   555
+  ],
+  [
+   "Ezomyte Soldier",
+   1862
+  ],
+  [
+   "Subdued Behemoth",
+   365
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   1627
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Gargoyle Demon",
+   727
+  ],
+  [
+   "Gargoyle Demon",
+   657
+  ],
+  [
+   "Hedge Knight",
+   821
+  ],
+  [
+   "Hedge Knight",
+   579
+  ]
+ ],
+ "enemyPower": 47238,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   443
+  ],
+  [
+   "Quadrilla",
+   294
+  ],
+  [
+   "Lost Men Brute",
+   3035
+  ],
+  [
+   "Lost Men Brute",
+   100,
+   "Veteran"
+  ],
+  [
+   "Drudge Osseodon",
+   205
+  ],
+  [
+   "Wardrum Kin",
+   653
+  ],
+  [
+   "Shaman Kin",
+   4111
+  ],
+  [
+   "Feral Kin",
+   250
+  ],
+  [
+   "Gargoyle Demon",
+   495,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   590
+  ],
+  [
+   "Gemling Shieldbearer",
+   290,
+   "Veteran"
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   573
+  ],
+  [
+   "Cultist Archer",
+   839
+  ],
+  [
+   "Ezomyte Cleaver",
+   994
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Faridun Spearwoman",
+   1374
+  ],
+  [
+   "Faridun Javelineer",
+   1000
+  ],
+  [
+   "Spearfisher",
+   437
+  ],
+  [
+   "Karui Warrior",
+   979
+  ],
+  [
+   "Ancestral Warrior",
+   1327
+  ],
+  [
+   "Ancestral Guide",
+   2535
+  ],
+  [
+   "Ngamahu Devastator",
+   572
+  ]
+ ],
+ "used": {
+  "rowI": [
+   "Ancestral Warrior",
+   "Ngamahu Devastator",
+   "Gargoyle Demon V",
+   "Gemling Shieldbearer V"
+  ],
+  "rowII": [
+   "Ancestral Guide",
+   "Wardrum Kin",
+   "Shaman Kin",
+   "Faridun Javelineer"
+  ]
+ },
+ "actualLosses": {
+  "Gargoyle Demon V": 124,
+  "Gemling Shieldbearer V": 145,
+  "all others": 0
+ }
+}

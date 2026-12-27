@@ -1,0 +1,139 @@
+{
+ "note": "Necromancer's Gathering, Swamp. Stacks under 80 left out of the search",
+ "requiredPower": 27887,
+ "enemyRowII": [
+  [
+   "Lost Men Zealot",
+   899
+  ],
+  [
+   "Lost Men Zealot",
+   614
+  ],
+  [
+   "Lost Men Zealot",
+   871
+  ],
+  [
+   "Lost Men Zealot",
+   949
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Drudge Osseodon",
+   296
+  ],
+  [
+   "Azak Spearfighter",
+   578
+  ],
+  [
+   "Drudge Osseodon",
+   446
+  ],
+  [
+   "Lost Men Brute",
+   925
+  ]
+ ],
+ "enemyPower": 41831,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   443
+  ],
+  [
+   "Azak Throatcutter",
+   1000
+  ],
+  [
+   "Quadrilla",
+   840
+  ],
+  [
+   "Lost Men Brute",
+   2731
+  ],
+  [
+   "Wardrum Kin",
+   980
+  ],
+  [
+   "Shaman Kin",
+   4111
+  ],
+  [
+   "Feral Kin",
+   2250
+  ],
+  [
+   "Gargoyle Demon",
+   683
+  ],
+  [
+   "Gargoyle Demon",
+   146,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   590
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   573
+  ],
+  [
+   "Cultist Archer",
+   839
+  ],
+  [
+   "Ezomyte Cleaver",
+   870
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Faridun Spearwoman",
+   2374
+  ],
+  [
+   "Faridun Javelineer",
+   985
+  ],
+  [
+   "Spearfisher",
+   437
+  ],
+  [
+   "Ancestral Warrior",
+   87
+  ],
+  [
+   "Blackbark Demolisher",
+   598
+  ],
+  [
+   "Ancestral Guide",
+   393
+  ],
+  [
+   "Ngamahu Devastator",
+   261
+  ]
+ ],
+ "used": "Lost Men Brute,Ngamahu Devastator,Faridun Javelineer,Blackbark Demolisher,Shaman Kin,Wardrum Kin,Skeleton Spriggan,Gemling Sniper",
+ "actualLosses": {
+  "Ngamahu Devastator": 93,
+  "Faridun Javelineer": 258,
+  "Blackbark Demolisher": 202,
+  "others": 0
+ }
+}

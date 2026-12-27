@@ -1,0 +1,148 @@
+{
+ "note": "Vulnerable Colony, Forest, required power 48531",
+ "requiredPower": 48531,
+ "enemyRowII": [
+  [
+   "Ezomyte Sharpshooter",
+   1777
+  ],
+  [
+   "Chained Chimera",
+   223
+  ],
+  [
+   "Ezomyte Soldier",
+   2377
+  ],
+  [
+   "Ezomyte Soldier",
+   2881
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Ezomyte Soldier",
+   1873
+  ],
+  [
+   "Ezomyte Soldier",
+   3313
+  ],
+  [
+   "Hedge Knight",
+   1165
+  ],
+  [
+   "Ezomyte Soldier",
+   1920
+  ]
+ ],
+ "enemyPower": 72797,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   443
+  ],
+  [
+   "Quadrilla",
+   294
+  ],
+  [
+   "Lost Men Brute",
+   3035
+  ],
+  [
+   "Lost Men Brute",
+   100,
+   "Veteran"
+  ],
+  [
+   "Drudge Osseodon",
+   205
+  ],
+  [
+   "Wardrum Kin",
+   653
+  ],
+  [
+   "Shaman Kin",
+   4111
+  ],
+  [
+   "Feral Kin",
+   250
+  ],
+  [
+   "Gargoyle Demon",
+   371,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   590
+  ],
+  [
+   "Gemling Shieldbearer",
+   145,
+   "Veteran"
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   573
+  ],
+  [
+   "Cultist Archer",
+   839
+  ],
+  [
+   "Ezomyte Cleaver",
+   994
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Faridun Spearwoman",
+   1374
+  ],
+  [
+   "Faridun Javelineer",
+   1000
+  ],
+  [
+   "Spearfisher",
+   437
+  ],
+  [
+   "Karui Warrior",
+   979
+  ],
+  [
+   "Ancestral Warrior",
+   1327
+  ],
+  [
+   "Ancestral Guide",
+   2535
+  ],
+  [
+   "Ngamahu Devastator",
+   572
+  ]
+ ],
+ "used": "V.Gemling Shieldbearer,Drudge Osseodon,Ezomyte Cleaver,Ancestral Warrior,Ngamahu Devastator,Faridun Javelineer,Ancestral Guide,Wardrum Kin",
+ "actualLosses": {
+  "Gemling Shieldbearer V": 145,
+  "Drudge Osseodon": "unknown, recruited since",
+  "Ezomyte Cleaver": 124,
+  "Ancestral Warrior": 163,
+  "Ngamahu Devastator": 41,
+  "Faridun Javelineer": 15,
+  "others": 0
+ }
+}

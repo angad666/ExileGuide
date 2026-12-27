@@ -1,0 +1,145 @@
+{
+ "note": "Morukoa Castle siege",
+ "requiredPower": 31766,
+ "enemyRowII": [
+  [
+   "Jade Spearwoman",
+   369
+  ],
+  [
+   "Spearfisher",
+   1004
+  ],
+  [
+   "Ancestral Channeler",
+   998
+  ],
+  [
+   "Jade Spearwoman",
+   238
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Honoured Warmaster",
+   559
+  ],
+  [
+   "Tasalio Trawler",
+   919
+  ],
+  [
+   "Honoured Warmaster",
+   440
+  ],
+  [
+   "Blackbark Demolisher",
+   257
+  ]
+ ],
+ "enemyPower": 47649,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   443
+  ],
+  [
+   "Quadrilla",
+   294
+  ],
+  [
+   "Lost Men Brute",
+   3035
+  ],
+  [
+   "Lost Men Brute",
+   100,
+   "Veteran"
+  ],
+  [
+   "Drudge Osseodon",
+   94
+  ],
+  [
+   "Wardrum Kin",
+   653
+  ],
+  [
+   "Shaman Kin",
+   4111
+  ],
+  [
+   "Feral Kin",
+   250
+  ],
+  [
+   "Gargoyle Demon",
+   146,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   590
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   573
+  ],
+  [
+   "Cultist Archer",
+   839
+  ],
+  [
+   "Ezomyte Cleaver",
+   870
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Faridun Spearwoman",
+   1374
+  ],
+  [
+   "Faridun Javelineer",
+   985
+  ],
+  [
+   "Spearfisher",
+   437
+  ],
+  [
+   "Jade Warrior",
+   979
+  ],
+  [
+   "Ancestral Warrior",
+   503
+  ],
+  [
+   "Blackbark Demolisher",
+   555
+  ],
+  [
+   "Ancestral Guide",
+   2570
+  ],
+  [
+   "Ngamahu Devastator",
+   435
+  ]
+ ],
+ "used": "Jade Warrior,Ngamahu Devastator,Lost Men Brute,Blackbark Demolisher,Wardrum Kin,(siege/Shaman Kin),(Shaman Kin/siege),Ancestral Guide",
+ "actualLosses": {
+  "Jade Warrior": 377,
+  "Lost Men Brute": 304,
+  "Ngamahu Devastator": 62,
+  "Blackbark Demolisher": 43,
+  "others": 0
+ }
+}
