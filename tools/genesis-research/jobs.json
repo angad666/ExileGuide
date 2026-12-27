@@ -1,0 +1,284 @@
+{
+ "jobs": [
+  {
+   "tag": "ring +1 spell levels",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     124131830,
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "ring extra dmg with spells",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     323800555,
+     null
+    ],
+    [
+     1321054058,
+     null
+    ],
+    [
+     825116955,
+     null
+    ],
+    [
+     555706343,
+     null
+    ]
+   ]
+  },
+  {
+   "tag": "ring curse magnitude 10+",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     2353576063,
+     10
+    ]
+   ]
+  },
+  {
+   "tag": "ring arcane surge 33+",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     2103650854,
+     33
+    ]
+   ]
+  },
+  {
+   "tag": "ring spell damage 35+",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     2974417149,
+     35
+    ]
+   ]
+  },
+  {
+   "tag": "ring spell crit 22+",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     737908626,
+     22
+    ]
+   ]
+  },
+  {
+   "tag": "ring spell crit dmg 26+",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     274716455,
+     26
+    ]
+   ]
+  },
+  {
+   "tag": "ring infusions +1",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     4097212302,
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "belt spell cdr 21+",
+   "cat": "accessory.belt",
+   "any": [
+    [
+     1493485657,
+     21
+    ]
+   ]
+  },
+  {
+   "tag": "belt mana before life 13+",
+   "cat": "accessory.belt",
+   "any": [
+    [
+     458438597,
+     13
+    ]
+   ]
+  },
+  {
+   "tag": "belt cast speed flask 17+",
+   "cat": "accessory.belt",
+   "any": [
+    [
+     145581225,
+     17
+    ]
+   ]
+  },
+  {
+   "tag": "belt spell dmg flask 50+",
+   "cat": "accessory.belt",
+   "any": [
+    [
+     1014398896,
+     50
+    ]
+   ]
+  },
+  {
+   "tag": "belt remnant twice 15+",
+   "cat": "accessory.belt",
+   "any": [
+    [
+     3422093970,
+     15
+    ]
+   ]
+  },
+  {
+   "tag": "belt archon effect",
+   "cat": "accessory.belt",
+   "any": [
+    [
+     1180552088,
+     null
+    ]
+   ]
+  },
+  {
+   "tag": "belt keep infusion after archon",
+   "cat": "accessory.belt",
+   "any": [
+    [
+     2150661403,
+     null
+    ]
+   ]
+  },
+  {
+   "tag": "belt archon duration",
+   "cat": "accessory.belt",
+   "any": [
+    [
+     2158617060,
+     null
+    ]
+   ]
+  },
+  {
+   "tag": "belt infusion damage",
+   "cat": "accessory.belt",
+   "any": [
+    [
+     3858572996,
+     null
+    ],
+    [
+     1002535626,
+     null
+    ],
+    [
+     797289402,
+     null
+    ]
+   ]
+  },
+  {
+   "tag": "belt ailment magnitude spells",
+   "cat": "accessory.belt",
+   "any": [
+    [
+     3621874554,
+     null
+    ]
+   ]
+  },
+  {
+   "tag": "ring mana before life",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     458438597,
+     8
+    ]
+   ]
+  },
+  {
+   "tag": "ring exposure effect",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     2074866941,
+     null
+    ]
+   ]
+  },
+  {
+   "tag": "ring spell aoe 12+",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     1967040409,
+     12
+    ]
+   ]
+  },
+  {
+   "tag": "ring spell cost eff 23+",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     2653231923,
+     23
+    ]
+   ]
+  },
+  {
+   "tag": "ring remnant range 44+",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     3482326075,
+     44
+    ]
+   ]
+  },
+  {
+   "tag": "ring invocation energy",
+   "cat": "accessory.ring",
+   "any": [
+    [
+     1615901249,
+     null
+    ]
+   ]
+  },
+  {
+   "tag": "belt seal gain",
+   "cat": "accessory.belt",
+   "any": [
+    [
+     3384867265,
+     null
+    ]
+   ]
+  },
+  {
+   "tag": "belt +2 minion levels",
+   "cat": "accessory.belt",
+   "any": [
+    [
+     2162097452,
+     2
+    ]
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.3b.2026.361.5 (poe2-profile LnlDQocB) at STRICT
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-27T16:28:08Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-27T16:59:50Z.
 #   Bases from poe2db (2026-12-27), stats from GGG's game data 1.0.1.2.2; usage: none yet.
 # + [[SSS-GOLD]] 2 vendor-gold rules (filter-poe2/gold.json): jewels the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -696,6 +696,233 @@ Show # $type->decorators->rareeg $tier->corruptedraresimplicit !exotics_corrupth
 	AreaLevel >= 65
 	SetBorderColor 250 0 0 255
 	Continue
+
+# [[SSS-MAPS-TOPMODS]] identified items with one mod that is worth something by itself. maps-config.json identifiedTopMods.
+
+Show # SSS-MAPS-TOPMODS wands (renamed in 1.0)
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Wands"
+	HasExplicitMod >=1 "Sorceror's" "Immolating" "Glacial" "Storming" "Annihilating" "Desolating"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS staves (renamed in 1.0)
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Staves"
+	HasExplicitMod >=1 "Sorceror's" "Infernal" "Winter's" "Thunderous" "Apocalyptic" "Ravaging"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS sceptres (renamed in 1.0)
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Sceptres"
+	HasExplicitMod >=1 "Slavedriver's"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS one-hand weapons
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Spears"
+	HasExplicitMod >=1 "Merciless" "Flaring" "Amazon's" "of War"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS two-hand axes
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Two Hand Axes"
+	HasExplicitMod >=1 "Merciless" "of War"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS traps
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Traps"
+	HasExplicitMod >=1 "Merciless" "of Pyrotechnics"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS quivers
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Quivers"
+	HasExplicitMod >=1 "Flaring" "of Splintering" "of the Archer"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS gloves
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Gloves"
+	HasExplicitMod >=1 "Flaring" "of Dueling"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS helmets
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Helmets"
+	HasExplicitMod >=1 "of the Despot"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS body armours
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Body Armours"
+	HasExplicitMod >=1 "Queen's"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS foci
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Foci"
+	HasExplicitMod >=1 "Occultist's" "Mage's"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS shields
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Tower Shields" "Crest Shields" "Targes" "Bucklers"
+	HasExplicitMod >=1 "of the Everlasting"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS amulets
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Amulets"
+	HasExplicitMod >=1 "of the Sorcerer" "of the Overseer" "of Battle"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS rings
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Rings"
+	HasExplicitMod >=1 "of Jordan" "Burdensome" "Runic" "of Unmaking" "of Amplification" "of Vastness" "Flaring"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
+
+Show # SSS-MAPS-TOPMODS belts
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Belts"
+	HasExplicitMod >=1 "of the Despot" "Unshackling" "of Exertion"
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 47 0 74 255
+	PlayAlertSound 3 300
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
 
 # [[SSS-MAPS-IDENTIFIED]] identified weapons, armour and jewellery always show (Genesis Tree births). maps-config.json showIdentified.
 

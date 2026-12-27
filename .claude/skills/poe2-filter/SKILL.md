@@ -170,6 +170,11 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
      the breach tree, ensure it shows all ID'd items"): the Breach Genesis Tree births identified items. Magic / Rare weapons,
      armour, jewellery (`[[SSS-MAPS-IDENTIFIED]]` first in front of [[0600]]), charms and flasks (in front of [[1200]]) and uniques of
      the hidden lowest tier; `styles.identified`, no sound. Never hide identified gear in this filter again.
+   - **Valuable single mods** (`identifiedTopMods`, `[[SSS-MAPS-TOPMODS]]`, same day): identified items with one of these mods get
+     NeverSink's loud identified-mod look, on top of his `$type->exoticmods` list (which still names the caster / minion suffixes 1.0
+     replaced with prefixes). Ordinary gear: extrapolate from his mods on other bases, never by trade searches (user). Genesis Tree
+     ring / belt mods: priced with `tools/genesis-research` (one search per mod, slow; `jobs.json`, `analyze.py`); pool = 1 chaos or more.
+     Mod names, tiers and item types come from RePoE `repoe-fork.github.io/poe2/mods.json`; names match partly, so check for clashes.
    - **White bases worth crafting on** (`economyWhites`, same day, user: "plain whites of bases worth putting a perfect
      transmute and aug on are also fine to see"): Normal weapons / armour on NeverSink's priced crafting list
      (`normalcraft->economy`, item level 79-82+) show in his look. Not his broad `normalcraft->any t1ideallevel` list.

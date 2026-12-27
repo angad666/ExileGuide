@@ -28,6 +28,26 @@
   "economyWhites": true,
   "_showIdentified": "2026-12-27 (user: 'the filter hides every identified item I birthed from the breach tree, ensure it shows all ID'd items'): every identified Magic / Rare weapon, armour, ring, amulet, belt, charm and flask, and identified uniques of NeverSink's hidden lowest tier, is shown (styles.identified, no sound). Ground drops are unidentified, so this adds no clutter in maps.",
   "showIdentified": true,
+  "_identifiedTopMods": "2026-12-27 (user: 'add the renamed mods and the missing item types ... caster mods specific to the breach tree on rings and belts ... add them to this pool too', and for ordinary gear 'don't search trade, extrapolate from the mods on other bases'). Identified, uncorrupted Magic / Rare items with one of these mods get NeverSink's identified-mod look, on top of his own list ($type->exoticmods). Wands / staves / sceptres: the skill-level prefixes that replaced the suffixes he still lists. Other gear: his mod for the same stat on another base (physical, melee / minion / spell / projectile levels, spirit, spell damage, extra projectiles); shields' +2% max resistances is our own pick. Rings and belts: Genesis Tree mods whose cheapest Instant Buyout listings were 1 chaos or more on 2026-12-27 (tools/genesis-research): of Jordan 220 div, belt of the Despot 166 div, Unshackling 1 div, Burdensome and of Exertion 5 chaos, the rest 1 chaos. Left out at 1-10 exalted: curse magnitude, arcane surge, spell crit damage, area, cost efficiency, remnants, extra damage with spells, flask and cooldown belt mods. Names match partly (HasExplicitMod), so check a new one against the other mods of its item type.",
+  "identifiedTopMods": {
+    "groups": [
+      {"id":"wands (renamed in 1.0)","classes":["Wands"],"mods":["Sorceror's","Immolating","Glacial","Storming","Annihilating","Desolating"]},
+      {"id":"staves (renamed in 1.0)","classes":["Staves"],"mods":["Sorceror's","Infernal","Winter's","Thunderous","Apocalyptic","Ravaging"]},
+      {"id":"sceptres (renamed in 1.0)","classes":["Sceptres"],"mods":["Slavedriver's"]},
+      {"id":"one-hand weapons","classes":["Daggers","Claws","Flails","One Hand Axes","One Hand Maces","One Hand Swords","Spears"],"mods":["Merciless","Flaring","Amazon's","of War"]},
+      {"id":"two-hand axes","classes":["Two Hand Axes"],"mods":["Merciless","of War"]},
+      {"id":"traps","classes":["Traps"],"mods":["Merciless","of Pyrotechnics"]},
+      {"id":"quivers","classes":["Quivers"],"mods":["Flaring","of Splintering","of the Archer"]},
+      {"id":"gloves","classes":["Gloves"],"mods":["Flaring","of Dueling"]},
+      {"id":"helmets","classes":["Helmets"],"mods":["of the Despot"]},
+      {"id":"body armours","classes":["Body Armours"],"mods":["Queen's"]},
+      {"id":"foci","classes":["Foci"],"mods":["Occultist's","Mage's"]},
+      {"id":"shields","classes":["Tower Shields","Crest Shields","Targes","Bucklers"],"mods":["of the Everlasting"]},
+      {"id":"amulets","classes":["Amulets"],"mods":["of the Sorcerer","of the Overseer","of Battle"]},
+      {"id":"rings","classes":["Rings"],"mods":["of Jordan","Burdensome","Runic","of Unmaking","of Amplification","of Vastness","Flaring"]},
+      {"id":"belts","classes":["Belts"],"mods":["of the Despot","Unshackling","of Exertion"]}
+    ]
+  },
   "_gems": "2026-12-20 (user: 'I want to see less skill and support gems'). poe.ninja that day (Conquerors of Wraeclast, 1 chaos ~ 14 exalted): uncut skill gem 20 = 70c, 19 = 2.1c, 18 and below <= 0.6c; uncut support gems 0.4-0.5c at every level. In maps (area 65+): skill gems below 19 and support gems below 5 hidden, level 5 support gems shown quietly (no sound / icon). Uncut spirit gems, lineage and corrupted gems stay NeverSink's.",
   "gems": {
     "areaLevel": 65,

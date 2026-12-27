@@ -4,6 +4,7 @@
 Every other Normal / Magic / Rare weapon or armour is hidden. Unidentified tier 4+ shows only on the top 2 bases of each table below at that item level. 
 Only Rare, unidentified tier 3+; NeverSink's exceptional (quality / sockets), exotic, identified-top-mod and twice-corrupted items always show.
 Identified items always show (weapons, armour, jewellery, charms, flasks, uniques): they come from the Genesis Tree, not from the ground.
+Identified items with one valuable mod get NeverSink's loud identified-mod look: his list plus `identifiedTopMods` in maps-config.json.
 Normal weapons and armour: only NeverSink's priced crafting bases (`$type->endgame->normalcraft->economy`) at the item level he lists them for.
 Amulets, Rings, Belts: unidentified Rare tier 3+ or Magic tier 4+; Rares of any tier on NeverSink's best bases at item level 82+; Normal only on his economy crafting bases.
 Stats: GGG's game data 1.0.1.2.2. Special look: none.

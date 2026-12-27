@@ -105,6 +105,27 @@ function identifiedRules(cfg, classes, rarities = ['Rare', 'Magic'], extra = [])
     ...cfg.styles.identified[r].map((l) => `\t${l}`), '']);
 }
 
+// (user, 2026-12-27) mods that make an identified item worth a look on their own, in the look of NeverSink's identified-mod
+// rules ($type->exoticmods): the caster / minion mods 1.0 renamed, the item types he has no rule for, and the Genesis Tree
+// ring / belt mods. HasExplicitMod matches part of a name, so names are checked per item type (tools/genesis-research).
+function topModRules(cfg, lines, classes) {
+  const t = cfg.identifiedTopMods;
+  if (!t) return [];
+  const at = lines.findIndex((l) => /^#?Show # .*\$type->exoticmods\b/.test(l));
+  if (at < 0) throw new Error('identifiedTopMods: NeverSink exoticmods rules not found: his layout changed, check build-maps.js');
+  const look = [];
+  for (let j = at + 1; j < lines.length && lines[j].trim() !== '' && !/^#?(Show|Hide|Minimal)\b/.test(lines[j]); j++) if (/^\s*(Set|Play|Minimap)/.test(lines[j])) look.push(lines[j]);
+  if (!look.length) throw new Error('identifiedTopMods: no look found on the NeverSink exoticmods rule');
+  const out = [`# [[${MARK}-TOPMODS]] identified items with one mod that is worth something by itself. maps-config.json identifiedTopMods.`, ''];
+  for (const g of t.groups) {
+    const cls = g.classes.filter((c) => classes.includes(c)); // an unknown Class stops the game loading the filter
+    if (!cls.length || !g.mods.length) continue;
+    out.push(`Show # ${MARK}-TOPMODS ${g.id}`, '\tMirrored False', '\tCorrupted False', '\tIdentified True', '\tRarity Magic Rare',
+      `\tClass == ${q(cls)}`, `\tHasExplicitMod >=1 ${q(g.mods)}`, ...look, '');
+  }
+  return out;
+}
+
 // identified uniques: in front of every live Hide rule on uniques (NeverSink's lowest tier), narrowed to that rule's bases
 function showIdentifiedUniques(lines, cfg) {
   if (!cfg.showIdentified) return;
@@ -347,9 +368,10 @@ function main() {
     lines.splice(at1200, 0, ...identifiedRules(cfg, ['Charms', 'Life Flasks', 'Mana Flasks'], ['Magic']));
     showIdentifiedUniques(lines, cfg);
   }
-  const identified = identifiedRules(cfg, [...gearClasses, ...((cfg.jewellery || {}).classes || [])]);
+  const wearable = [...gearClasses, ...((cfg.jewellery || {}).classes || [])];
+  const identified = identifiedRules(cfg, wearable);
   if (identified.length) identified.unshift(`# [[${MARK}-IDENTIFIED]] identified weapons, armour and jewellery always show (Genesis Tree births). maps-config.json showIdentified.`, '');
-  lines.splice(at600, 0, ...identified, ...t1Gate(cfg, gearClasses), ...cb.lines, ...block, ...jewelleryBlock(cfg, lines));
+  lines.splice(at600, 0, ...topModRules(cfg, lines, wearable), ...identified, ...t1Gate(cfg, gearClasses), ...cb.lines, ...block, ...jewelleryBlock(cfg, lines));
 
   const gems = gemBlock(cfg);
   if (gems.length) {
@@ -385,6 +407,7 @@ function renderReport(cfg, ns, results, u, patch) {
     `Every other Normal / Magic / Rare weapon or armour is hidden. Unidentified tier ${cfg.minUnidTier}+ shows only on the top 2 bases of each table below at that item level. ${cfg.jewellery ? '' : ' Jewellery follows NeverSink.'}`,
     ...(cfg.offBuild ? [`Only ${cfg.offBuild.rarities.join(' / ')}, unidentified tier ${cfg.offBuild.minUnidTier}+${cfg.special.length ? ' (except bases with the special look)' : ''}; NeverSink's exceptional (quality / sockets), exotic, identified-top-mod and twice-corrupted items always show.`] : []),
     ...(cfg.showIdentified ? ['Identified items always show (weapons, armour, jewellery, charms, flasks, uniques): they come from the Genesis Tree, not from the ground.'] : []),
+    ...(cfg.identifiedTopMods ? ['Identified items with one valuable mod get NeverSink\'s loud identified-mod look: his list plus `identifiedTopMods` in maps-config.json.'] : []),
     ...(cfg.economyWhites ? ['Normal weapons and armour: only NeverSink\'s priced crafting bases (`$type->endgame->normalcraft->economy`) at the item level he lists them for.'] : []),
     ...(cfg.jewellery ? [`${cfg.jewellery.classes.join(', ')}: unidentified Rare tier ${cfg.jewellery.rareMinUnidTier}+ or Magic tier ${cfg.jewellery.magicMinUnidTier}+; Rares of any tier on NeverSink's best bases at item level 82+; Normal only on his economy crafting bases.`] : []),
     `Stats: GGG's game data ${patch || '?'}. Special look: ${cfg.special.map((s) => `${s.class} ${s.tag || ''}`.trim()).join(', ') || 'none'}.`,
