@@ -20,6 +20,16 @@ Lights up every Delirium tablet (all ~0.4-0.9 div) and the three mods that are w
 Exiled and Undertaking are only ~1-5 c on some bases (see below), so run the checker on what it highlights.
 Checked against 6,000 Instant Buyout listings: it matches only these mods (and Delirium tablets).
 
+## Stash highlight: everything in one regex
+
+```
+"delirium t|inhabited|random modi|l rare modi|allow rerol|abyssal dep|additional verisium r|2 additional az|additional cry|(6\d|70)% increased chance to be o"
+```
+
+All the per-type regexes below merged (158 characters), plus every Delirium tablet. One regex can't tie a mod to a base, so it also lights up
+Exiled on Breach, Expedition, Ritual and Temple (~1-3 c) and of Contest on Breach, Expedition and Irradiated (3 c).
+Checked 2026-12-27 against every mod and roll in `tablet-values.json` (mod texts, not in game).
+
 ## Stash highlight per tablet type
 
 Each is two terms (both must match): the base, then the mods worth clearly more than a typical tablet of that base.
