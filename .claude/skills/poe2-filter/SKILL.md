@@ -163,9 +163,13 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
      and armour show only unidentified: Rare tier 3+ on the best base / NeverSink's T1 bases, Rare and Magic tier 4+ on the top 2.
    - **Rings, amulets, belts** (`jewellery`, `[[SSS-MAPS-JEWELLERY]]` in front of [[0600]]): unidentified Rare tier 3+ or
      Magic tier 4+ on any base (NeverSink's [[0800]] look); unidentified Rares of any tier only on his best bases at item
-     level 82+ (`rr->jewelleryeg t1`); Normal only on his economy crafting bases ([[0700]]). Identified ones hidden.
+     level 82+ (`rr->jewelleryeg t1`); Normal only on his economy crafting bases ([[0700]]).
    - Always shown, because NeverSink's rules above [[0600]] come first: exceptional (extra sockets, quality 21+),
      exotic bases, identified top mods, twice corrupted. 
+   - **Identified items always show** (`showIdentified`, same day, user: "the filter hides every identified item I birthed from
+     the breach tree, ensure it shows all ID'd items"): the Breach Genesis Tree births identified items. Magic / Rare weapons,
+     armour, jewellery (`[[SSS-MAPS-IDENTIFIED]]` first in front of [[0600]]), charms and flasks (in front of [[1200]]) and uniques of
+     the hidden lowest tier; `styles.identified`, no sound. Never hide identified gear in this filter again.
    - **White bases worth crafting on** (`economyWhites`, same day, user: "plain whites of bases worth putting a perfect
      transmute and aug on are also fine to see"): Normal weapons / armour on NeverSink's priced crafting list
      (`normalcraft->economy`, item level 79-82+) show in his look. Not his broad `normalcraft->any t1ideallevel` list.

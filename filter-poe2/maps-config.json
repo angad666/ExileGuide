@@ -26,6 +26,8 @@
   "offBuild": { "rarities": ["Rare"], "minUnidTier": 3 },
   "_economyWhites": "2026-12-27 (user: 'plain whites of bases worth putting a perfect transmute and aug on are also fine to see'): Normal weapons / armour show when NeverSink's economy crafting tiers ($type->endgame->normalcraft->economy) list the base, at his item level (79-82) and in his look; copied in front of the hide rules, so it follows his daily pricing.",
   "economyWhites": true,
+  "_showIdentified": "2026-12-27 (user: 'the filter hides every identified item I birthed from the breach tree, ensure it shows all ID'd items'): every identified Magic / Rare weapon, armour, ring, amulet, belt, charm and flask, and identified uniques of NeverSink's hidden lowest tier, is shown (styles.identified, no sound). Ground drops are unidentified, so this adds no clutter in maps.",
+  "showIdentified": true,
   "_gems": "2026-12-20 (user: 'I want to see less skill and support gems'). poe.ninja that day (Conquerors of Wraeclast, 1 chaos ~ 14 exalted): uncut skill gem 20 = 70c, 19 = 2.1c, 18 and below <= 0.6c; uncut support gems 0.4-0.5c at every level. In maps (area 65+): skill gems below 19 and support gems below 5 hidden, level 5 support gems shown quietly (no sound / icon). Uncut spirit gems, lineage and corrupted gems stay NeverSink's.",
   "gems": {
     "areaLevel": 65,
@@ -84,6 +86,11 @@
     "unid": {
       "Rare": ["SetFontSize 40", "SetTextColor 0 240 190 255", "SetBorderColor 0 240 190 255", "SetBackgroundColor 20 20 0 255", "MinimapIcon 1 Blue Diamond"],
       "Magic": ["SetFontSize 36", "SetTextColor 0 240 190 255", "SetBackgroundColor 20 20 0 230"]
+    },
+    "identified": {
+      "Unique": ["SetFontSize 42", "SetTextColor 188 96 37 255", "SetBorderColor 188 96 37 255", "SetBackgroundColor 53 13 13 255", "MinimapIcon 2 Brown Star"],
+      "Rare": ["SetFontSize 42", "SetTextColor 255 255 119 255", "SetBorderColor 255 255 119 255", "SetBackgroundColor 45 45 45 255", "MinimapIcon 2 Yellow Square"],
+      "Magic": ["SetFontSize 40", "SetTextColor 136 136 255 255", "SetBorderColor 136 136 255 255", "SetBackgroundColor 45 45 45 255", "MinimapIcon 2 Blue Square"]
     },
     "hidden": ["SetFontSize 18", "SetBorderColor 0 0 0 0", "SetBackgroundColor 20 20 0 0"]
   }

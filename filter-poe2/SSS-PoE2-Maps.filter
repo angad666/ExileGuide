@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.3b.2026.361.5 (poe2-profile LnlDQocB) at STRICT
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-27T12:37:46Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-27T16:28:08Z.
 #   Bases from poe2db (2026-12-27), stats from GGG's game data 1.0.1.2.2; usage: none yet.
 # + [[SSS-GOLD]] 2 vendor-gold rules (filter-poe2/gold.json): jewels the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -696,6 +696,28 @@ Show # $type->decorators->rareeg $tier->corruptedraresimplicit !exotics_corrupth
 	AreaLevel >= 65
 	SetBorderColor 250 0 0 255
 	Continue
+
+# [[SSS-MAPS-IDENTIFIED]] identified weapons, armour and jewellery always show (Genesis Tree births). maps-config.json showIdentified.
+
+Show # SSS-MAPS-IDENTIFIED Rare
+	Identified True
+	Rarity Rare
+	Class == "Body Armours" "Helmets" "Gloves" "Boots" "Tower Shields" "Crest Shields" "Targes" "Bucklers" "Foci" "Bows" "Crossbows" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Traps" "Two Hand Axes" "Two Hand Maces" "Two Hand Swords" "Wands" "Staves" "Sceptres" "Quivers" "Amulets" "Rings" "Belts"
+	SetFontSize 42
+	SetTextColor 255 255 119 255
+	SetBorderColor 255 255 119 255
+	SetBackgroundColor 45 45 45 255
+	MinimapIcon 2 Yellow Square
+
+Show # SSS-MAPS-IDENTIFIED Magic
+	Identified True
+	Rarity Magic
+	Class == "Body Armours" "Helmets" "Gloves" "Boots" "Tower Shields" "Crest Shields" "Targes" "Bucklers" "Foci" "Bows" "Crossbows" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Traps" "Two Hand Axes" "Two Hand Maces" "Two Hand Swords" "Wands" "Staves" "Sceptres" "Quivers" "Amulets" "Rings" "Belts"
+	SetFontSize 40
+	SetTextColor 136 136 255 255
+	SetBorderColor 136 136 255 255
+	SetBackgroundColor 45 45 45 255
+	MinimapIcon 2 Blue Square
 
 #===============================================================================================================
 # [[SSS-MAPS]] Best weapon / armour bases of every class; every other Normal/Magic/Rare weapon or armour is hidden
@@ -27610,14 +27632,6 @@ Hide # SSS-MAPS HIDE other Normal bases
 	SetBorderColor 0 0 0 0
 	SetBackgroundColor 20 20 0 0
 
-Hide # SSS-MAPS HIDE other identified Magic/Rare bases
-	Identified True
-	Rarity Magic Rare
-	Class == "Body Armours" "Helmets" "Gloves" "Boots" "Tower Shields" "Crest Shields" "Targes" "Bucklers" "Foci" "Bows" "Crossbows" "Daggers" "Flails" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Quarterstaves" "Spears" "Talismans" "Traps" "Two Hand Axes" "Two Hand Maces" "Two Hand Swords" "Wands" "Staves" "Sceptres" "Quivers"
-	SetFontSize 18
-	SetBorderColor 0 0 0 0
-	SetBackgroundColor 20 20 0 0
-
 Hide # SSS-MAPS HIDE other unidentified Magic/Rare bases, any tier
 	Identified False
 	Rarity Magic Rare
@@ -27641,14 +27655,6 @@ Show # SSS-MAPS-JEWELLERY Rare, unidentified below tier 3, NeverSink's best base
 	SetBackgroundColor 75 75 0
 	PlayEffect Yellow
 	MinimapIcon 1 White Diamond
-
-Hide # SSS-MAPS-JEWELLERY identified Magic / Rare
-	Identified True
-	Rarity Magic Rare
-	Class == "Amulets" "Rings" "Belts"
-	SetFontSize 18
-	SetBorderColor 0 0 0 0
-	SetBackgroundColor 20 20 0 0
 
 Hide # SSS-MAPS-JEWELLERY Rare, unidentified below tier 3
 	Identified False
@@ -29024,6 +29030,16 @@ Show # $type->special->alwaysshow $tier->any !exotics_dtier
 	SetTextColor 0 240 190 255
 	PlayAlertSound 3 300
 	PlayEffect Blue Temp
+
+Show # SSS-MAPS-IDENTIFIED Magic
+	Identified True
+	Rarity Magic
+	Class == "Charms" "Life Flasks" "Mana Flasks"
+	SetFontSize 40
+	SetTextColor 136 136 255 255
+	SetBorderColor 136 136 255 255
+	SetBackgroundColor 45 45 45 255
+	MinimapIcon 2 Blue Square
 
 #===============================================================================================================
 # [[1200]] Hide Layer 1 - Normal and Magic Endgame Gear
@@ -31341,6 +31357,16 @@ Show # %H5 $type->uniques $tier->t3 !uniques_b
 #------------------------------------
 #   [2806] Tier 4 uniques
 #------------------------------------
+
+Show # SSS-MAPS-IDENTIFIED Unique
+	Identified True
+	Rarity Unique
+	BaseType == "Acrid Wand" "Aged Cuffs" "Ancient Mail" "Arcane Raiment" "Arced Blade" "Artillery Bow" "Ashen Staff" "Assassin Garb" "Attuned Wand" "Barbed Spear" "Barricade Tower Shield" "Barrier Quarterstaff" "Bastard Sword" "Beaded Circlet" "Blazon Crest Shield" "Blunt Quiver" "Bold Sabatons" "Bone Raiment" "Bone Wand" "Braced Sabatons" "Braced Tower Shield" "Buckled Wraps" "Chain Mail" "Champion Cuirass" "Changeling Talisman" "Chieftain Cuirass" "Chiming Staff" "Clasped Sceptre" "Cleric Vestments" "Cloaked Mail" "Closed Helm" "Construct Hammer" "Covered Sabatons" "Cowled Helm" "Crescent Quarterstaff" "Crescent Targe" "Crone Knife" "Crumbling Maul" "Crystal Focus" "Cultist Crown" "Cultist Greathammer" "Destroyer Mitts" "Doubled Gauntlets" "Druidic Staff" "Dualstring Bow" "Dyad Crossbow" "Effigial Tower Shield" "Elementalist Robe" "Elite Greathelm" "Emblem Crest Shield" "Embossed Boots" "Emerald Ring" "Engraved Focus" "Execratus Hammer" "Familial Talisman" "Feathered Robe" "Feathered Tiara" "Felled Greatclub" "Fire Quiver" "Firm Bracers" "Flanged Mace" "Forge Maul" "Frayed Shoes" "Frigid Wand" "Full Plate" "Galvanic Wand" "Gelid Staff" "Gladiator Armour" "Gold Amulet" "Gothic Quarterstaff" "Guarded Helm" "Hardwood Targe" "Havoc Raiment" "Helix Spear" "Hermit Garb" "Hewn Mask" "Hexer's Robe" "Hooded Mask" "Horned Crown" "Hunting Spear" "Intricate Gloves" "Iron Buckler" "Iron Cuirass" "Iron Ring" "Ironhead Spear" "Jingling Crest Shield" "Kalguuran Cuffs" "Kalguuran Forgehammer" "Keth Raiment" "Lace Hood" "Laced Boots" "Laminate Buckler" "Layered Gauntlets" "Leather Buckler" "Leatherbound Hood" "Linen Wraps" "Lizardscale Boots" "Loaded Belt" "Long Quarterstaff" "Lumbering Talisman" "Mail Sabatons" "Mail Vestments" "Makeshift Crossbow" "Marabout Garb" "Maraketh Cuirass" "Monument Greaves" "Nettle Talisman" "Oak Greathammer" "Omen Sceptre" "Ornate Buckler" "Painted Tower Shield" "Pathfinder Coat" "Pearl Ring" "Penetrating Quiver" "Piercing Crossbow" "Pilgrim Vestments" "Plate Gauntlets" "Plated Buckler" "Pointed Maul" "Quilted Vest" "Raider Plate" "Rampart Tower Shield" "Rattling Sceptre" "Rawhide Belt" "Recurve Bow" "Reefsteel Greaves" "Rhoahide Coat" "Ridged Buckler" "Ringmail Gauntlets" "Roaring Staff" "Rogue Armour" "Rough Greaves" "Ruby Ring" "Rusted Cuirass" "Rusted Greathelm" "Scarlet Pendant" "Scholar's Raiment" "Scout's Vest" "Seaglass Spear" "Sectioned Bracers" "Serpentscale Coat" "Shabby Hood" "Shaded Mask" "Shielded Helm" "Shortbow" "Shortsword" "Shrouded Vest" "Sickle Sword" "Sigil Crest Shield" "Silk Slippers" "Slim Mace" "Smithing Hammer" "Soldier Greathelm" "Spiked Buckler" "Splintered Tower Shield" "Stacked Sabatons" "Steel Plate" "Steelpoint Quarterstaff" "Stitched Gloves" "Straw Sandals" "Strider Vest" "Studded Greatclub" "Studded Vest" "Sturdy Crossbow" "Suede Bracers" "Tempered Mitts" "Temple Maul" "Tenebrous Crown" "Tense Crossbow" "Threaded Shoes" "Tideseer Mantle" "Titan Mitts" "Tonal Focus" "Topaz Ring" "Toxic Quiver" "Twig Circlet" "Twig Focus" "Vaal Tower Shield" "Vagabond Armour" "Veiled Mask" "Velour Shoes" "Vicious Talisman" "Visored Helm" "Volant Quiver" "Volatile Wand" "Voltaic Staff" "Votive Raiment" "War Spear" "Warpick" "Warrior Greathelm" "Waxed Jacket" "Wayfarer Jacket" "Wicker Tiara" "Winged Spear" "Withered Wand" "Wooden Buckler" "Wooden Club" "Woven Focus" "Wrapped Quarterstaff" "Wrapped Sandals" "Zealot Bow"
+	SetFontSize 42
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	MinimapIcon 2 Brown Star
 
 Hide # %H4 $type->uniques $tier->hideable !uniques_c !sss_hidden_tier
 	Rarity Unique

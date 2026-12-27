@@ -96,6 +96,26 @@ function economyWhites(lines, cfg) {
   return out;
 }
 
+// (user, 2026-12-27: "the filter hides every identified item I birthed from the breach tree, ensure it shows all ID'd items")
+// Ground drops are unidentified, so an identified item was made (Genesis Tree) or dropped by the player: always shown.
+// NeverSink's identified-top-mod rules above [[0600]] still come first with their louder look.
+function identifiedRules(cfg, classes, rarities = ['Rare', 'Magic'], extra = []) {
+  if (!cfg.showIdentified) return [];
+  return rarities.flatMap((r) => [`Show # ${MARK}-IDENTIFIED ${r}`, '\tIdentified True', `\tRarity ${r}`, ...(classes ? [`\tClass == ${q(classes)}`] : []), ...extra,
+    ...cfg.styles.identified[r].map((l) => `\t${l}`), '']);
+}
+
+// identified uniques: in front of every live Hide rule on uniques (NeverSink's lowest tier), narrowed to that rule's bases
+function showIdentifiedUniques(lines, cfg) {
+  if (!cfg.showIdentified) return;
+  for (let i = lines.length - 1; i >= 0; i--) {
+    if (!/^Hide # .*\$type->uniques\b/.test(lines[i])) continue;
+    const conds = [];
+    for (let j = i + 1; j < lines.length && lines[j].trim() !== ''; j++) if (/^\s*(BaseType|Class|ItemLevel|AreaLevel)\b/.test(lines[j])) conds.push(lines[j]);
+    lines.splice(i, 0, ...identifiedRules(cfg, null, ['Unique'], conds));
+  }
+}
+
 // item level at which every top mod tier can roll, per class (cfg.t1ItemLevel)
 const t1Level = (cfg, cls) => (cfg.t1ItemLevel.classes || {})[cls] || cfg.t1ItemLevel.default;
 
@@ -144,7 +164,7 @@ function jewelleryBlock(cfg, lines) {
     '',
     `Show # ${MARK}-JEWELLERY Rare, unidentified below tier ${j.rareMinUnidTier}, NeverSink's best bases (his rule and look)`,
     '\tIdentified False', `\tUnidentifiedItemTier < ${j.rareMinUnidTier}`, ...body, '',
-    ...hide('identified Magic / Rare', ['Identified True', 'Rarity Magic Rare']),
+    ...(cfg.showIdentified ? [] : hide('identified Magic / Rare', ['Identified True', 'Rarity Magic Rare'])),
     ...hide(`Rare, unidentified below tier ${j.rareMinUnidTier}`, ['Identified False', `UnidentifiedItemTier < ${j.rareMinUnidTier}`, 'Rarity Rare']),
     ...hide(`Magic, unidentified below tier ${j.magicMinUnidTier}`, ['Identified False', `UnidentifiedItemTier < ${j.magicMinUnidTier}`, 'Rarity Magic']),
   ];
@@ -314,13 +334,22 @@ function main() {
   const cl = `Class == ${q(gearClasses)}`;
   const hide = (title, conds) => [`Hide # ${MARK} HIDE ${title}`, ...conds.map((c) => `\t${c}`), `\t${cl}`, ...cfg.styles.hidden.map((l) => `\t${l}`), ''];
   block.push('# everything else', ...hide('other Normal bases', ['Rarity Normal']),
-    ...hide('other identified Magic/Rare bases', ['Identified True', 'Rarity Magic Rare']),
+    ...(cfg.showIdentified ? [] : hide('other identified Magic/Rare bases', ['Identified True', 'Rarity Magic Rare'])),
     ...hide('other unidentified Magic/Rare bases, any tier', ['Identified False', 'Rarity Magic Rare']));
 
   const at600 = sectionStart(lines, '0600');
   if (at600 < 0) throw new Error('NeverSink [[0600]] section not found: his layout changed, check build-maps.js');
   const cb = craft.craftBlock(eligible); // crafting starter bases first: they win over the best-base rules and the hide rules
-  lines.splice(at600, 0, ...t1Gate(cfg, gearClasses), ...cb.lines, ...block, ...jewelleryBlock(cfg, lines));
+  // flasks and charms: in front of his first normal / magic hide layer, so the ones he highlights keep his look
+  if (cfg.showIdentified) {
+    const at1200 = sectionStart(lines, '1200');
+    if (at1200 < at600) throw new Error('NeverSink [[1200]] section not found after [[0600]]: his layout changed, check build-maps.js');
+    lines.splice(at1200, 0, ...identifiedRules(cfg, ['Charms', 'Life Flasks', 'Mana Flasks'], ['Magic']));
+    showIdentifiedUniques(lines, cfg);
+  }
+  const identified = identifiedRules(cfg, [...gearClasses, ...((cfg.jewellery || {}).classes || [])]);
+  if (identified.length) identified.unshift(`# [[${MARK}-IDENTIFIED]] identified weapons, armour and jewellery always show (Genesis Tree births). maps-config.json showIdentified.`, '');
+  lines.splice(at600, 0, ...identified, ...t1Gate(cfg, gearClasses), ...cb.lines, ...block, ...jewelleryBlock(cfg, lines));
 
   const gems = gemBlock(cfg);
   if (gems.length) {
@@ -355,6 +384,7 @@ function renderReport(cfg, ns, results, u, patch) {
     `\`${cfg.outputName}\`, built by \`tools/poe2-filter/build-maps.js\`: NeverSink ${ns.version} (${ns.source}) at ${cfg.strictness}, except weapon and armour bases.`,
     `Every other Normal / Magic / Rare weapon or armour is hidden. Unidentified tier ${cfg.minUnidTier}+ shows only on the top 2 bases of each table below at that item level. ${cfg.jewellery ? '' : ' Jewellery follows NeverSink.'}`,
     ...(cfg.offBuild ? [`Only ${cfg.offBuild.rarities.join(' / ')}, unidentified tier ${cfg.offBuild.minUnidTier}+${cfg.special.length ? ' (except bases with the special look)' : ''}; NeverSink's exceptional (quality / sockets), exotic, identified-top-mod and twice-corrupted items always show.`] : []),
+    ...(cfg.showIdentified ? ['Identified items always show (weapons, armour, jewellery, charms, flasks, uniques): they come from the Genesis Tree, not from the ground.'] : []),
     ...(cfg.economyWhites ? ['Normal weapons and armour: only NeverSink\'s priced crafting bases (`$type->endgame->normalcraft->economy`) at the item level he lists them for.'] : []),
     ...(cfg.jewellery ? [`${cfg.jewellery.classes.join(', ')}: unidentified Rare tier ${cfg.jewellery.rareMinUnidTier}+ or Magic tier ${cfg.jewellery.magicMinUnidTier}+; Rares of any tier on NeverSink's best bases at item level 82+; Normal only on his economy crafting bases.`] : []),
     `Stats: GGG's game data ${patch || '?'}. Special look: ${cfg.special.map((s) => `${s.class} ${s.tag || ''}`.trim()).join(', ') || 'none'}.`,
