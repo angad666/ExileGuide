@@ -165,8 +165,12 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
      Magic tier 4+ on any base (NeverSink's [[0800]] look); unidentified Rares of any tier only on his best bases at item
      level 82+ (`rr->jewelleryeg t1`); Normal only on his economy crafting bases ([[0700]]). Identified ones hidden.
    - Always shown, because NeverSink's rules above [[0600]] come first: exceptional (extra sockets, quality 21+),
-     exotic bases, identified top mods, twice corrupted. Economy-priced Normal weapons / armour stay hidden as before.
-   - Currency, gems, uniques, charms, jewels etc. unchanged. SSS-PoE2 (levelling) keeps its ladders, only the crafting block went.
+     exotic bases, identified top mods, twice corrupted. 
+   - **White bases worth crafting on** (`economyWhites`, same day, user: "plain whites of bases worth putting a perfect
+     transmute and aug on are also fine to see"): Normal weapons / armour on NeverSink's priced crafting list
+     (`normalcraft->economy`, item level 79-82+) show in his look. Not his broad `normalcraft->any t1ideallevel` list.
+   - Currency, gems, uniques, charms, jewels etc. unchanged. SSS-PoE2 (levelling) keeps its ladders, only the crafting block went
+     (user, same day: "keep the levelling filter as is").
 
 Checks: outside the [[SSS-MAPS]] block, the unid block and the untiered-unique rule, the output equals
 `applyStrictness(neversink-soft.filter, 'STRICT')` with GGG's fixes (2026-12-14: identical except the two names the game

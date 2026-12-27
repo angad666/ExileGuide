@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.3b.2026.361.5 (poe2-profile LnlDQocB) at STRICT
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-27T12:35:09Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-27T12:37:46Z.
 #   Bases from poe2db (2026-12-27), stats from GGG's game data 1.0.1.2.2; usage: none yet.
 # + [[SSS-GOLD]] 2 vendor-gold rules (filter-poe2/gold.json): jewels the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -27533,6 +27533,74 @@ Show # SSS-MAPS NEVERSINK-T1 t1_other UNID-TIER-3+ (his rare base tier 1 rule an
 	BaseType == "Abyssal Cuirass" "Adherent Cuffs" "Akoyan Spear" "Alpha Talisman" "Amphora Trap" "Ancestral Tiara" "Assassin Garb" "Balanced Longsword" "Blacksteel Crest Shield" "Blacksteel Gauntlets" "Blacksteel Sabatons" "Chiming Staff" "Chronal Sceptre" "Cinquedea" "Conjurer Mantle" "Corsair Coat" "Cryptic Crown" "Cryptic Leggings" "Daggerfoot Shoes" "Dark Blade" "Dastard Armour" "Death Mail" "Desert Buckler" "Desolate Crossbow" "Drakeskin Boots" "Dreaming Quarterstaff" "Dueling Wand" "Extravagant Crossbow" "Falconer's Jacket" "Flanged Mace" "Flying Spear" "Freebooter Cap" "Galvanic Wand" "Giant Maul" "Gladiatorial Helm" "Golden Targe" "Greatsword" "Grinning Mask" "Holy Longsword" "Honed Dagger" "Imperial Greathelm" "Jade Talisman" "Kalguuran Shortsword" "Maji Talisman" "Marauding Mace" "Massive Greathammer" "Massive Mitts" "Masterwork Trap" "Mechanised Trap" "Messer" "Molten Shortsword" "Obliterator Bow" "Omen Sceptre" "Plate Piercer" "Polished Bracers" "Primed Quiver" "Rattling Sceptre" "Razor Quarterstaff" "Roaring Staff" "Sanctified Staff" "Secured Wraps" "Sekhema Sandals" "Siege Crossbow" "Sinister Quarterstaff" "Sirenscale Gloves" "Skullcrusher Quarterstaff" "Slipstrike Vest" "Storm Dagger" "Tasalian Focus" "Tasalian Greaves" "Tawhoan Tower Shield" "Tyrant Blade" "Vile Robe" "Visceral Quiver" "Warlord Cuirass" "Warmonger Bow" "Withered Wand" "Wolfskin Mantle"
 	SetFontSize 40
 	SetBackgroundColor 20 20 0 255
+
+# white bases worth crafting on: NeverSink's economy crafting bases (his rules and look)
+Show # SSS-MAPS ECONOMY-WHITE group1t1 (NeverSink's priced white crafting bases, his rule and look)
+	Mirrored False
+	Corrupted False
+	ItemLevel >= 82
+	Rarity Normal
+	BaseType == "Amethyst Ring" "Ancestral Tiara" "Crescent Dagger" "Gold Amulet" "Massive Mitts" "Prismatic Ring" "Ruby Charm" "Sekhema Sandals" "Sinister Quarterstaff" "Solar Amulet" "Tasalian Greaves" "Vile Robe" "Warmonger Bow"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 127 127 255
+	SetBackgroundColor 65 0 0
+	PlayAlertSound 1 300
+	PlayEffect Red
+	MinimapIcon 0 Red Diamond
+
+Show # SSS-MAPS ECONOMY-WHITE group1t2 (NeverSink's priced white crafting bases, his rule and look)
+	Mirrored False
+	Corrupted False
+	ItemLevel >= 82
+	Rarity Normal
+	BaseType == "Assassin Garb" "Charged Dirk" "Flanged Mace" "Fortified Hammer" "Holy Longsword" "Honed Dagger" "Jade Amulet" "Khanda" "Lunar Amulet" "Massive Greathammer" "Obliterator Bow" "Ornate Greaves" "Ornate Knife" "Plate Belt" "Plate Piercer" "Polished Bracers" "Primed Quiver" "Rattling Sceptre" "Ritual Dagger" "Ruby Ring" "Sapphire Ring" "Sirenscale Gloves" "Slipstrike Vest" "Storm Dagger" "Topaz Ring" "Vaal Greaves" "Volant Quiver" "Warlord Cuirass"
+	SetFontSize 40
+	SetBorderColor 255 127 127
+	SetBackgroundColor 20 20 0 255
+	PlayAlertSound 3 300
+	PlayEffect Yellow
+	MinimapIcon 1 Yellow Diamond
+
+Show # SSS-MAPS ECONOMY-WHITE group2t1 (NeverSink's priced white crafting bases, his rule and look)
+	Mirrored False
+	Corrupted False
+	ItemLevel >= 81
+	Rarity Normal
+	BaseType == "Gold Amulet" "Gold Ring" "Greatsword"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 127 127 255
+	SetBackgroundColor 65 0 0
+	PlayAlertSound 1 300
+	PlayEffect Red
+	MinimapIcon 0 Red Diamond
+
+Show # SSS-MAPS ECONOMY-WHITE group2t2 (NeverSink's priced white crafting bases, his rule and look)
+	Mirrored False
+	Corrupted False
+	ItemLevel >= 81
+	Rarity Normal
+	BaseType == "Charged Dirk" "Crescent Dagger" "Golden Charm" "Prismatic Ring" "Ruby Charm" "Solar Amulet" "Torment Club"
+	SetFontSize 40
+	SetBorderColor 255 127 127
+	SetBackgroundColor 20 20 0 255
+	PlayAlertSound 3 300
+	PlayEffect Yellow
+	MinimapIcon 1 Yellow Diamond
+
+Show # SSS-MAPS ECONOMY-WHITE group3t2 (NeverSink's priced white crafting bases, his rule and look)
+	Mirrored False
+	Corrupted False
+	ItemLevel >= 79
+	Rarity Normal
+	BaseType == "Gold Amulet" "Gold Ring"
+	SetFontSize 40
+	SetBorderColor 255 127 127
+	SetBackgroundColor 20 20 0 255
+	PlayAlertSound 3 300
+	PlayEffect Yellow
+	MinimapIcon 1 Yellow Diamond
 
 # everything else
 Hide # SSS-MAPS HIDE other Normal bases

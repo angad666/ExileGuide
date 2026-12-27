@@ -24,6 +24,8 @@
   "t1ItemLevel": null,
   "_offBuild": "2026-12-20 (user: 'hide some normals, magics and rares which won't sell for much or aren't worth crafting on'): on bases outside the build's special look (every non-Evasion / non-EV-ES armour, every weapon class but daggers), the best-base rules show only Rares, and only unidentified with tier >= minUnidTier. Normal and Magic and untiered rares there are hidden. Also applies to NeverSink's T1 rare rules. The unid tier 4+ top-2 rules, build bases (special) and the crafting daggers are unchanged.",
   "offBuild": { "rarities": ["Rare"], "minUnidTier": 3 },
+  "_economyWhites": "2026-12-27 (user: 'plain whites of bases worth putting a perfect transmute and aug on are also fine to see'): Normal weapons / armour show when NeverSink's economy crafting tiers ($type->endgame->normalcraft->economy) list the base, at his item level (79-82) and in his look; copied in front of the hide rules, so it follows his daily pricing.",
+  "economyWhites": true,
   "_gems": "2026-12-20 (user: 'I want to see less skill and support gems'). poe.ninja that day (Conquerors of Wraeclast, 1 chaos ~ 14 exalted): uncut skill gem 20 = 70c, 19 = 2.1c, 18 and below <= 0.6c; uncut support gems 0.4-0.5c at every level. In maps (area 65+): skill gems below 19 and support gems below 5 hidden, level 5 support gems shown quietly (no sound / icon). Uncut spirit gems, lineage and corrupted gems stay NeverSink's.",
   "gems": {
     "areaLevel": 65,

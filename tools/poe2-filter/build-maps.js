@@ -76,6 +76,26 @@ function neverSinkT1Rules(lines, cfg) {
   return out;
 }
 
+// (user, 2026-12-27: "plain whites of bases worth putting a perfect transmute and aug on are also fine to see") NeverSink's
+// priced white crafting bases ([[0700]] $type->endgame->normalcraft->economy, re-tiered with the economy), copied in front
+// of the hide rules. Only live rules with a BaseType: a tier the economy build emptied is commented out and must stay out.
+function economyWhites(lines, cfg) {
+  if (!cfg.economyWhites) return [];
+  const out = [];
+  let seen = 0;
+  for (let i = 0; i < lines.length; i++) {
+    const m = /^(#?)Show # .*\$type->endgame->normalcraft->economy \$tier->(\w+)/.exec(lines[i]);
+    if (!m) continue;
+    seen++;
+    const body = [];
+    for (let j = i + 1; j < lines.length && lines[j].trim() !== '' && !/^#?(Show|Hide|Minimal)\b/.test(lines[j]); j++) if (!/^\s*#/.test(lines[j])) body.push(lines[j]);
+    if (m[1] || !body.some((l) => /^\s*BaseType\b.*"/.test(l)) || !body.some((l) => /^\s*Rarity Normal\s*$/.test(l))) continue;
+    out.push(`Show # ${MARK} ECONOMY-WHITE ${m[2]} (NeverSink's priced white crafting bases, his rule and look)`, ...body, '');
+  }
+  if (!seen) throw new Error('economyWhites: NeverSink normalcraft->economy rules not found: his layout changed, check build-maps.js');
+  return out;
+}
+
 // item level at which every top mod tier can roll, per class (cfg.t1ItemLevel)
 const t1Level = (cfg, cls) => (cfg.t1ItemLevel.classes || {})[cls] || cfg.t1ItemLevel.default;
 
@@ -287,6 +307,9 @@ function main() {
   if (cfg.neverSinkT1Rares && !t1.length) throw new Error('NeverSink rare tier 1 rules ($type->rr $tier->t1_*) not found: his layout changed, check build-maps.js');
   if (t1.length) block.push("# NeverSink's tier 1 rare bases (his rules and look)", ...t1);
 
+  const whites = economyWhites(lines, cfg);
+  if (whites.length) block.push("# white bases worth crafting on: NeverSink's economy crafting bases (his rules and look)", ...whites);
+
   // hide the rest (since 2026-12-17 unidentified tier >= minUnidTier too: no pass-through to NeverSink's [[0800]])
   const cl = `Class == ${q(gearClasses)}`;
   const hide = (title, conds) => [`Hide # ${MARK} HIDE ${title}`, ...conds.map((c) => `\t${c}`), `\t${cl}`, ...cfg.styles.hidden.map((l) => `\t${l}`), ''];
@@ -332,6 +355,7 @@ function renderReport(cfg, ns, results, u, patch) {
     `\`${cfg.outputName}\`, built by \`tools/poe2-filter/build-maps.js\`: NeverSink ${ns.version} (${ns.source}) at ${cfg.strictness}, except weapon and armour bases.`,
     `Every other Normal / Magic / Rare weapon or armour is hidden. Unidentified tier ${cfg.minUnidTier}+ shows only on the top 2 bases of each table below at that item level. ${cfg.jewellery ? '' : ' Jewellery follows NeverSink.'}`,
     ...(cfg.offBuild ? [`Only ${cfg.offBuild.rarities.join(' / ')}, unidentified tier ${cfg.offBuild.minUnidTier}+${cfg.special.length ? ' (except bases with the special look)' : ''}; NeverSink's exceptional (quality / sockets), exotic, identified-top-mod and twice-corrupted items always show.`] : []),
+    ...(cfg.economyWhites ? ['Normal weapons and armour: only NeverSink\'s priced crafting bases (`$type->endgame->normalcraft->economy`) at the item level he lists them for.'] : []),
     ...(cfg.jewellery ? [`${cfg.jewellery.classes.join(', ')}: unidentified Rare tier ${cfg.jewellery.rareMinUnidTier}+ or Magic tier ${cfg.jewellery.magicMinUnidTier}+; Rares of any tier on NeverSink's best bases at item level 82+; Normal only on his economy crafting bases.`] : []),
     `Stats: GGG's game data ${patch || '?'}. Special look: ${cfg.special.map((s) => `${s.class} ${s.tag || ''}`.trim()).join(', ') || 'none'}.`,
     ...(cfg.neverSinkT1Rares ? ['Also shown: rares on NeverSink\'s tier 1 rare bases (item level 65+, same unidentified tier), with his own rule and look (his `$type->rr $tier->t1_top` / `t1_other` list).'] : []),
