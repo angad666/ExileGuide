@@ -176,6 +176,13 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
      ring / belt mods: priced with `tools/genesis-research` (one search per mod, slow; `jobs.json`, `analyze.py`); pool = 1 chaos or more.
      Mod names, tiers and item types come from RePoE `repoe-fork.github.io/poe2/mods.json`; names match partly, so check for clashes.
    - **Gold piles hidden**, every size (2026-12-28, user: "hide gold from the filter"): `$type->gold` in `hideTiers`. Maps filter only.
+   - **Usage first, bag size second** (`itemUsage`, 2026-12-28, user: "I dont want to waste too much time analysing a base when
+     people wont actually use it"): shares of characters wearing a rare of each type, read by hand in the user's Chrome from
+     poe.ninja/poe2/builds (search "Rare " in the Items panel; Columns -> Armour / Evasion for defence types). Worn by 1% or
+     less (quarterstaves, traps, spears, bucklers, axes, flails): unidentified hidden. 2-4% (one-hand maces / swords, two-hand
+     maces, talismans) and armour/ES hybrid armour: Rare tier 5 only. Everything else: normal rules + bulky. **Never script
+     poe.ninja's builds data** (its docs/api page forbids it); to refresh, re-read the page in the browser and edit the shares.
+     The page has item types only, no base names. Exceptional, exotic, priced white and identified items still show.
    - **Bulky gear stricter** (`bulky`, 2026-12-28, user: "my bags are still getting too full every map"): classes of 6+ inventory cells
      show unidentified only as Rare tier 4+ / Magic tier 5+. Measure pickups per map from the game's `logs/Client.txt`
      ("N Items identified" after each return to the hideout: mean 10-11 before this change).

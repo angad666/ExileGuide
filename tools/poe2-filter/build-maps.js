@@ -141,6 +141,29 @@ function bulkyRules(cfg, gearClasses) {
   return out;
 }
 
+// (user, 2026-12-28) item types few characters wear (poe.ninja builds page) need a higher unidentified tier, or are hidden.
+// A rule covers whole classes, or with defenceTag only the bases of that defence type. minUnidTier null = every tier hidden.
+function itemUsageRules(cfg, gearClasses, eligible, removed) {
+  const u = cfg.itemUsage;
+  if (!u) return [];
+  const out = [`# [[${MARK}-USAGE]] item types few characters wear (${u.source}). maps-config.json itemUsage.`, ''];
+  for (const x of u.rules) {
+    const cls = x.classes.filter((c) => gearClasses.includes(c));
+    if (!cls.length) continue;
+    let base = [];
+    if (x.defenceTag) {
+      const names = [...new Set(eligible.filter((b) => b.verified && !removed.has(b.name) && cls.includes(b.class) && defenceTag(b) === x.defenceTag).map((b) => b.name))].sort();
+      if (!names.length) throw new Error(`itemUsage: no verified ${x.defenceTag} bases`);
+      base = [`\tBaseType == ${q(names)}`];
+    }
+    for (const [r, min] of [['Rare', x.rareMinUnidTier], ['Magic', x.magicMinUnidTier]]) {
+      out.push(`Hide # ${MARK}-USAGE ${x.label}: ${r}, ${min ? `unidentified below tier ${min}` : 'unidentified'}`, '\tIdentified False',
+        ...(min ? [`\tUnidentifiedItemTier < ${min}`] : []), `\tRarity ${r}`, `\tClass == ${q(cls)}`, ...base, ...cfg.styles.hidden.map((l) => `\t${l}`), '');
+    }
+  }
+  return out;
+}
+
 // identified uniques: in front of every live Hide rule on uniques (NeverSink's lowest tier), narrowed to that rule's bases
 function showIdentifiedUniques(lines, cfg) {
   if (!cfg.showIdentified) return;
@@ -386,7 +409,7 @@ function main() {
   const wearable = [...gearClasses, ...((cfg.jewellery || {}).classes || [])];
   const identified = identifiedRules(cfg, wearable);
   if (identified.length) identified.unshift(`# [[${MARK}-IDENTIFIED]] identified weapons, armour and jewellery always show (Genesis Tree births). maps-config.json showIdentified.`, '');
-  lines.splice(at600, 0, ...topModRules(cfg, lines, wearable), ...identified, ...bulkyRules(cfg, gearClasses), ...t1Gate(cfg, gearClasses), ...cb.lines, ...block, ...jewelleryBlock(cfg, lines));
+  lines.splice(at600, 0, ...topModRules(cfg, lines, wearable), ...identified, ...itemUsageRules(cfg, gearClasses, eligible, ggg.removed), ...bulkyRules(cfg, gearClasses), ...t1Gate(cfg, gearClasses), ...cb.lines, ...block, ...jewelleryBlock(cfg, lines));
 
   const gems = gemBlock(cfg);
   if (gems.length) {

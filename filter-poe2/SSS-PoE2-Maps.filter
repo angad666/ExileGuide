@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.3b.2026.362.1 (poe2-profile LnlDQocB) at STRICT
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-28T14:19:53Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-28T14:36:24Z.
 #   Bases from poe2db (2026-12-27), stats from GGG's game data 1.0.1.2.2; usage: none yet.
 # + [[SSS-GOLD]] 2 vendor-gold rules (filter-poe2/gold.json): jewels the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -945,6 +945,60 @@ Show # SSS-MAPS-IDENTIFIED Magic
 	SetBorderColor 136 136 255 255
 	SetBackgroundColor 45 45 45 255
 	MinimapIcon 2 Blue Square
+
+# [[SSS-MAPS-USAGE]] item types few characters wear (poe.ninja, Conquerors of Wraeclast, 2026-12-28, 248371 characters level 85+). maps-config.json itemUsage.
+
+Hide # SSS-MAPS-USAGE worn by 1% or less: Rare, unidentified
+	Identified False
+	Rarity Rare
+	Class == "Quarterstaves" "Traps" "Spears" "Bucklers" "One Hand Axes" "Two Hand Axes" "Flails"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
+
+Hide # SSS-MAPS-USAGE worn by 1% or less: Magic, unidentified
+	Identified False
+	Rarity Magic
+	Class == "Quarterstaves" "Traps" "Spears" "Bucklers" "One Hand Axes" "Two Hand Axes" "Flails"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
+
+Hide # SSS-MAPS-USAGE worn by 2-4%: Rare, unidentified below tier 5
+	Identified False
+	UnidentifiedItemTier < 5
+	Rarity Rare
+	Class == "One Hand Maces" "Two Hand Maces" "One Hand Swords" "Talismans"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
+
+Hide # SSS-MAPS-USAGE worn by 2-4%: Magic, unidentified
+	Identified False
+	Rarity Magic
+	Class == "One Hand Maces" "Two Hand Maces" "One Hand Swords" "Talismans"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
+
+Hide # SSS-MAPS-USAGE armour/ES hybrids, about 2%: Rare, unidentified below tier 5
+	Identified False
+	UnidentifiedItemTier < 5
+	Rarity Rare
+	Class == "Body Armours" "Helmets" "Gloves" "Boots"
+	BaseType == "Adherent Cuffs" "Adherent Leggings" "Aged Cuffs" "Ancient Cuffs" "Ancient Leggings" "Ancient Mail" "Apostle Leggings" "Archon Crown" "Bearskin Mantle" "Bound Cuffs" "Bound Leggings" "Braided Cuffs" "Chain Vestments" "Cleric Vestments" "Conjurer Mantle" "Corvus Mantle" "Cryptic Crown" "Cryptic Leggings" "Cultist Crown" "Death Mantle" "Divine Crown" "Druidic Crown" "Faithful Leggings" "Forest Crown" "Gilded Vestments" "Gilt Leggings" "Gleaming Cuffs" "Goldcast Cuffs" "Heavy Crown" "Heirloom Cuffs" "Horned Crown" "Iron Crown" "Ironclad Vestments" "Kalguuran Cuffs" "Lavish Crown" "Mail Vestments" "Mailed Crown" "Martyr Crown" "Ornate Ringmail" "Padded Leggings" "Pelt Leggings" "Pelt Mantle" "Pilgrim Vestments" "Pious Leggings" "Revered Vestments" "Righteous Cuffs" "Rope Cuffs" "Sacrificial Mantle" "Saintly Crown" "Seastorm Mantle" "Secured Leggings" "Shaman Mantle" "Signet Cuffs" "Spiritbone Crown" "Templar Vestments" "Tenebrous Crown" "Tethering Bands" "Tideseer Mantle" "Venerated Mantle" "Warlock Leggings" "Weaver Leggings" "Wolfskin Mantle" "Zealot Crown" "Zenith Vestments"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
+
+Hide # SSS-MAPS-USAGE armour/ES hybrids, about 2%: Magic, unidentified
+	Identified False
+	Rarity Magic
+	Class == "Body Armours" "Helmets" "Gloves" "Boots"
+	BaseType == "Adherent Cuffs" "Adherent Leggings" "Aged Cuffs" "Ancient Cuffs" "Ancient Leggings" "Ancient Mail" "Apostle Leggings" "Archon Crown" "Bearskin Mantle" "Bound Cuffs" "Bound Leggings" "Braided Cuffs" "Chain Vestments" "Cleric Vestments" "Conjurer Mantle" "Corvus Mantle" "Cryptic Crown" "Cryptic Leggings" "Cultist Crown" "Death Mantle" "Divine Crown" "Druidic Crown" "Faithful Leggings" "Forest Crown" "Gilded Vestments" "Gilt Leggings" "Gleaming Cuffs" "Goldcast Cuffs" "Heavy Crown" "Heirloom Cuffs" "Horned Crown" "Iron Crown" "Ironclad Vestments" "Kalguuran Cuffs" "Lavish Crown" "Mail Vestments" "Mailed Crown" "Martyr Crown" "Ornate Ringmail" "Padded Leggings" "Pelt Leggings" "Pelt Mantle" "Pilgrim Vestments" "Pious Leggings" "Revered Vestments" "Righteous Cuffs" "Rope Cuffs" "Sacrificial Mantle" "Saintly Crown" "Seastorm Mantle" "Secured Leggings" "Shaman Mantle" "Signet Cuffs" "Spiritbone Crown" "Templar Vestments" "Tenebrous Crown" "Tethering Bands" "Tideseer Mantle" "Venerated Mantle" "Warlock Leggings" "Weaver Leggings" "Wolfskin Mantle" "Zealot Crown" "Zenith Vestments"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
 
 # [[SSS-MAPS-BULKY]] gear of 6+ inventory cells: unidentified Rare tier 4+, Magic tier 5+ only. maps-config.json bulky.
 
