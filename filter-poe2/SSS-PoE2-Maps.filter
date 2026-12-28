@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.3b.2026.362.1 (poe2-profile LnlDQocB) at STRICT
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-28T02:19:59Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-28T14:19:53Z.
 #   Bases from poe2db (2026-12-27), stats from GGG's game data 1.0.1.2.2; usage: none yet.
 # + [[SSS-GOLD]] 2 vendor-gold rules (filter-poe2/gold.json): jewels the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -945,6 +945,26 @@ Show # SSS-MAPS-IDENTIFIED Magic
 	SetBorderColor 136 136 255 255
 	SetBackgroundColor 45 45 45 255
 	MinimapIcon 2 Blue Square
+
+# [[SSS-MAPS-BULKY]] gear of 6+ inventory cells: unidentified Rare tier 4+, Magic tier 5+ only. maps-config.json bulky.
+
+Hide # SSS-MAPS-BULKY Rare, unidentified below tier 4
+	Identified False
+	UnidentifiedItemTier < 4
+	Rarity Rare
+	Class == "Body Armours" "Tower Shields" "Crest Shields" "Targes" "Foci" "Quivers" "Bows" "Crossbows" "Quarterstaves" "Two Hand Axes" "Two Hand Maces" "Two Hand Swords" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Flails" "Sceptres"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
+
+Hide # SSS-MAPS-BULKY Magic, unidentified below tier 5
+	Identified False
+	UnidentifiedItemTier < 5
+	Rarity Magic
+	Class == "Body Armours" "Tower Shields" "Crest Shields" "Targes" "Foci" "Quivers" "Bows" "Crossbows" "Quarterstaves" "Two Hand Axes" "Two Hand Maces" "Two Hand Swords" "One Hand Axes" "One Hand Maces" "One Hand Swords" "Flails" "Sceptres"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
 
 #===============================================================================================================
 # [[SSS-MAPS]] Best weapon / armour bases of every class; every other Normal/Magic/Rare weapon or armour is hidden

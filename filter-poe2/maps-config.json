@@ -48,6 +48,12 @@
       {"id":"belts","classes":["Belts"],"mods":["of the Despot","Unshackling","of Exertion"]}
     ]
   },
+  "_bulky": "2026-12-28 (user: 'my bags are still getting too full every map, what can we cull'): the game log showed about 10 items identified per map trip. Classes of 6+ inventory cells (2x3, 2x4) made up 57% of the bag space of the tier 3 rares shown at item level 80, so they need Rare tier 4+ / Magic tier 5+. Loosen: rareMinUnidTier 3, magicMinUnidTier 4. 2x2, 1x3, 1x4 gear and jewellery unchanged.",
+  "bulky": {
+    "classes": ["Body Armours", "Tower Shields", "Crest Shields", "Targes", "Foci", "Quivers", "Bows", "Crossbows", "Quarterstaves", "Two Hand Axes", "Two Hand Maces", "Two Hand Swords", "One Hand Axes", "One Hand Maces", "One Hand Swords", "Flails", "Sceptres"],
+    "rareMinUnidTier": 4,
+    "magicMinUnidTier": 5
+  },
   "_gems": "2026-12-20 (user: 'I want to see less skill and support gems'). poe.ninja that day (Conquerors of Wraeclast, 1 chaos ~ 14 exalted): uncut skill gem 20 = 70c, 19 = 2.1c, 18 and below <= 0.6c; uncut support gems 0.4-0.5c at every level. In maps (area 65+): skill gems below 19 and support gems below 5 hidden, level 5 support gems shown quietly (no sound / icon). Uncut spirit gems, lineage and corrupted gems stay NeverSink's.",
   "gems": {
     "areaLevel": 65,
