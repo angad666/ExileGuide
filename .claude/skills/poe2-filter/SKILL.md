@@ -180,7 +180,8 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
      people wont actually use it"): shares of characters wearing a rare of each type, read by hand in the user's Chrome from
      poe.ninja/poe2/builds (search "Rare " in the Items panel; Columns -> Armour / Evasion for defence types). Worn by 1% or
      less (quarterstaves, traps, spears, bucklers, axes, flails): unidentified hidden. 2-4% (one-hand maces / swords, two-hand
-     maces, talismans) and armour/ES hybrid armour: Rare tier 5 only. Everything else: normal rules + bulky. **Never script
+     maces, talismans), about 5% but bulky (crossbows, shields) and armour/ES hybrid armour: Rare tier 5 only. Helmets, gloves,
+     boots: Rare tier 4+, Magic tier 5 (his expedition screenshots: 6 gear drops = 36 of 60 bag cells). Everything else: normal rules + bulky. **Never script
      poe.ninja's builds data** (its docs/api page forbids it); to refresh, re-read the page in the browser and edit the shares.
      The page has item types only, no base names. Exceptional, exotic, priced white and identified items still show.
    - **Bulky gear stricter** (`bulky`, 2026-12-28, user: "my bags are still getting too full every map"): classes of 6+ inventory cells

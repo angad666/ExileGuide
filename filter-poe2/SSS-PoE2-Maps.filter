@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.3b.2026.362.1 (poe2-profile LnlDQocB) at STRICT
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-28T14:36:24Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-28T14:37:44Z.
 #   Bases from poe2db (2026-12-27), stats from GGG's game data 1.0.1.2.2; usage: none yet.
 # + [[SSS-GOLD]] 2 vendor-gold rules (filter-poe2/gold.json): jewels the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -996,6 +996,41 @@ Hide # SSS-MAPS-USAGE armour/ES hybrids, about 2%: Magic, unidentified
 	Rarity Magic
 	Class == "Body Armours" "Helmets" "Gloves" "Boots"
 	BaseType == "Adherent Cuffs" "Adherent Leggings" "Aged Cuffs" "Ancient Cuffs" "Ancient Leggings" "Ancient Mail" "Apostle Leggings" "Archon Crown" "Bearskin Mantle" "Bound Cuffs" "Bound Leggings" "Braided Cuffs" "Chain Vestments" "Cleric Vestments" "Conjurer Mantle" "Corvus Mantle" "Cryptic Crown" "Cryptic Leggings" "Cultist Crown" "Death Mantle" "Divine Crown" "Druidic Crown" "Faithful Leggings" "Forest Crown" "Gilded Vestments" "Gilt Leggings" "Gleaming Cuffs" "Goldcast Cuffs" "Heavy Crown" "Heirloom Cuffs" "Horned Crown" "Iron Crown" "Ironclad Vestments" "Kalguuran Cuffs" "Lavish Crown" "Mail Vestments" "Mailed Crown" "Martyr Crown" "Ornate Ringmail" "Padded Leggings" "Pelt Leggings" "Pelt Mantle" "Pilgrim Vestments" "Pious Leggings" "Revered Vestments" "Righteous Cuffs" "Rope Cuffs" "Sacrificial Mantle" "Saintly Crown" "Seastorm Mantle" "Secured Leggings" "Shaman Mantle" "Signet Cuffs" "Spiritbone Crown" "Templar Vestments" "Tenebrous Crown" "Tethering Bands" "Tideseer Mantle" "Venerated Mantle" "Warlock Leggings" "Weaver Leggings" "Wolfskin Mantle" "Zealot Crown" "Zenith Vestments"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
+
+Hide # SSS-MAPS-USAGE worn by about 5% and 6-8 cells: Rare, unidentified below tier 5
+	Identified False
+	UnidentifiedItemTier < 5
+	Rarity Rare
+	Class == "Crossbows" "Tower Shields" "Crest Shields" "Targes"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
+
+Hide # SSS-MAPS-USAGE worn by about 5% and 6-8 cells: Magic, unidentified
+	Identified False
+	Rarity Magic
+	Class == "Crossbows" "Tower Shields" "Crest Shields" "Targes"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
+
+Hide # SSS-MAPS-USAGE helmets, gloves, boots (4 cells): Rare, unidentified below tier 4
+	Identified False
+	UnidentifiedItemTier < 4
+	Rarity Rare
+	Class == "Helmets" "Gloves" "Boots"
+	SetFontSize 18
+	SetBorderColor 0 0 0 0
+	SetBackgroundColor 20 20 0 0
+
+Hide # SSS-MAPS-USAGE helmets, gloves, boots (4 cells): Magic, unidentified below tier 5
+	Identified False
+	UnidentifiedItemTier < 5
+	Rarity Magic
+	Class == "Helmets" "Gloves" "Boots"
 	SetFontSize 18
 	SetBorderColor 0 0 0 0
 	SetBackgroundColor 20 20 0 0
