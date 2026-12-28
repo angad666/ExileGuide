@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.3b.2026.362.1 (poe2-profile LnlDQocB) at STRICT
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-28T02:19:20Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-28T02:19:59Z.
 #   Bases from poe2db (2026-12-27), stats from GGG's game data 1.0.1.2.2; usage: none yet.
 # + [[SSS-GOLD]] 2 vendor-gold rules (filter-poe2/gold.json): jewels the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -131,74 +131,74 @@
 #===============================================================================================================
 # !! Waypoint c0.start : "Start - Override ALL rules" : "Gold"
 
-Show # %D7 $type->gold $tier->stack3 !gold_pilehuge
+Hide # %D7 $type->gold $tier->stack3 !gold_pilehuge !sss_hidden_tier
 	StackSize >= 5000
 	BaseType == "Gold"
 	SetFontSize 40
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
 	SetBackgroundColor 20 20 0 255
-	PlayEffect Orange
-	MinimapIcon 1 Yellow Cross
+#	PlayEffect Orange
+#	MinimapIcon 1 Yellow Cross
 
-Show # %D6 $type->gold $tier->stack2 !gold_pilelarge
+Hide # %D6 $type->gold $tier->stack2 !gold_pilelarge !sss_hidden_tier
 	StackSize >= 2000
 	BaseType == "Gold"
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
-	PlayEffect Orange Temp
-	MinimapIcon 1 White Cross
+#	PlayEffect Orange Temp
+#	MinimapIcon 1 White Cross
 
-Show # %D5 $type->gold $tier->stack1 !gold_pilemedium
+Hide # %D5 $type->gold $tier->stack1 !gold_pilemedium !sss_hidden_tier
 	StackSize >= 650
 	BaseType == "Gold"
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
-	PlayEffect Orange Temp
+#	PlayEffect Orange Temp
 
-Show # %D6 $type->gold $tier->stackxl1lvl !gold_pilelarge
+Hide # %D6 $type->gold $tier->stackxl1lvl !gold_pilelarge !sss_hidden_tier
 	StackSize >= 500
 	BaseType == "Gold"
 	AreaLevel <= 24
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
-	PlayEffect Orange Temp
-	MinimapIcon 1 White Cross
+#	PlayEffect Orange Temp
+#	MinimapIcon 1 White Cross
 
-Show # %D6 $type->gold $tier->stackxl2lvl !gold_pilelarge
+Hide # %D6 $type->gold $tier->stackxl2lvl !gold_pilelarge !sss_hidden_tier
 	StackSize >= 1000
 	BaseType == "Gold"
 	AreaLevel <= 64
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
-	PlayEffect Orange Temp
-	MinimapIcon 1 White Cross
+#	PlayEffect Orange Temp
+#	MinimapIcon 1 White Cross
 
-Show # %D5 $type->gold $tier->stack1lvl !gold_pilemedium
+Hide # %D5 $type->gold $tier->stack1lvl !gold_pilemedium !sss_hidden_tier
 	StackSize >= 100
 	BaseType == "Gold"
 	AreaLevel <= 16
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
-	PlayEffect Orange Temp
+#	PlayEffect Orange Temp
 
-Show # %D5 $type->gold $tier->stack2lvl !gold_pilemedium
+Hide # %D5 $type->gold $tier->stack2lvl !gold_pilemedium !sss_hidden_tier
 	StackSize >= 250
 	BaseType == "Gold"
 	AreaLevel <= 34
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
-	PlayEffect Orange Temp
+#	PlayEffect Orange Temp
 
-Show # %D5 $type->gold $tier->stack3lvl !gold_pilemedium
+Hide # %D5 $type->gold $tier->stack3lvl !gold_pilemedium !sss_hidden_tier
 	StackSize >= 400
 	BaseType == "Gold"
 	AreaLevel <= 64
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
-	PlayEffect Orange Temp
+#	PlayEffect Orange Temp
 
-Show # %H3 $type->gold $tier->any !gold_pilesmall
+Hide # %H3 $type->gold $tier->any !gold_pilesmall !sss_hidden_tier
 	BaseType == "Gold"
 	SetTextColor 180 180 180
 	SetBorderColor 0 0 0 255

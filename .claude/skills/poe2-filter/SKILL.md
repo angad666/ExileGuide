@@ -175,6 +175,7 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
      replaced with prefixes). Ordinary gear: extrapolate from his mods on other bases, never by trade searches (user). Genesis Tree
      ring / belt mods: priced with `tools/genesis-research` (one search per mod, slow; `jobs.json`, `analyze.py`); pool = 1 chaos or more.
      Mod names, tiers and item types come from RePoE `repoe-fork.github.io/poe2/mods.json`; names match partly, so check for clashes.
+   - **Gold piles hidden**, every size (2026-12-28, user: "hide gold from the filter"): `$type->gold` in `hideTiers`. Maps filter only.
    - **White bases worth crafting on** (`economyWhites`, same day, user: "plain whites of bases worth putting a perfect
      transmute and aug on are also fine to see"): Normal weapons / armour on NeverSink's priced crafting list
      (`normalcraft->economy`, item level 79-82+) show in his look. Not his broad `normalcraft->any t1ideallevel` list.
