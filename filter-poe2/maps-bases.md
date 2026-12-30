@@ -1,6 +1,6 @@
 # PoE2 maps filter: which weapon / armour bases are shown
 
-`SSS-PoE2-Maps.filter`, built by `tools/poe2-filter/build-maps.js`: NeverSink 1.0.3b.2026.363.21 (fb-economy) at STRICT, except weapon and armour bases.
+`SSS-PoE2-Maps.filter`, built by `tools/poe2-filter/build-maps.js`: NeverSink 1.0.3b.2026.364.13 (poe2-profile LnlDQocB) at STRICT, except weapon and armour bases.
 Every other Normal / Magic / Rare weapon or armour is hidden. Unidentified tier 4+ shows only on the top 2 bases of each table below at that item level. 
 Only Rare, unidentified tier 3+; NeverSink's exceptional (quality / sockets), exotic, identified-top-mod and twice-corrupted items always show.
 Identified items always show (weapons, armour, jewellery, charms, flasks, uniques): they come from the Genesis Tree, not from the ground.
@@ -8,7 +8,7 @@ Identified items with one valuable mod get NeverSink's loud identified-mod look:
 Gear of 6+ inventory cells (Body Armours, Tower Shields, Crest Shields, Targes, Foci, Quivers, Bows, Crossbows, Quarterstaves, Two Hand Axes, Two Hand Maces, Two Hand Swords, One Hand Axes, One Hand Maces, One Hand Swords, Flails, Sceptres): Rare only from unidentified tier 4, Magic from tier 5.
 Normal weapons and armour: only NeverSink's priced crafting bases (`$type->endgame->normalcraft->economy`) at the item level he lists them for.
 Amulets, Rings, Belts: unidentified Rare tier 3+ or Magic tier 4+; Rares of any tier on NeverSink's best bases at item level 82+; Normal only on his economy crafting bases.
-Stats: GGG's game data 1.0.1.2.2. Special look: none.
+Stats: GGG's game data 1.0.1.2.3. Special look: none.
 Also shown: rares on NeverSink's tier 1 rare bases (item level 65+, same unidentified tier), with his own rule and look (his `$type->rr $tier->t1_top` / `t1_other` list).
 
 ## Popular bases (poe.ninja)
