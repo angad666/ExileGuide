@@ -2,6 +2,7 @@
 
 Usage: python sample.py <outdir> <jobs.json> <stats.json>
   jobs.json : {"jobs": [{"tag": str, "cat": "accessory.ring", "any": [[stat number, min value or null], ...]}]}
+              or "all": [[[stat, min], ...], ...] instead of "any": one of the stats of EVERY inner list (mod pairs)
   stats.json: saved copy of https://www.pathofexile.com/api/trade2/data/stats (same User-Agent; a browser one is blocked)
 Uncorrupted, non-unique, Instant Buyout listings only (status "securable", user rule 2026-12-21), cheapest 10.
 Resumable. Output as tools/jewel-research/sample.py; pacing and 429 handling are the same. Never run two at once.
@@ -99,14 +100,21 @@ for g in json.load(open(STATS, encoding="utf8"))["result"]:
             STAT[e["id"]] = clean(e["text"])
 
 
+def groups(job):
+    return job["all"] if "all" in job else [job["any"]]
+
+
 def search(job):
-    """any of the job's stats (explicit or desecrated) at >= its minimum, cheapest first"""
-    f = []
-    for num, lo in job["any"]:
-        for sec in ("explicit", "desecrated"):
-            if f"{sec}.stat_{num}" in STAT:
-                f.append({"id": f"{sec}.stat_{num}", "value": {"min": lo} if lo else {}})
-    q = {"status": {"option": "securable"}, "stats": [{"type": "count", "value": {"min": 1}, "filters": f}],
+    """one stat (explicit or desecrated, at >= its minimum) of every group, cheapest first"""
+    stats = []
+    for group in groups(job):
+        f = []
+        for num, lo in group:
+            for sec in ("explicit", "desecrated"):
+                if f"{sec}.stat_{num}" in STAT:
+                    f.append({"id": f"{sec}.stat_{num}", "value": {"min": lo} if lo else {}})
+        stats.append({"type": "count", "value": {"min": 1}, "filters": f})
+    q = {"status": {"option": "securable"}, "stats": stats,
          "filters": {"trade_filters": {"filters": {"sale_type": {"option": "priced"}}},
                      "type_filters": {"filters": {"category": {"option": job["cat"]}, "rarity": {"option": "nonunique"}}},
                      "misc_filters": {"filters": {"corrupted": {"option": "false"}}}}}
@@ -125,7 +133,7 @@ def parse(r, tag):
 
 
 for j in CFG["jobs"]:
-    for num, _ in j["any"]:
+    for num, _ in (x for g in groups(j) for x in g):
         if f"explicit.stat_{num}" not in STAT and f"desecrated.stat_{num}" not in STAT:
             sys.exit(f"unknown stat: {num}")
 os.makedirs(OUT, exist_ok=True)

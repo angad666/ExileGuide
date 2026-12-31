@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.3b.2026.365.13 (poe2-profile LnlDQocB) at STRICT
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-31T15:28:47Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2026-12-31T16:29:00Z.
 #   Bases from poe2db (2026-12-31), stats from GGG's game data 1.0.1.2.3; usage: none yet.
 # + [[SSS-GOLD]] 2 vendor-gold rules (filter-poe2/gold.json): jewels the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -696,6 +696,151 @@ Show # $type->decorators->rareeg $tier->corruptedraresimplicit !exotics_corrupth
 	AreaLevel >= 65
 	SetBorderColor 250 0 0 255
 	Continue
+
+# [[SSS-MAPS-PAIRS]] identified items with two mods that are worth 2+ divines together. maps-config.json identifiedPairs.
+
+Show # SSS-MAPS-PAIRS rings: minion damage + minion cooldown recovery
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Rings"
+	HasExplicitMod >=1 "Puppeteer's"
+	HasExplicitMod >=1 "of Invigoration"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # SSS-MAPS-PAIRS rings: minion damage + minion ailment magnitude
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Rings"
+	HasExplicitMod >=1 "Puppeteer's"
+	HasExplicitMod >=1 "Contaminating"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # SSS-MAPS-PAIRS rings: minion damage + temporary minion limit
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Rings"
+	HasExplicitMod >=1 "Puppeteer's"
+	HasExplicitMod >=1 "of Multitudes"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # SSS-MAPS-PAIRS rings: minion crit chance + minion crit damage
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Rings"
+	HasExplicitMod >=1 "of Piercing"
+	HasExplicitMod >=1 "of Extinction"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # SSS-MAPS-PAIRS rings: minion speed + minion cooldown recovery
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Rings"
+	HasExplicitMod >=1 "of Control"
+	HasExplicitMod >=1 "of Invigoration"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # SSS-MAPS-PAIRS rings: +1 spell levels (alone)
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Rings"
+	HasExplicitMod >=1 "of Jordan"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # SSS-MAPS-PAIRS rings: spell crit chance + spell crit damage
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Rings"
+	HasExplicitMod >=1 "of Unmaking"
+	HasExplicitMod >=1 "of Destruction"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # SSS-MAPS-PAIRS rings: spell damage + spell crit chance
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Rings"
+	HasExplicitMod >=1 "Runic"
+	HasExplicitMod >=1 "of Unmaking"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # SSS-MAPS-PAIRS rings: spell damage + maximum infusions
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Rings"
+	HasExplicitMod >=1 "Runic"
+	HasExplicitMod >=1 "of Amplification"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
 
 # [[SSS-MAPS-TOPMODS]] identified items with one mod that is worth something by itself. maps-config.json identifiedTopMods.
 

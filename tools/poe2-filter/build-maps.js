@@ -126,6 +126,30 @@ function topModRules(cfg, lines, classes) {
   return out;
 }
 
+// (user, 2026-12-31: "highlight identified items from the tree that have 2 high value mods") pairs of mods whose cheapest
+// listings are worth 2 divines or more together: single Genesis Tree mods almost never are. One rule per pair; a rule needs
+// a mod of each list (several HasExplicitMod lines must all match); one list = a mod worth that much alone. In front of
+// the single-mod rules. "Should appear like divines" (user): the look is copied from NeverSink's rule for Divine Orbs.
+function modPairRules(cfg, lines, classes) {
+  const t = cfg.identifiedPairs;
+  if (!t) return [];
+  const base = lines.findIndex((l) => /^\s*BaseType\b.*"Divine Orb"/.test(l));
+  const look = [];
+  for (let j = base + 1; base >= 0 && j < lines.length && lines[j].trim() !== '' && !/^#?(Show|Hide|Minimal)\b/.test(lines[j]); j++) if (/^\s*(Set|Play|Minimap)/.test(lines[j])) look.push(lines[j]);
+  if (!look.length) throw new Error('identifiedPairs: no look found on NeverSink\'s Divine Orb rule: his layout changed, check build-maps.js');
+  const out = [`# [[${MARK}-PAIRS]] identified items with two mods that are worth ${t.minDivines}+ divines together. maps-config.json identifiedPairs.`, ''];
+  for (const g of t.groups) {
+    const cls = g.classes.filter((c) => classes.includes(c)); // an unknown Class stops the game loading the filter
+    if (!cls.length) continue;
+    for (const p of g.pairs) {
+      if (!p.mods.length || p.mods.some((m) => !m.length)) throw new Error(`identifiedPairs: ${g.id} / ${p.id} has an empty list of mod names`);
+      out.push(`Show # ${MARK}-PAIRS ${g.id}: ${p.id}`, '\tMirrored False', '\tCorrupted False', '\tIdentified True', '\tRarity Magic Rare',
+        `\tClass == ${q(cls)}`, ...p.mods.map((m) => `\tHasExplicitMod >=1 ${q(m)}`), ...look, '');
+    }
+  }
+  return out;
+}
+
 // (user, 2026-12-28: "my bags are still getting too full every map") gear that takes 6+ inventory cells needs a higher
 // unidentified tier than small gear. Hide rules in front of the best-base rules; NeverSink's rules above [[0600]]
 // (exceptional, exotic) and our identified rules come first.
@@ -409,7 +433,7 @@ function main() {
   const wearable = [...gearClasses, ...((cfg.jewellery || {}).classes || [])];
   const identified = identifiedRules(cfg, wearable);
   if (identified.length) identified.unshift(`# [[${MARK}-IDENTIFIED]] identified weapons, armour and jewellery always show (Genesis Tree births). maps-config.json showIdentified.`, '');
-  lines.splice(at600, 0, ...topModRules(cfg, lines, wearable), ...identified, ...itemUsageRules(cfg, gearClasses, eligible, ggg.removed), ...bulkyRules(cfg, gearClasses), ...t1Gate(cfg, gearClasses), ...cb.lines, ...block, ...jewelleryBlock(cfg, lines));
+  lines.splice(at600, 0, ...modPairRules(cfg, lines, wearable), ...topModRules(cfg, lines, wearable), ...identified, ...itemUsageRules(cfg, gearClasses, eligible, ggg.removed), ...bulkyRules(cfg, gearClasses), ...t1Gate(cfg, gearClasses), ...cb.lines, ...block, ...jewelleryBlock(cfg, lines));
 
   const gems = gemBlock(cfg);
   if (gems.length) {
@@ -446,6 +470,7 @@ function renderReport(cfg, ns, results, u, patch) {
     ...(cfg.offBuild ? [`Only ${cfg.offBuild.rarities.join(' / ')}, unidentified tier ${cfg.offBuild.minUnidTier}+${cfg.special.length ? ' (except bases with the special look)' : ''}; NeverSink's exceptional (quality / sockets), exotic, identified-top-mod and twice-corrupted items always show.`] : []),
     ...(cfg.showIdentified ? ['Identified items always show (weapons, armour, jewellery, charms, flasks, uniques): they come from the Genesis Tree, not from the ground.'] : []),
     ...(cfg.identifiedTopMods ? ['Identified items with one valuable mod get NeverSink\'s loud identified-mod look: his list plus `identifiedTopMods` in maps-config.json.'] : []),
+    ...(cfg.identifiedPairs ? [`Identified items with two mods worth ${cfg.identifiedPairs.minDivines}+ divines together look like Divine Orbs: ${cfg.identifiedPairs.groups.flatMap((g) => g.pairs.map((p) => `${g.id}: ${p.id}`)).join('; ')}.`] : []),
     ...(cfg.bulky ? [`Gear of 6+ inventory cells (${cfg.bulky.classes.join(', ')}): Rare only from unidentified tier ${cfg.bulky.rareMinUnidTier}, Magic from tier ${cfg.bulky.magicMinUnidTier}.`] : []),
     ...(cfg.economyWhites ? ['Normal weapons and armour: only NeverSink\'s priced crafting bases (`$type->endgame->normalcraft->economy`) at the item level he lists them for.'] : []),
     ...(cfg.jewellery ? [`${cfg.jewellery.classes.join(', ')}: unidentified Rare tier ${cfg.jewellery.rareMinUnidTier}+ or Magic tier ${cfg.jewellery.magicMinUnidTier}+; Rares of any tier on NeverSink's best bases at item level 82+; Normal only on his economy crafting bases.`] : []),

@@ -48,6 +48,23 @@
       {"id":"belts","classes":["Belts"],"mods":["of the Despot","Unshackling","of Exertion"]}
     ]
   },
+  "_identifiedPairs": "2026-12-31 (user: 'highlight identified items from the tree that have 2 high value mods', used on poe.ninja and 2+ divines on trade; 'go ahead with the 2 mod pairs rule'; 'should appear like divines'). Identified, uncorrupted Magic / Rare rings with one mod of every list look like NeverSink's Divine Orb. Top-tier rolls, cheapest Instant Buyout listings that day (2nd cheapest seller, 1 divine = 328 exalted): minion damage + cooldown 30 div, + ailment 10, + temporary limit 3; minion crit chance + crit damage 5; minion speed + cooldown 3; of Jordan alone 223; spell crit + crit damage 3; spell damage + crit 2; spell damage + infusions 320 (4 listings). Below 2: the other minion damage / speed / crit / life pairs, spell damage + crit damage or exposure (1 div). NOT priced yet: pairs with extra damage with spells, and tier 2 rolls. Asking prices, not sales. Data: tools/genesis-research ('all' jobs).",
+  "identifiedPairs": {
+    "minDivines": 2,
+    "groups": [
+      { "id": "rings", "classes": ["Rings"], "pairs": [
+        { "id": "minion damage + minion cooldown recovery", "mods": [["Puppeteer's"], ["of Invigoration"]] },
+        { "id": "minion damage + minion ailment magnitude", "mods": [["Puppeteer's"], ["Contaminating"]] },
+        { "id": "minion damage + temporary minion limit", "mods": [["Puppeteer's"], ["of Multitudes"]] },
+        { "id": "minion crit chance + minion crit damage", "mods": [["of Piercing"], ["of Extinction"]] },
+        { "id": "minion speed + minion cooldown recovery", "mods": [["of Control"], ["of Invigoration"]] },
+        { "id": "+1 spell levels (alone)", "mods": [["of Jordan"]] },
+        { "id": "spell crit chance + spell crit damage", "mods": [["of Unmaking"], ["of Destruction"]] },
+        { "id": "spell damage + spell crit chance", "mods": [["Runic"], ["of Unmaking"]] },
+        { "id": "spell damage + maximum infusions", "mods": [["Runic"], ["of Amplification"]] }
+      ] }
+    ]
+  },
   "_itemUsage": "2026-12-28 (user: 'I dont want to waste too much time analysing a base when people wont actually use it. raw inventory size also has some weight ... but the above factor has far more weight'). Read by hand from poe.ninja's PoE2 builds page in the user's browser (its rules forbid scripts on builds data, so this is NOT refreshed by daily.js; re-read it now and then). shares = % of characters wearing a RARE of that type. poe.ninja shows item types only, not bases. Defence types from its Armour / Evasion / ES columns: ES 2000+ with evasion 5000+ 17%, ES alone 16%, evasion alone 10%, armour alone 32% (46% of them with Iron Reflexes, so often evasion gear), armour + evasion 7%, ES 2000+ with armour 2000+ 2%. Policy: 7%+ keeps the normal rules (bulky ones: see bulky); 2-5% Rare tier 5 only; helmets / gloves / boots Rare tier 4+, Magic tier 5 (user's expedition screenshots that evening: 6 gear drops = 36 of 60 bag cells); 1% or less hidden unidentified. Exceptional / exotic bases, white crafting bases, top mods and identified items still show.",
   "itemUsage": {
     "source": "poe.ninja, Conquerors of Wraeclast, 2026-12-28, 248371 characters level 85+",
