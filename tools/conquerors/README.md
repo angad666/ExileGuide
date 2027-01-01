@@ -44,6 +44,9 @@ Front stacks below 500,000 total Life (`MINLIFE`) are penalised: at the Dig Site
 | Lazarin Castle (siege, 2026-12-28, slot unconfirmed) | 37,846 | 400 | 181 |
 | Desert Forum (2027-01-01, main army 73,224, two empty front slots) | 58,039 | 189 | 111 |
 | Desert Forum 2 (2027-01-01, main army 75,685) | 60,824 | 308 | 426 (244 of 286 Shieldbearers) |
+| Coastal Warcamp (2027-01-01, main army 89,787) | 59,730 | 345 | 640 (362 Demolishers, 278 of 500 Hornbearers) |
+
+Hornbearers and Wardrum Kin are short-range: at Coastal Warcamp 278 of 500 Hornbearers died in row II behind an empty front slot, while ranged stacks behind empty slots lost nothing in three fights. Put them behind a filled front slot.
 
 ## Siege battles
 Siege weapon uses a slot, usually back 2 or 3: `node siege.mjs battles/x.json "<8-unit start>" 5 15` (and 6).

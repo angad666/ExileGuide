@@ -1,5 +1,5 @@
 {
- "note": "Coastal Warcamp, Desert. Stacks under 80 left out of the search",
+ "note": "Coastal Warcamp, Desert. Stacks under 80 left out of the search. Fought 15:05-15:08 with suggested, the main army (user: counts within a few)",
  "requiredPower": 39820,
  "enemyRowII": [
   [
@@ -235,5 +235,10 @@
    ]
   ],
   "estimatedLosses": 421
+ },
+ "actualLosses": {
+  "Blackbark Demolisher": 362,
+  "Ancestral Hornbearer": 278,
+  "others": 0
  }
 }
