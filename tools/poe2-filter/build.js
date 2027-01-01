@@ -180,6 +180,27 @@ function hideTiers(text, list) {
   return out.join(eol);
 }
 
+// cfg.muteTiers: regexes on a rule's first line. Live Show rules that match keep their look, beam and icon but make no
+// sound: the alert is commented out and the game's own drop sound is off (user 2027-01-01: lowest currency tiers).
+function muteTiers(text, list) {
+  if (!list || !list.length) return text;
+  const eol = text.includes('\r\n') ? '\r\n' : '\n';
+  const res = list.map((s) => ({ s, re: new RegExp(s), n: 0 }));
+  let on = false;
+  const out = [];
+  for (const l of text.split(eol)) {
+    if (/^#?(Show|Hide|Minimal)\b/.test(l)) {
+      const r = /^Show\b/.test(l) && res.find((x) => x.re.test(l));
+      on = !!r;
+      if (r) { r.n++; out.push(l + ' !sss_muted', '\tDisableDropSound True'); continue; }
+    }
+    out.push(on && /^\s*(PlayAlertSound|PlayAlertSoundPositional|CustomAlertSound|DisableDropSound)\b/.test(l) ? '#' + l : l);
+  }
+  const none = res.filter((x) => !x.n).map((x) => x.s);
+  if (none.length) console.log(`WARNING: muteTiers: no live NeverSink rule matches ${none.join(', ')}`);
+  return out.join(eol);
+}
+
 // Shared by build.js and build-maps.js: config checks, bases, and NeverSink's filter at cfg.strictness with GGG's
 // patch fixes and the untiered-unique rule. Returns lines (no header yet) and what the caller needs to add its block.
 function prepare(cfg) {
@@ -198,7 +219,7 @@ function prepare(cfg) {
   // GGG's patch data first: NeverSink's filter may still name removed items or split classes
   // cfg.stricterRules: [{ match: <regex on the rule's first line>, levels: n }] puts those NeverSink rules n levels stricter
   const steps = (cfg.stricterRules || []).map((s) => [new RegExp(s.match), s.levels]);
-  const strict = hideTiers(applyStrictness(soft, cfg.strictness, steps), cfg.hideTiers);
+  const strict = muteTiers(hideTiers(applyStrictness(soft, cfg.strictness, steps), cfg.hideTiers), cfg.muteTiers);
   // then the game's own item list: names neither GGG's post nor NeverSink has caught up with yet
   const unknown = game.names ? [...unknownNames(strict, game.names)].filter((n) => !ggg.renamed[n] && !ggg.removed.has(n)) : [];
   if (unknown.length) console.log(`Not in the game data ${game.patch}, taken out of NeverSink's part: ${unknown.join(', ')}`);

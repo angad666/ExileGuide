@@ -151,6 +151,11 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
      rare", via the entry's `keep` list). Wombgifts left alone. A pattern that matches no live rule
      fails the build. If the strictness changes, re-pick the lowest shown tiers.
 
+   - **Lowest currency tiers are silent** (2027-01-01, user: "remove sounds from the lowest tier currencies"): `muteTiers` in
+     maps-config.json (build.js `muteTiers()`): currency and essence `d`, catalysts / omens / liquid emotions `c` show with
+     their normal look but no alert or drop sound. Splinters keep theirs. The same day the user had these tiers hidden
+     and then undid it: keep them visible.
+
 7. **Djinn Barya and Inscribed Ultimatum hidden** (2026-12-24, user: "hide ultimatums and djinn barya from the filter"; maps
    filter only) at every item level, incl. NeverSink's Magic/Rare/Unique Ultimatum reward rule: `hideTiers` entries
    `trialkeysanctum` / `trialkeyultimatum`. The four "Test of ... Barya" are separate items (`trialspecial`) and still show.
