@@ -96,18 +96,18 @@
   "stricterRules": [
     { "match": "\\$type->endgame->charms\\b", "levels": 2 }
   ],
-  "_hideTiers": "2026-12-20 (user: 'stricten the filter for uniques and currencies as well by 1 tier ... by tier I mean NeverSink tier'): the lowest NeverSink tier still shown at STRICT in each unique / currency group is hidden (build.js hideTiers). Uniques: hideable (his tier c; t3 and t3boss stay). Currency: e (Lesser Jeweller's Orb, Orb of Transmutation) and supplymagic (Orb of Augmentation), his bottom layer (both %H3). Essence e, catalysts d, omens d, liquid emotions d, splinters t5 (single Breach splinters; single Simulacrum Splinters are kept in his t5 look, user 2026-12-20: 'they're rare'). Wombgifts (class Wombgifts, Genesis Tree) left alone. If the strictness changes, re-check which tier is the lowest shown. 2026-12-24 (user: 'hide ultimatums and djinn barya from the filter'): all Djinn Barya (trialkeysanctum*) and Inscribed Ultimatum (trialkeyultimatum*) rules hidden, in this filter only. 2026-12-27: his plain Normal / Magic jewellery rules (endgame->jewellery jt*), see jewellery. 2027-01-01 (user: 'raise the tier of the currency i see by 1 tier'): one more tier in every currency group: currency d (incl. Exalted Orb), essence d, catalysts / omens / liquid emotions c, splinters t4 (Breach splinter stacks of 2-3; Simulacrum Splinters still kept). Uniques unchanged.",
+  "_hideTiers": "2026-12-20 (user: 'stricten the filter for uniques and currencies as well by 1 tier ... by tier I mean NeverSink tier'): the lowest NeverSink tier still shown at STRICT in each unique / currency group is hidden (build.js hideTiers). Uniques: hideable (his tier c; t3 and t3boss stay). Currency: e (Lesser Jeweller's Orb, Orb of Transmutation) and supplymagic (Orb of Augmentation), his bottom layer (both %H3). Essence e, catalysts d, omens d, liquid emotions d, splinters t5 (single Breach splinters; single Simulacrum Splinters are kept in his t5 look, user 2026-12-20: 'they're rare'). Wombgifts (class Wombgifts, Genesis Tree) left alone. If the strictness changes, re-check which tier is the lowest shown. 2026-12-24 (user: 'hide ultimatums and djinn barya from the filter'): all Djinn Barya (trialkeysanctum*) and Inscribed Ultimatum (trialkeyultimatum*) rules hidden, in this filter only. 2026-12-27: his plain Normal / Magic jewellery rules (endgame->jewellery jt*), see jewellery.",
   "_hideGold": "2026-12-28 (user: 'hide gold from the filter'): the first hideTiers entry hides every gold pile, all sizes. Vendor-gold jewels (gold.json) are items, not gold, and stay.",
   "hideTiers": [
     "\\$type->gold \\$tier->",
     "\\$type->endgame->jewellery \\$tier->jt",
     "\\$type->uniques \\$tier->hideable\\b",
-    "\\$type->currency \\$tier->(d|e|supplymagic)\\b",
-    "\\$type->currency->essence \\$tier->(d|e)\\b",
-    "\\$type->currency->catalysts \\$tier->(c|d)\\b",
-    "\\$type->currency->omen \\$tier->(c|d)\\b",
-    "\\$type->currency->emotions \\$tier->(c|d)\\b",
-    { "match": "\\$type->currency->splinter \\$tier->t[45]\\b", "keep": ["Simulacrum Splinter"] },
+    "\\$type->currency \\$tier->(e|supplymagic)\\b",
+    "\\$type->currency->essence \\$tier->e\\b",
+    "\\$type->currency->catalysts \\$tier->d\\b",
+    "\\$type->currency->omen \\$tier->d\\b",
+    "\\$type->currency->emotions \\$tier->d\\b",
+    { "match": "\\$type->currency->splinter \\$tier->t5\\b", "keep": ["Simulacrum Splinter"] },
     "\\$type->miscmapitemsextra \\$tier->trialkeysanctum",
     "\\$type->miscmapitemsextra \\$tier->trialkeyultimatum"
   ],

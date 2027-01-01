@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.3b.2026.365.21 (fb-economy) at STRICT
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2027-01-01T01:00:30Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2027-01-01T00:46:08Z.
 #   Bases from poe2db (2027-01-01), stats from GGG's game data 1.0.1.2.3; usage: none yet.
 # + [[SSS-GOLD]] 2 vendor-gold rules (filter-poe2/gold.json): jewels the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -31248,16 +31248,16 @@ Show # %H6 $type->currency $tier->c !currency_c
 	PlayEffect White
 	MinimapIcon 1 Yellow Circle
 
-Hide # %H5 $type->currency $tier->d !currency_d !sss_hidden_tier
+Show # %H5 $type->currency $tier->d !currency_d
 	Class == "Incubators" "Stackable Currency"
 	BaseType == "Artificer's Orb" "Blacksmith's Whetstone" "Exalted Orb" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 18)" "Vaal Siphoner"
 	SetFontSize 40
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 240 180 100 255
-#	PlayAlertSound 2 300
-#	PlayEffect White
-#	MinimapIcon 2 White Circle
+	PlayAlertSound 2 300
+	PlayEffect White
+	MinimapIcon 2 White Circle
 
 Hide # %H3 $type->currency $tier->e !currency_e !sss_hidden_tier
 	Class == "Incubators" "Stackable Currency"
@@ -31328,16 +31328,16 @@ Show # %H7 $type->currency->emotions $tier->b !currency_b
 	PlayEffect Yellow
 	MinimapIcon 1 Yellow Circle
 
-Hide # %H6 $type->currency->emotions $tier->c !currency_c !sss_hidden_tier
+Show # %H6 $type->currency->emotions $tier->c !currency_c
 	Class == "Stackable Currency"
 	BaseType == "Ancient Diluted Liquid Ire" "Ancient Liquid Disgust" "Ancient Liquid Envy" "Ancient Liquid Paranoia" "Diluted Liquid Greed" "Liquid Envy"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 139 87 255
-#	PlayAlertSound 2 300
-#	PlayEffect White
-#	MinimapIcon 1 Yellow Circle
+	PlayAlertSound 2 300
+	PlayEffect White
+	MinimapIcon 1 Yellow Circle
 
 Hide # %H5 $type->currency->emotions $tier->d !currency_d !sss_hidden_tier
 	Class == "Stackable Currency"
@@ -31413,16 +31413,16 @@ Show # %H7 $type->currency->catalysts $tier->b !currency_b
 	PlayEffect Yellow
 	MinimapIcon 1 Yellow Circle
 
-Hide # %H6 $type->currency->catalysts $tier->c !currency_c !sss_hidden_tier
+Show # %H6 $type->currency->catalysts $tier->c !currency_c
 	Class == "Stackable Currency"
 	BaseType == "Carapace Catalyst"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 139 87 255
-#	PlayAlertSound 2 300
-#	PlayEffect White
-#	MinimapIcon 1 Yellow Circle
+	PlayAlertSound 2 300
+	PlayEffect White
+	MinimapIcon 1 Yellow Circle
 
 #Show # %HS4 $type->currency->catalysts $tier->d !currency_d
 #	Class == "Stackable Currency"
@@ -31508,16 +31508,16 @@ Show # %H6 $type->currency->essence $tier->c !currency_c
 	PlayEffect White
 	MinimapIcon 1 Yellow Circle
 
-Hide # %H5 $type->currency->essence $tier->d !currency_d !sss_hidden_tier
+Show # %H5 $type->currency->essence $tier->d !currency_d
 	Class == "Stackable Currency"
 	BaseType == "Essence of Alacrity" "Essence of Battle" "Essence of Command" "Essence of Electricity" "Essence of Flames" "Essence of Grounding" "Essence of Haste" "Essence of Ice" "Essence of Insulation" "Essence of Ruin" "Essence of Sorcery" "Essence of the Body" "Essence of the Infinite" "Essence of the Mind" "Greater Essence of Alacrity" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Insulation" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Body" "Lesser Essence of Abrasion" "Lesser Essence of Alacrity" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Opulence" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Essence of the Mind" "Perfect Essence of Insulation" "Perfect Essence of Ruin" "Perfect Essence of Thawing" "Perfect Essence of the Body"
 	SetFontSize 40
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 240 180 100 255
-#	PlayAlertSound 2 300
-#	PlayEffect White
-#	MinimapIcon 2 White Circle
+	PlayAlertSound 2 300
+	PlayEffect White
+	MinimapIcon 2 White Circle
 
 Hide # %H4 $type->currency->essence $tier->e !currency_e !sss_hidden_tier
 	Class == "Stackable Currency"
@@ -31583,16 +31583,16 @@ Show # %H7 $type->currency->omen $tier->b !currency_b
 	PlayEffect Yellow
 	MinimapIcon 1 Yellow Circle
 
-Hide # %H6 $type->currency->omen $tier->c !currency_c !sss_hidden_tier
+Show # %H6 $type->currency->omen $tier->c !currency_c
 	Class == "Omen"
 	BaseType == "Omen of Greater Exaltation" "Omen of the Sovereign"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 139 87 255
-#	PlayAlertSound 2 300
-#	PlayEffect White
-#	MinimapIcon 1 Yellow Circle
+	PlayAlertSound 2 300
+	PlayEffect White
+	MinimapIcon 1 Yellow Circle
 
 Hide # %H5 $type->currency->omen $tier->d !currency_d !sss_hidden_tier
 	Class == "Omen"
@@ -31923,19 +31923,7 @@ Show # %H6 $type->currency->splinter $tier->t3 !fragments_splinter3
 	PlayEffect Purple
 	MinimapIcon 1 Orange Kite
 
-Show # %H6 $type->currency->splinter $tier->t4 !fragments_splinter4 !sss_kept
-	StackSize >= 2
-	Class == "Stackable Currency"
-	BaseType == "Simulacrum Splinter"
-	SetFontSize 40
-	SetTextColor 200 75 200 255
-	SetBorderColor 200 75 200 255
-	SetBackgroundColor 50 0 75
-	PlayAlertSound 2 100
-	PlayEffect Purple Temp
-	MinimapIcon 1 Yellow Kite
-
-Hide # %H6 $type->currency->splinter $tier->t4 !fragments_splinter4 !sss_hidden_tier
+Show # %H6 $type->currency->splinter $tier->t4 !fragments_splinter4
 	StackSize >= 2
 	Class == "Stackable Currency"
 	BaseType == "Breach Splinter" "Simulacrum Splinter"
@@ -31943,9 +31931,9 @@ Hide # %H6 $type->currency->splinter $tier->t4 !fragments_splinter4 !sss_hidden_
 	SetTextColor 200 75 200 255
 	SetBorderColor 200 75 200 255
 	SetBackgroundColor 50 0 75
-#	PlayAlertSound 2 100
-#	PlayEffect Purple Temp
-#	MinimapIcon 1 Yellow Kite
+	PlayAlertSound 2 100
+	PlayEffect Purple Temp
+	MinimapIcon 1 Yellow Kite
 
 Show # %H6 $type->currency->splinter $tier->t5 !fragments_splinter5 !sss_kept
 	Class == "Stackable Currency"
