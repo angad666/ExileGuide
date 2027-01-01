@@ -1,5 +1,5 @@
 {
- "note": "Desert Forum (second), Desert",
+ "note": "Desert Forum (second), Desert. Fought 14:57-15:00 with suggested, the main army (user confirmed)",
  "requiredPower": 40549,
  "enemyRowII": [
   [
@@ -248,5 +248,11 @@
    ]
   ],
   "estimatedLosses": 396
+ },
+ "actualLosses": {
+  "Gemling Shieldbearer": 244,
+  "Jade Warrior": 163,
+  "Blackbark Demolisher": 19,
+  "others": 0
  }
 }

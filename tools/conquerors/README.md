@@ -42,7 +42,8 @@ Front stacks below 500,000 total Life (`MINLIFE`) are penalised: at the Dig Site
 | Necromancer's Gathering | 41,831 | 415 | 553 |
 | Rathmire Castle (siege, 2026-12-28, slot unconfirmed) | 41,192 | 300 | 34 |
 | Lazarin Castle (siege, 2026-12-28, slot unconfirmed) | 37,846 | 400 | 181 |
-| Desert Forum (2027-01-01, low-Power army 49,792, two empty front slots) | 58,039 | 262 | 111 |
+| Desert Forum (2027-01-01, main army 73,224, two empty front slots) | 58,039 | 189 | 111 |
+| Desert Forum 2 (2027-01-01, main army 75,685) | 60,824 | 308 | 426 (244 of 286 Shieldbearers) |
 
 ## Siege battles
 Siege weapon uses a slot, usually back 2 or 3: `node siege.mjs battles/x.json "<8-unit start>" 5 15` (and 6).

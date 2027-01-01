@@ -1,0 +1,239 @@
+{
+ "note": "Coastal Warcamp, Desert. Stacks under 80 left out of the search",
+ "requiredPower": 39820,
+ "enemyRowII": [
+  [
+   "Primal Spirit",
+   601
+  ],
+  [
+   "Jade Spearwoman",
+   549
+  ],
+  [
+   "Karui Warrior",
+   1609
+  ],
+  [
+   "Seraph of Blind Devotion",
+   160
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Tasalio Trawler",
+   1040
+  ],
+  [
+   "Karui Warrior",
+   857
+  ],
+  [
+   "Karui Warrior",
+   1002
+  ],
+  [
+   "Ancestral Hornbearer",
+   1571
+  ]
+ ],
+ "enemyPower": 59730,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   1319
+  ],
+  [
+   "Azak Spearfighter",
+   827,
+   "Veteran"
+  ],
+  [
+   "Azak Throatcutter",
+   2000
+  ],
+  [
+   "Quadrilla",
+   840
+  ],
+  [
+   "Lost Men Brute",
+   5463
+  ],
+  [
+   "Lost Men Brute",
+   911,
+   "Veteran"
+  ],
+  [
+   "Wardrum Kin",
+   980
+  ],
+  [
+   "Shaman Kin",
+   5111
+  ],
+  [
+   "Feral Kin",
+   2250
+  ],
+  [
+   "Gargoyle Demon",
+   2597
+  ],
+  [
+   "Gargoyle Demon",
+   810,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   1348
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   2573
+  ],
+  [
+   "Cultist Archer",
+   1728
+  ],
+  [
+   "Ezomyte Cleaver",
+   852
+  ],
+  [
+   "Iron Thaumaturgist",
+   1404
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Cultist Witch",
+   936
+  ],
+  [
+   "Faridun Spearwoman",
+   4374
+  ],
+  [
+   "Faridun Javelineer",
+   2671
+  ],
+  [
+   "Faridun Tormentor",
+   845
+  ],
+  [
+   "Tasalio Trawler",
+   690
+  ],
+  [
+   "Honoured Warmaster",
+   3495
+  ],
+  [
+   "Spearfisher",
+   2586
+  ],
+  [
+   "Jade Spearwoman",
+   2390
+  ],
+  [
+   "Jade Warrior",
+   2377
+  ],
+  [
+   "Ancestral Hornbearer",
+   1956
+  ],
+  [
+   "Blackbark Demolisher",
+   1412
+  ],
+  [
+   "Ancestral Channeler",
+   303
+  ],
+  [
+   "Ancestral Guide",
+   2438
+  ],
+  [
+   "Ngamahu Devastator",
+   723
+  ]
+ ],
+ "suggested": {
+  "power": 89787,
+  "rowI": [
+   null,
+   [
+    "Blackbark Demolisher",
+    800
+   ],
+   null,
+   [
+    "Honoured Warmaster",
+    600
+   ]
+  ],
+  "rowII": [
+   [
+    "Shaman Kin",
+    5111
+   ],
+   [
+    "Ezomyte Sharpshooter",
+    1500
+   ],
+   [
+    "Ancestral Hornbearer",
+    500
+   ],
+   [
+    "Ancestral Guide",
+    2438
+   ]
+  ],
+  "estimatedLosses": 345
+ },
+ "suggestedLowPower": {
+  "power": 59432,
+  "rowI": [
+   null,
+   [
+    "Blackbark Demolisher",
+    300
+   ],
+   [
+    "Jade Warrior",
+    300
+   ],
+   null
+  ],
+  "rowII": [
+   [
+    "Ezomyte Sharpshooter",
+    2500
+   ],
+   [
+    "Ancestral Guide",
+    2438
+   ],
+   null,
+   [
+    "Skeleton Spriggan",
+    1200
+   ]
+  ],
+  "estimatedLosses": 421
+ }
+}
