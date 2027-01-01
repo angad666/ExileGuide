@@ -3,14 +3,14 @@
 Paste into the stash or vendor search box (include the quotes). Each regex highlights a waystone if **any** one of its stats reaches the threshold.
 Last researched **2027-01-01**, on **Instant Buyout** asking prices. The December runs used in-person listings and are superseded.
 
-## Top ~20%
+## Travel maps (the old "top ~20%", kept on purpose)
 
 ```
-"ce: \+(1[2-9]\d|[2-9]\d\d)%|m rarity: \+([89]\d|\d\d\d)%|ss: \+([4-9]\d|\d\d\d)%"
+"ce: \+[1-9]\d\d%|m rarity: \+([6-9]\d|\d\d\d)%|ss: \+(5[5-9]|[6-9]\d|\d\d\d)%"
 ```
 
-Matches any of: Waystone Drop Chance ≥ 120% · Item Rarity ≥ 80% · Monster Effectiveness ≥ 40%. Each is listed from about 1 chaos.
-Matched 10 of the 50 newest T15s.
+Matches any of: Waystone Drop Chance ≥ 100% · Item Rarity ≥ 60% · Monster Effectiveness ≥ 55%. Matched 30 of the 50 newest T15s, so it is no longer a top fifth.
+The re-priced top fifth (Drop Chance ≥ 120 · Item Rarity ≥ 80 · Effectiveness ≥ 40) highlighted too few waystones for travel maps.
 
 ## Top ~10%
 
@@ -30,7 +30,7 @@ Matched 4 of the 50 newest T15s.
 Matches any of: Waystone Drop Chance ≥ 140% · Item Rarity ≥ 75% · Monster Effectiveness ≥ 50%. Matched 1 of the 50 newest T15s.
 Loosened on 2027-01-01 from 150 / 80 / 55, whose measured floors are 18 / 11 / 15 chaos. The ~5 chaos figure is read off between the measured floors, not searched.
 
-How the three are used: sell what this one highlights, then farm what is left in the top ~10%, then use the rest of the top ~20% as travel maps.
+How the three are used: sell what this one highlights, then farm what is left in the top ~10%, then use what is left in the travel regex.
 
 The short anchors are `ce:` for Drop Chance, `m rarity` for Item Rarity, `r rarity` for Monster Rarity, `ss:` for Effectiveness and `ze:` for Pack Size. They only match the waystone property lines (`Name: +N%`), never the modifier lines. Checked 2027-01-01: each regex matches exactly its thresholds for every value 0–999 and hits 0 of the 216 modifier lines sampled. If GGG renames a property, fix its anchor here.
 
@@ -56,7 +56,7 @@ Median of the 10 cheapest listings that meet each threshold.
 - Monster Rarity and Pack Size don't lift the floor above 1 chaos at the thresholds tested, so they are in none of the regexes.
 - These are asking prices, not sales. Waystones with several good stats are asked well above these single-stat floors.
 - The site caps totals at 100,000, and a capped result is not reliably the cheapest: a search with no stat filter showed 1 chaos while Drop Chance ≥ 100% showed 1–2 ex. Treat floors on the 100,000+ rows as "at most".
-- The sample of newest listings is small (50, and 39 of them from 3 sellers), so "20%" and "10%" are approximate. The thresholds rest mainly on the floors. Against the price model's own top fifth and top tenth the first two regexes score F1 1.00 and 0.67.
+- The sample of newest listings is small (50, and 39 of them from 3 sellers), so "20%" and "10%" are approximate. The thresholds rest mainly on the floors. Against the price model's own top fifth and top tenth the 120 / 80 / 40 and 135 / 80 / 40 thresholds score F1 1.00 and 0.67.
 
 ## Re-running the research later in the league
 
