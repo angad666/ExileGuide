@@ -245,5 +245,16 @@
   ],
   "estimatedLosses": "290 (back 2), 360 (back 3)",
   "bestFitRules": "255, 214"
- }
+ },
+ "actualLosses": [
+  [
+   "Ngamahu Devastator",
+   47
+  ],
+  [
+   "Blackbark Demolisher",
+   11
+  ]
+ ],
+ "actualNote": "Assumed main army and siege slot (neither confirmed). Counted after both this castle (16:16-16:23) and Conquerors_Castle_Vampire_Arena (16:25-16:27), so these are the losses of the two together"
 }
