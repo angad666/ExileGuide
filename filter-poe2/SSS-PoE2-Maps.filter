@@ -1,6 +1,6 @@
 #===============================================================================================================
 # SSS-PoE2-Maps: NeverSink's PoE2 filter 1.0.3b.2027.1.5 (fb-economy) at STRICT
-# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2027-01-01T07:15:08Z.
+# + [[SSS-MAPS]] best weapon / armour bases of every class (unidentified tier 4+: top 2), the rest hidden. Built 2027-01-01T07:54:16Z.
 #   Bases from poe2db (2027-01-01), stats from GGG's game data 1.0.1.2.3; usage: none yet.
 # + [[SSS-GOLD]] 2 vendor-gold rules (filter-poe2/gold.json): jewels the filter would hide, in their own amber look.
 # Made by ExileGuide tools/poe2-filter (skill: .claude/skills/poe2-filter). Do not edit by hand: rebuilt daily.
@@ -705,7 +705,7 @@ Show # SSS-MAPS-PAIRS rings: minion damage + minion cooldown recovery
 	Identified True
 	Rarity Magic Rare
 	Class == "Rings"
-	HasExplicitMod >=1 "Puppeteer's"
+	HasExplicitMod >=1 "Puppeteer's" "Manipulator's"
 	HasExplicitMod >=1 "of Invigoration"
 	SetFontSize 45
 	SetTextColor 255 0 0 255
@@ -721,7 +721,7 @@ Show # SSS-MAPS-PAIRS rings: minion damage + minion ailment magnitude
 	Identified True
 	Rarity Magic Rare
 	Class == "Rings"
-	HasExplicitMod >=1 "Puppeteer's"
+	HasExplicitMod >=1 "Puppeteer's" "Manipulator's"
 	HasExplicitMod >=1 "Contaminating"
 	SetFontSize 45
 	SetTextColor 255 0 0 255
@@ -753,8 +753,8 @@ Show # SSS-MAPS-PAIRS rings: minion crit chance + minion crit damage
 	Identified True
 	Rarity Magic Rare
 	Class == "Rings"
-	HasExplicitMod >=1 "of Piercing"
-	HasExplicitMod >=1 "of Extinction"
+	HasExplicitMod >=1 "of Piercing" "of Lacinating"
+	HasExplicitMod >=1 "of Extinction" "of Eradication"
 	SetFontSize 45
 	SetTextColor 255 0 0 255
 	SetBorderColor 255 0 0 255
@@ -769,7 +769,7 @@ Show # SSS-MAPS-PAIRS rings: minion speed + minion cooldown recovery
 	Identified True
 	Rarity Magic Rare
 	Class == "Rings"
-	HasExplicitMod >=1 "of Control"
+	HasExplicitMod >=1 "of Control" "of Management"
 	HasExplicitMod >=1 "of Invigoration"
 	SetFontSize 45
 	SetTextColor 255 0 0 255
@@ -834,6 +834,54 @@ Show # SSS-MAPS-PAIRS rings: spell damage + maximum infusions
 	Class == "Rings"
 	HasExplicitMod >=1 "Runic"
 	HasExplicitMod >=1 "of Amplification"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # SSS-MAPS-PAIRS rings: extra damage with spells + spell damage
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Rings"
+	HasExplicitMod >=1 "Storm Chaser's" "Fire Breather's" "Tempest Rider's" "Soul Stealer's"
+	HasExplicitMod >=1 "Runic"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # SSS-MAPS-PAIRS rings: extra lightning / fire / chaos with spells + spell crit chance
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Rings"
+	HasExplicitMod >=1 "Storm Chaser's" "Fire Breather's" "Soul Stealer's"
+	HasExplicitMod >=1 "of Unmaking"
+	SetFontSize 45
+	SetTextColor 255 0 0 255
+	SetBorderColor 255 0 0 255
+	SetBackgroundColor 255 255 255 255
+	PlayAlertSound 6 300
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+
+Show # SSS-MAPS-PAIRS rings: extra fire with spells + spell crit damage
+	Mirrored False
+	Corrupted False
+	Identified True
+	Rarity Magic Rare
+	Class == "Rings"
+	HasExplicitMod >=1 "Fire Breather's"
+	HasExplicitMod >=1 "of Destruction"
 	SetFontSize 45
 	SetTextColor 255 0 0 255
 	SetBorderColor 255 0 0 255

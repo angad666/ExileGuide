@@ -183,8 +183,9 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
    - **Valuable mod pairs on Genesis Tree rings** (`identifiedPairs`, `[[SSS-MAPS-PAIRS]]` in front of the single-mod rules, 2026-12-31,
      user: "highlight identified items from the tree that have 2 high value mods"; "should appear like divines"): identified rings with
      both mods of a pair whose cheapest listings start at 2+ divines (or +1 spell levels alone) copy the look of NeverSink's Divine Orb
-     rule. Priced with `tools/genesis-research` "all" jobs. Not priced yet: extra damage with spells pairs (one element per job, the
-     4-stat group is refused as too complex) and tier 2 rolls. poe.ninja ring mod usage: builds page `?items=Rare+Ring`, "Ring Mods".
+     rule. Priced with `tools/genesis-research` "all" jobs. Mark: the 2nd cheapest
+     seller asks 2+ divines. Extra damage with spells pairs and tier 2 rolls added 2027-01-01 (`jobs-pairs.json`; one element per job,
+     a 4-stat group is refused as too complex; a third number in a stat is the maximum, to price one tier). poe.ninja ring mod usage: builds page `?items=Rare+Ring`, "Ring Mods".
    - **Gold piles hidden**, every size (2026-12-28, user: "hide gold from the filter"): `$type->gold` in `hideTiers`. Maps filter only.
    - **Usage first, bag size second** (`itemUsage`, 2026-12-28, user: "I dont want to waste too much time analysing a base when
      people wont actually use it"): shares of characters wearing a rare of each type, read by hand in the user's Chrome from

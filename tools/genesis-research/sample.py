@@ -3,6 +3,7 @@
 Usage: python sample.py <outdir> <jobs.json> <stats.json>
   jobs.json : {"jobs": [{"tag": str, "cat": "accessory.ring", "any": [[stat number, min value or null], ...]}]}
               or "all": [[[stat, min], ...], ...] instead of "any": one of the stats of EVERY inner list (mod pairs)
+              a third number is the maximum value, to price one tier without the better ones: [stat, min, max]
   stats.json: saved copy of https://www.pathofexile.com/api/trade2/data/stats (same User-Agent; a browser one is blocked)
 Uncorrupted, non-unique, Instant Buyout listings only (status "securable", user rule 2026-12-21), cheapest 10.
 Resumable. Output as tools/jewel-research/sample.py; pacing and 429 handling are the same. Never run two at once.
@@ -109,10 +110,11 @@ def search(job):
     stats = []
     for group in groups(job):
         f = []
-        for num, lo in group:
+        for num, lo, *hi in group:
+            val = {k: v for k, v in (("min", lo), ("max", hi[0] if hi else None)) if v}
             for sec in ("explicit", "desecrated"):
                 if f"{sec}.stat_{num}" in STAT:
-                    f.append({"id": f"{sec}.stat_{num}", "value": {"min": lo} if lo else {}})
+                    f.append({"id": f"{sec}.stat_{num}", "value": val})
         stats.append({"type": "count", "value": {"min": 1}, "filters": f})
     q = {"status": {"option": "securable"}, "stats": stats,
          "filters": {"trade_filters": {"filters": {"sale_type": {"option": "priced"}}},
@@ -133,7 +135,7 @@ def parse(r, tag):
 
 
 for j in CFG["jobs"]:
-    for num, _ in (x for g in groups(j) for x in g):
+    for num, *_ in (x for g in groups(j) for x in g):
         if f"explicit.stat_{num}" not in STAT and f"desecrated.stat_{num}" not in STAT:
             sys.exit(f"unknown stat: {num}")
 os.makedirs(OUT, exist_ok=True)
