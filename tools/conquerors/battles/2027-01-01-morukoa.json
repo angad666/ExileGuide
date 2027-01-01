@@ -1,0 +1,240 @@
+{
+ "note": "Morukoa Castle, Grass, siege. Stacks under 80 left out of the search",
+ "requiredPower": 27460,
+ "enemyRowII": [
+  [
+   "Jade Spearwoman",
+   319
+  ],
+  [
+   "Spearfisher",
+   868
+  ],
+  [
+   "Ancestral Channeler",
+   863
+  ],
+  [
+   "Jade Spearwoman",
+   206
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Honoured Warmaster",
+   483
+  ],
+  [
+   "Tasalio Trawler",
+   795
+  ],
+  [
+   "Honoured Warmaster",
+   380
+  ],
+  [
+   "Blackbark Demolisher",
+   222
+  ]
+ ],
+ "enemyPower": 41191,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   1319
+  ],
+  [
+   "Azak Spearfighter",
+   827,
+   "Veteran"
+  ],
+  [
+   "Azak Throatcutter",
+   2000
+  ],
+  [
+   "Quadrilla",
+   840
+  ],
+  [
+   "Lost Men Brute",
+   5463
+  ],
+  [
+   "Lost Men Brute",
+   911,
+   "Veteran"
+  ],
+  [
+   "Wardrum Kin",
+   980
+  ],
+  [
+   "Shaman Kin",
+   5111
+  ],
+  [
+   "Feral Kin",
+   2250
+  ],
+  [
+   "Gargoyle Demon",
+   2597
+  ],
+  [
+   "Gargoyle Demon",
+   810,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   1348
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   2573
+  ],
+  [
+   "Cultist Archer",
+   1728
+  ],
+  [
+   "Ezomyte Cleaver",
+   852
+  ],
+  [
+   "Iron Thaumaturgist",
+   1404
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Cultist Witch",
+   936
+  ],
+  [
+   "Faridun Spearwoman",
+   4374
+  ],
+  [
+   "Faridun Javelineer",
+   2671
+  ],
+  [
+   "Faridun Tormentor",
+   845
+  ],
+  [
+   "Tasalio Trawler",
+   690
+  ],
+  [
+   "Honoured Warmaster",
+   3495
+  ],
+  [
+   "Spearfisher",
+   2586
+  ],
+  [
+   "Jade Spearwoman",
+   2390
+  ],
+  [
+   "Jade Warrior",
+   2377
+  ],
+  [
+   "Ancestral Hornbearer",
+   1678
+  ],
+  [
+   "Blackbark Demolisher",
+   1050
+  ],
+  [
+   "Ancestral Channeler",
+   303
+  ],
+  [
+   "Ancestral Guide",
+   2438
+  ],
+  [
+   "Ngamahu Devastator",
+   723
+  ]
+ ],
+ "suggested": {
+  "power": 71547,
+  "siegeSlot": "back 2 or 3; Guides take the other",
+  "rowI": [
+   null,
+   [
+    "Jade Warrior",
+    700
+   ],
+   [
+    "V.Gargoyle Demon",
+    700
+   ],
+   [
+    "Blackbark Demolisher",
+    700
+   ]
+  ],
+  "rowII": [
+   [
+    "Faridun Tormentor",
+    845
+   ],
+   "SIEGE",
+   [
+    "Ancestral Guide",
+    2438
+   ],
+   [
+    "Ancestral Hornbearer",
+    1000
+   ]
+  ],
+  "estimatedLosses": 360
+ },
+ "suggestedLowPower": {
+  "power": 60947,
+  "rowI": [
+   null,
+   [
+    "Blackbark Demolisher",
+    700
+   ],
+   [
+    "Jade Warrior",
+    500
+   ],
+   null
+  ],
+  "rowII": [
+   [
+    "Cultist Witch",
+    700
+   ],
+   "SIEGE",
+   [
+    "Ancestral Guide",
+    2438
+   ],
+   [
+    "Faridun Tormentor",
+    845
+   ]
+  ],
+  "estimatedLosses": 477
+ }
+}
