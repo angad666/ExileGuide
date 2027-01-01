@@ -21,13 +21,16 @@ Matched 10 of the 50 newest T15s.
 Matches any of: Waystone Drop Chance ≥ 135% · Item Rarity ≥ 80% · Monster Effectiveness ≥ 40%. Each is listed from about 2 chaos.
 Matched 4 of the 50 newest T15s.
 
-## Worth selling one by one (~11 chaos / 0.6 div and up)
+## Worth selling one by one (roughly 5 chaos and up)
 
 ```
-"ce: \+(1[5-9]\d|[2-9]\d\d)%|m rarity: \+([89]\d|\d\d\d)%|ss: \+(5[5-9]|[6-9]\d|\d\d\d)%"
+"ce: \+(1[4-9]\d|[2-9]\d\d)%|m rarity: \+(7[5-9]|[89]\d|\d\d\d)%|ss: \+([5-9]\d|\d\d\d)%"
 ```
 
-Matches any of: Waystone Drop Chance ≥ 150% · Item Rarity ≥ 80% · Monster Effectiveness ≥ 55%. Rare: none of the 50 newest T15s had one.
+Matches any of: Waystone Drop Chance ≥ 140% · Item Rarity ≥ 75% · Monster Effectiveness ≥ 50%. Matched 1 of the 50 newest T15s.
+Loosened on 2027-01-01 from 150 / 80 / 55, whose measured floors are 18 / 11 / 15 chaos. The ~5 chaos figure is read off between the measured floors, not searched.
+
+How the three are used: sell what this one highlights, then farm what is left in the top ~10%, then use the rest of the top ~20% as travel maps.
 
 The short anchors are `ce:` for Drop Chance, `m rarity` for Item Rarity, `r rarity` for Monster Rarity, `ss:` for Effectiveness and `ze:` for Pack Size. They only match the waystone property lines (`Name: +N%`), never the modifier lines. Checked 2027-01-01: each regex matches exactly its thresholds for every value 0–999 and hits 0 of the 216 modifier lines sampled. If GGG renames a property, fix its anchor here.
 
