@@ -150,6 +150,11 @@ Asked 2026-12-14 (character level 65, in maps). A separate filter next to SSS-Po
      splinters `t5` (single Breach splinters; single **Simulacrum Splinters stay shown** in his t5 look, user: "they're
      rare", via the entry's `keep` list). Wombgifts left alone. A pattern that matches no live rule
      fails the build. If the strictness changes, re-pick the lowest shown tiers.
+   - **Currency one more tier stricter** (2027-01-01, user: "raise the tier of the currency i see by 1 tier"): `hideTiers` now also
+     hides currency `d` (**incl. Exalted Orb, any stack size**, Artificer's Orb, Greater Transmutation / Augmentation), essence `d`,
+     catalysts / omens / liquid emotions `c`, and splinters `t4` (Breach stacks of 2-3; Simulacrum Splinters still kept). Lowest shown now:
+     currency and essence `c`, catalysts / omens / emotions `b`, splinters `t3`. Uniques unchanged. To keep one item of a hidden
+     tier, use the entry's `keep` list.
 
 7. **Djinn Barya and Inscribed Ultimatum hidden** (2026-12-24, user: "hide ultimatums and djinn barya from the filter"; maps
    filter only) at every item level, incl. NeverSink's Magic/Rare/Unique Ultimatum reward rule: `hideTiers` entries
