@@ -1,6 +1,6 @@
 # PoE2 maps filter: which weapon / armour bases are shown
 
-`SSS-PoE2-Maps.filter`, built by `tools/poe2-filter/build-maps.js`: NeverSink 1.0.3b.2026.365.21 (fb-economy) at STRICT, except weapon and armour bases.
+`SSS-PoE2-Maps.filter`, built by `tools/poe2-filter/build-maps.js`: NeverSink 1.0.3b.2027.1.1 (fb-economy) at STRICT, except weapon and armour bases.
 Every other Normal / Magic / Rare weapon or armour is hidden. Unidentified tier 4+ shows only on the top 2 bases of each table below at that item level. 
 Only Rare, unidentified tier 3+; NeverSink's exceptional (quality / sockets), exotic, identified-top-mod and twice-corrupted items always show.
 Identified items always show (weapons, armour, jewellery, charms, flasks, uniques): they come from the Genesis Tree, not from the ground.
