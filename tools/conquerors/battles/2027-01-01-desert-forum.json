@@ -1,5 +1,5 @@
 {
- "note": "Desert Forum, Desert, required power 38692",
+ "note": "Desert Forum, Desert. Fought 14:36-14:40; which of the two suggested armies was used is not confirmed",
  "requiredPower": 38692,
  "enemyRowII": [
   [
@@ -242,5 +242,10 @@
    ]
   ],
   "estimatedLosses": 262
+ },
+ "actualLosses": {
+  "Jade Warrior": 11,
+  "Blackbark Demolisher": 100,
+  "others": 0
  }
 }
