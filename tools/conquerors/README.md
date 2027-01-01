@@ -43,3 +43,8 @@ Front stacks below 500,000 total Life (`MINLIFE`) are penalised: at the Dig Site
 
 ## Siege battles
 Siege weapon uses a slot, usually back 2 or 3: `node siege.mjs battles/x.json "<8-unit start>" 5 15` (and 6).
+
+Then `node both.mjs <folder with siege.mjs output> battles/x.json` ranks line-ups that keep the same front row for both siege slots (preferred: nothing to mix up).
+
+## Screenshots
+Delete each army and enemy screenshot after its counts are saved and the line-up is worked out. Delete by exact file name, and leave screenshots of anything else.

@@ -1,0 +1,150 @@
+{
+ "note": "Lazarin Castle, Desert, siege. Fought 04:45-04:55; suggested line-up, siege slot not confirmed",
+ "requiredPower": 25230,
+ "enemyRowII": [
+  [
+   "Chained Chimera",
+   185
+  ],
+  [
+   "Bewitching Serpent",
+   294
+  ],
+  [
+   "Faridun Tormentor",
+   943
+  ],
+  [
+   "Faridun Butcher",
+   336
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Faridun Impaler",
+   268
+  ],
+  [
+   "Faridun Impaler",
+   475
+  ],
+  [
+   "Bewitching Serpent",
+   436
+  ],
+  [
+   "Bewitching Serpent",
+   449
+  ]
+ ],
+ "enemyPower": 37846,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   1319
+  ],
+  [
+   "Azak Throatcutter",
+   1000
+  ],
+  [
+   "Quadrilla",
+   840
+  ],
+  [
+   "Lost Men Brute",
+   2731
+  ],
+  [
+   "Wardrum Kin",
+   980
+  ],
+  [
+   "Shaman Kin",
+   5111
+  ],
+  [
+   "Feral Kin",
+   2250
+  ],
+  [
+   "Gargoyle Demon",
+   649
+  ],
+  [
+   "Gargoyle Demon",
+   146,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   590
+  ],
+  [
+   "Gemling Shieldbearer",
+   557
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   573
+  ],
+  [
+   "Cultist Archer",
+   1728
+  ],
+  [
+   "Ezomyte Cleaver",
+   870
+  ],
+  [
+   "Iron Thaumaturgist",
+   702
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Faridun Spearwoman",
+   3374
+  ],
+  [
+   "Faridun Javelineer",
+   727
+  ],
+  [
+   "Spearfisher",
+   1313
+  ],
+  [
+   "Jade Warrior",
+   210
+  ],
+  [
+   "Ancestral Hornbearer",
+   977
+  ],
+  [
+   "Blackbark Demolisher",
+   607
+  ],
+  [
+   "Ancestral Guide",
+   581
+  ],
+  [
+   "Ngamahu Devastator",
+   234
+  ]
+ ],
+ "actualLosses": {
+  "Gargoyle Demon": 16,
+  "Gemling Shieldbearer": 128,
+  "Blackbark Demolisher": 37,
+  "others": 0
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "note": "Rathmire Castle, Forest, siege. Fought 04:35-04:41; suggested line-up, use of it and siege slot not confirmed by the user",
+ "requiredPower": 27461,
+ "enemyRowII": [
+  [
+   "Seraph of Blind Devotion",
+   152
+  ],
+  [
+   "Druidic Spriggan",
+   390
+  ],
+  [
+   "Iron Thaumaturgist",
+   891
+  ],
+  [
+   "Druidic Spriggan",
+   588
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Ezomyte Soldier",
+   1009
+  ],
+  [
+   "Hedge Knight",
+   898
+  ],
+  [
+   "Ezomyte Cleaver",
+   611
+  ],
+  [
+   "Iron Thaumaturgist",
+   537
+  ]
+ ],
+ "enemyPower": 41192,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   1319
+  ],
+  [
+   "Azak Throatcutter",
+   1000
+  ],
+  [
+   "Quadrilla",
+   840
+  ],
+  [
+   "Lost Men Brute",
+   2731
+  ],
+  [
+   "Wardrum Kin",
+   980
+  ],
+  [
+   "Shaman Kin",
+   5111
+  ],
+  [
+   "Feral Kin",
+   2250
+  ],
+  [
+   "Gargoyle Demon",
+   683
+  ],
+  [
+   "Gargoyle Demon",
+   146,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   590
+  ],
+  [
+   "Gemling Shieldbearer",
+   557
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   573
+  ],
+  [
+   "Cultist Archer",
+   1728
+  ],
+  [
+   "Ezomyte Cleaver",
+   870
+  ],
+  [
+   "Iron Thaumaturgist",
+   702
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Faridun Spearwoman",
+   3374
+  ],
+  [
+   "Faridun Javelineer",
+   727
+  ],
+  [
+   "Spearfisher",
+   1313
+  ],
+  [
+   "Jade Warrior",
+   210
+  ],
+  [
+   "Ancestral Hornbearer",
+   977
+  ],
+  [
+   "Blackbark Demolisher",
+   607
+  ],
+  [
+   "Ancestral Guide",
+   581
+  ],
+  [
+   "Ngamahu Devastator",
+   234
+  ]
+ ],
+ "actualLosses": {
+  "Gargoyle Demon": 34,
+  "Lost Men Brute": 0,
+  "Gemling Shieldbearer": 0,
+  "Blackbark Demolisher": 0,
+  "Ancestral Guide": 0,
+  "Ancestral Hornbearer": 0,
+  "Shaman Kin": 0
+ }
+}
