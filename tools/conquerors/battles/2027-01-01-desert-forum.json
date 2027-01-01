@@ -58,7 +58,12 @@
   ],
   [
    "Lost Men Brute",
-   4552
+   5463
+  ],
+  [
+   "Lost Men Brute",
+   911,
+   "Veteran"
   ],
   [
    "Wardrum Kin",
@@ -78,7 +83,7 @@
   ],
   [
    "Gargoyle Demon",
-   146,
+   810,
    "Veteran"
   ],
   [
@@ -159,11 +164,11 @@
   ],
   [
    "Ancestral Channeler",
-   692
+   303
   ],
   [
    "Ancestral Guide",
-   2049
+   2438
   ],
   [
    "Ngamahu Devastator",
@@ -171,12 +176,46 @@
   ]
  ],
  "suggested": {
-  "power": 59992,
+  "power": 73224,
   "rowI": [
    null,
    [
     "Jade Warrior",
     700
+   ],
+   null,
+   [
+    "Blackbark Demolisher",
+    500
+   ]
+  ],
+  "rowII": [
+   [
+    "Ezomyte Sharpshooter",
+    2573
+   ],
+   [
+    "Ancestral Guide",
+    2438
+   ],
+   [
+    "Iron Thaumaturgist",
+    1200
+   ],
+   [
+    "Ancestral Hornbearer",
+    500
+   ]
+  ],
+  "estimatedLosses": 189
+ },
+ "suggestedLowPower": {
+  "power": 49792,
+  "rowI": [
+   null,
+   [
+    "Jade Warrior",
+    600
    ],
    null,
    [
@@ -191,7 +230,7 @@
    ],
    [
     "Ancestral Guide",
-    1800
+    1200
    ],
    [
     "Faridun Javelineer",
@@ -199,9 +238,9 @@
    ],
    [
     "Ancestral Hornbearer",
-    600
+    500
    ]
   ],
-  "estimatedLosses": 219
+  "estimatedLosses": 262
  }
 }
