@@ -1,0 +1,207 @@
+{
+ "note": "Desert Forum, Desert, required power 38692",
+ "requiredPower": 38692,
+ "enemyRowII": [
+  [
+   "Faridun Swordsman",
+   1353
+  ],
+  [
+   "Faridun Impaler",
+   597
+  ],
+  [
+   "Ezomyte Soldier",
+   1514
+  ],
+  [
+   "Faridun Spearwoman",
+   1482
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Faridun Impaler",
+   697
+  ],
+  [
+   "Bewitching Serpent",
+   439
+  ],
+  [
+   "Faridun Impaler",
+   802
+  ],
+  [
+   "Faridun Spearwoman",
+   1714
+  ]
+ ],
+ "enemyPower": 58039,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   1319
+  ],
+  [
+   "Azak Spearfighter",
+   827,
+   "Veteran"
+  ],
+  [
+   "Azak Throatcutter",
+   2000
+  ],
+  [
+   "Quadrilla",
+   840
+  ],
+  [
+   "Lost Men Brute",
+   4552
+  ],
+  [
+   "Wardrum Kin",
+   980
+  ],
+  [
+   "Shaman Kin",
+   5111
+  ],
+  [
+   "Feral Kin",
+   2250
+  ],
+  [
+   "Gargoyle Demon",
+   2597
+  ],
+  [
+   "Gargoyle Demon",
+   146,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   1348
+  ],
+  [
+   "Gemling Shieldbearer",
+   286
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   2573
+  ],
+  [
+   "Cultist Archer",
+   1728
+  ],
+  [
+   "Ezomyte Cleaver",
+   852
+  ],
+  [
+   "Iron Thaumaturgist",
+   1404
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Cultist Witch",
+   936
+  ],
+  [
+   "Faridun Spearwoman",
+   4374
+  ],
+  [
+   "Faridun Javelineer",
+   2671
+  ],
+  [
+   "Faridun Tormentor",
+   845
+  ],
+  [
+   "Tasalio Trawler",
+   690
+  ],
+  [
+   "Honoured Warmaster",
+   3495
+  ],
+  [
+   "Spearfisher",
+   2586
+  ],
+  [
+   "Jade Spearwoman",
+   2390
+  ],
+  [
+   "Jade Warrior",
+   2551
+  ],
+  [
+   "Ancestral Hornbearer",
+   1956
+  ],
+  [
+   "Blackbark Demolisher",
+   1531
+  ],
+  [
+   "Ancestral Channeler",
+   692
+  ],
+  [
+   "Ancestral Guide",
+   2049
+  ],
+  [
+   "Ngamahu Devastator",
+   723
+  ]
+ ],
+ "suggested": {
+  "power": 59992,
+  "rowI": [
+   null,
+   [
+    "Jade Warrior",
+    700
+   ],
+   null,
+   [
+    "Blackbark Demolisher",
+    600
+   ]
+  ],
+  "rowII": [
+   [
+    "Ezomyte Sharpshooter",
+    2573
+   ],
+   [
+    "Ancestral Guide",
+    1800
+   ],
+   [
+    "Faridun Javelineer",
+    600
+   ],
+   [
+    "Ancestral Hornbearer",
+    600
+   ]
+  ],
+  "estimatedLosses": 219
+ }
+}

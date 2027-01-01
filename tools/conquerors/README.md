@@ -10,7 +10,8 @@ Goal: from screenshots of the enemy army and Reserve Troops, give the line-up th
 5. Polish the best few with `node refine.mjs battles/x.json "I1,..,I4,II1,..,II4" 45` (parallel); it also prints losses per stack and which enemy to kill. Set `requiredPower` in the battle file.
 6. Stress-test the finalists: `node evaluate.mjs <output folder> battles/x.json <file prefix>`. `ROBUST=1` before solve/refine/siege makes half the rule sets use double enemy damage; prefer line-ups that still win there.
 7. Update `reserve-latest.json` from every reserve or army screenshot. Castle upgrades and recruiting also change stacks, so only count losses for troops that fought.
-8. Prefer a line-up that several seeds agree on. Report slots by which enemy they face, columns face straight across (best fit).
+8. User goal (2027-01-01): losing units is the worst outcome, then keep army Power low, because enemy Power follows the average Power of the last 5 armies (user; guides report about half that average, unconfirmed). `solve.mjs` ignores Power, so run `lowpower.mjs` at several Power caps in parallel and report losses next to Power. Part of a stack can be fielded (user confirmed 2027-01-01), so use `part`, and min front stacks 2: one-front armies scored well but lost far more on unseen conditions. The user protects small armies better, but their damage is delayed.
+9. Prefer a line-up that several seeds agree on. Report slots by which enemy they face, columns face straight across (best fit).
 
 ## Rules (game files 1.0.1 via exalted.gg, `army-data-1.0.1.json`)
 - 8 slots: row I front, row II back. Adjacent = 4 neighbours. Aligned = whole row and column.
