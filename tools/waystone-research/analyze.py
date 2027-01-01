@@ -1,6 +1,6 @@
 import json, math, sys, statistics as st
 D = sys.argv[1]
-RATE = {"exalted": 1.0, "divine": 302.6, "chaos": 302.6 / 22.5}
+RATE = {"exalted": 1.0, "divine": 331.9, "chaos": 331.9 / 18.34}
 rows, seen = [], set()
 for line in open(f"{D}/samples.jsonl", encoding="utf8"):
     d = json.loads(line)
