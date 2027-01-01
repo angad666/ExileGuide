@@ -241,5 +241,16 @@
   ],
   "estimatedLosses": 251,
   "bestFitRules": 141
- }
+ },
+ "actualLosses": [
+  [
+   "Ngamahu Devastator",
+   72
+  ],
+  [
+   "V.Gargoyle Demon",
+   61
+  ]
+ ],
+ "actualNote": "Main army: the Devastators were only in that one. Siege slot not confirmed"
 }

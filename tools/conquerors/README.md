@@ -45,7 +45,8 @@ Front stacks below 500,000 total Life (`MINLIFE`) are penalised: at the Dig Site
 | Desert Forum (2027-01-01, main army 73,224, two empty front slots) | 58,039 | 189 | 111 |
 | Desert Forum 2 (2027-01-01, main army 75,685) | 60,824 | 308 | 426 (244 of 286 Shieldbearers) |
 | Coastal Warcamp (2027-01-01, main army 89,787) | 59,730 | 345 | 640 (362 Demolishers, 278 of 500 Hornbearers) |
-| Morukoa Castle (2027-01-01, siege, main army 71,547) | 41,191 | 360 | about 261, all Jade Warriors (worked out from the army's Power) |
+| Morukoa Castle (2027-01-01, siege, main army 71,547) | 41,191 | 360 | 274, all Jade Warriors |
+| Rathmire Castle (2027-01-01, siege, main army 82,532) | 41,674 | 193 | 133 (72 Devastators, 61 veteran Gargoyles) |
 
 Hornbearers and Wardrum Kin are short-range: at Coastal Warcamp 278 of 500 Hornbearers died in row II behind an empty front slot, while ranged stacks behind empty slots lost nothing in three fights. Put them behind a filled front slot.
 
