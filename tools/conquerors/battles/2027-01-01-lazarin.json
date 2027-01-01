@@ -1,0 +1,249 @@
+{
+ "note": "Lazarin Castle, Desert, siege. Stacks under 80 left out of the search",
+ "requiredPower": 29282,
+ "enemyRowII": [
+  [
+   "Chained Chimera",
+   215
+  ],
+  [
+   "Bewitching Serpent",
+   341
+  ],
+  [
+   "Faridun Tormentor",
+   1094
+  ],
+  [
+   "Faridun Butcher",
+   390
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Faridun Impaler",
+   311
+  ],
+  [
+   "Faridun Impaler",
+   551
+  ],
+  [
+   "Bewitching Serpent",
+   506
+  ],
+  [
+   "Bewitching Serpent",
+   521
+  ]
+ ],
+ "enemyPower": 43923,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   1319
+  ],
+  [
+   "Azak Spearfighter",
+   827,
+   "Veteran"
+  ],
+  [
+   "Azak Throatcutter",
+   2000
+  ],
+  [
+   "Quadrilla",
+   840
+  ],
+  [
+   "Lost Men Brute",
+   5463
+  ],
+  [
+   "Lost Men Brute",
+   911,
+   "Veteran"
+  ],
+  [
+   "Wardrum Kin",
+   980
+  ],
+  [
+   "Shaman Kin",
+   5111
+  ],
+  [
+   "Feral Kin",
+   2250
+  ],
+  [
+   "Gargoyle Demon",
+   2597
+  ],
+  [
+   "Gargoyle Demon",
+   749,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   1348
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   2573
+  ],
+  [
+   "Cultist Archer",
+   1728
+  ],
+  [
+   "Ezomyte Cleaver",
+   852
+  ],
+  [
+   "Iron Thaumaturgist",
+   1404
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Cultist Witch",
+   936
+  ],
+  [
+   "Faridun Spearwoman",
+   4374
+  ],
+  [
+   "Faridun Javelineer",
+   2671
+  ],
+  [
+   "Faridun Tormentor",
+   845
+  ],
+  [
+   "Tasalio Trawler",
+   690
+  ],
+  [
+   "Honoured Warmaster",
+   3495
+  ],
+  [
+   "Spearfisher",
+   2586
+  ],
+  [
+   "Jade Spearwoman",
+   2390
+  ],
+  [
+   "Jade Warrior",
+   2103
+  ],
+  [
+   "Ancestral Hornbearer",
+   1678
+  ],
+  [
+   "Blackbark Demolisher",
+   1050
+  ],
+  [
+   "Ancestral Channeler",
+   303
+  ],
+  [
+   "Ancestral Guide",
+   2438
+  ],
+  [
+   "Ngamahu Devastator",
+   651
+  ]
+ ],
+ "suggested": {
+  "power": 84182,
+  "siegeSlot": "back 2 or 3; Channelers take the other",
+  "rowI": [
+   [
+    "Ngamahu Devastator",
+    651
+   ],
+   [
+    "Blackbark Demolisher",
+    700
+   ],
+   [
+    "Jade Warrior",
+    700
+   ],
+   [
+    "Honoured Warmaster",
+    700
+   ]
+  ],
+  "rowII": [
+   [
+    "Wardrum Kin",
+    300
+   ],
+   "SIEGE",
+   [
+    "Ancestral Channeler",
+    303
+   ],
+   [
+    "Ancestral Guide",
+    2438
+   ]
+  ],
+  "estimatedLosses": 298,
+  "bestFitRules": 187
+ },
+ "suggestedLowPower": {
+  "power": 73532,
+  "siegeSlot": "back 2; for back 3 swap the Devastators with the Jade Warriors and put the Guides in back 2",
+  "rowI": [
+   [
+    "Blackbark Demolisher",
+    800
+   ],
+   [
+    "Ngamahu Devastator",
+    500
+   ],
+   [
+    "Jade Warrior",
+    500
+   ],
+   null
+  ],
+  "rowII": [
+   [
+    "Ancestral Hornbearer",
+    700
+   ],
+   "SIEGE",
+   [
+    "Ancestral Guide",
+    1800
+   ],
+   [
+    "Gemling Sniper",
+    1348
+   ]
+  ],
+  "estimatedLosses": "290 (back 2), 360 (back 3)",
+  "bestFitRules": "255, 214"
+ }
+}
