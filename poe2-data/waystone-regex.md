@@ -63,7 +63,7 @@ The scripts are in `tools/waystone-research/` and need Python 3 only (no package
    - It tries each stat's highest threshold first and skips the lower ones once a floor is at 1 chaos or less.
    - It doesn't fetch listings for an empty search.
    - Run again with the same `<outdir>`, it resumes and doesn't repeat finished searches.
-   A full run is at most 12 searches, or 9 if prices look like today's (it used to be 16).
+   A full run is at most 13 searches, or 10 if prices look like today's (it used to be 16).
 2. `python analyze.py <outdir>`: prints the floor table and the stat distribution.
 3. `python optimize.py <outdir> '<floor curves json>' 0.2`: prints the best OR-regexes (0.1 for the top 10%). The curves are `{"stat": [[threshold, floor_ex], ...]}` taken from step 2.
    - 2027-01-01: `{"wdc":[[100,2],[120,18.1],[135,54.3],[150,325.7]],"iir":[[60,13],[80,199]],"rare":[[60,18.1]],"eff":[[25,3],[40,36.2],[55,271.5]],"pack":[[30,18.1]]}`
