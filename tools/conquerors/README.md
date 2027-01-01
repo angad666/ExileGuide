@@ -28,7 +28,7 @@ How many melee can fight at once, share of ranged that fires, how long Daze last
 
 Front stacks below 500,000 total Life (`MINLIFE`) are penalised: at the Dig Site 94 Osseodons stood in front of 2,570 Guides, and the reserve then showed 2,222 fewer Guides. Cause unproven (an upgrade is possible).
 
-## Results fought with a suggested line-up (all 2026-12-27)
+## Results fought with a suggested line-up (2026-12-27 unless dated)
 | Battle | Enemy Power | Estimated | Real |
 |---|---|---|---|
 | Ezomyte | 47,238 | 175 | 269 |
@@ -40,6 +40,9 @@ Front stacks below 500,000 total Life (`MINLIFE`) are penalised: at the Dig Site
 | Gemling Sanctum | 47,009 | 470 | 65 |
 | Dried Cistern (siege) | 45,951 | 675 (970 for the slots actually used) | 603 |
 | Necromancer's Gathering | 41,831 | 415 | 553 |
+| Rathmire Castle (siege, 2026-12-28, slot unconfirmed) | 41,192 | 300 | 34 |
+| Lazarin Castle (siege, 2026-12-28, slot unconfirmed) | 37,846 | 400 | 181 |
+| Desert Forum (2027-01-01, low-Power army 49,792, two empty front slots) | 58,039 | 262 | 111 |
 
 ## Siege battles
 Siege weapon uses a slot, usually back 2 or 3: `node siege.mjs battles/x.json "<8-unit start>" 5 15` (and 6).

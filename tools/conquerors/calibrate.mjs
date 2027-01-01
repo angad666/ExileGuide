@@ -1,4 +1,4 @@
-// Fit the unknown rules to battles that were fought with a known line-up.
+// Fit the unknown rules to battles that were fought with a known line-up. 'Name*600' fields part of a stack.
 import {load,sim} from './solve.mjs';
 const nm=x=>(x.rank?x.rank[0]+'.':'')+x.name;
 const C=[['battles/2026-12-27-ezomyte-47238.json','Ancestral Warrior,Ngamahu Devastator,V.Gargoyle Demon,V.Gemling Shieldbearer,Ancestral Guide,Wardrum Kin,Shaman Kin,Faridun Javelineer',[0,0,124,145,0,0,0,0]],
@@ -9,8 +9,9 @@ const C=[['battles/2026-12-27-ezomyte-47238.json','Ancestral Warrior,Ngamahu Dev
 ['battles/2026-12-27-dig-site.json','Ngamahu Devastator,V.Lost Men Brute,Jade Warrior,Drudge Osseodon,Blackbark Demolisher,Shaman Kin,Wardrum Kin,Ancestral Guide',[80,100,352,94,8,0,272,null]],
 ['battles/2026-12-27-gemling-sanctum.json','Jade Warrior,Ngamahu Devastator,Blackbark Demolisher,Gargoyle Demon,Ancestral Guide,Skeleton Spriggan,Wardrum Kin,Shaman Kin',[0,44,21,0,0,0,0,0]],
 ['battles/2026-12-27-dried-cistern.json','Faridun Javelineer,Blackbark Demolisher,Ancestral Warrior,Jade Warrior,Shaman Kin,Wardrum Kin,-,Ancestral Guide',[0,187,144,272,0,0,0,0]],
-['battles/2026-12-27-necromancer.json','Lost Men Brute,Ngamahu Devastator,Faridun Javelineer,Blackbark Demolisher,Shaman Kin,Wardrum Kin,Skeleton Spriggan,Gemling Sniper',[0,93,258,202,0,0,0,0]]]
-.map(([f,l,a])=>{const{en,res}=load(new URL(f,import.meta.url));return{en,x:l.split(',').map(n=>res.find(r=>nm(r)===n)||null),a};});
+['battles/2026-12-27-necromancer.json','Lost Men Brute,Ngamahu Devastator,Faridun Javelineer,Blackbark Demolisher,Shaman Kin,Wardrum Kin,Skeleton Spriggan,Gemling Sniper',[0,93,258,202,0,0,0,0]],
+['battles/2027-01-01-desert-forum.json','-,Jade Warrior*600,-,Blackbark Demolisher*600,Ezomyte Sharpshooter,Ancestral Guide*1200,Faridun Javelineer*600,Ancestral Hornbearer*500',[0,11,0,100,0,0,0,0]]]
+.map(([f,l,a])=>{const{en,res}=load(new URL(f,import.meta.url));return{en,x:l.split(',').map(t=>{const[n,k]=t.split('*'),u=res.find(r=>nm(r)===n);return u?{...u,n:+k||u.n}:null;}),a};});
 const R=[];for(const ed of[1,1.5,2.2])for(const vet of[1,1.5])for(const dz of[.5])for(const noI of[0,1])for(const rowAura of[false])for(const gv of[0,1])for(const[front,rel]of[[75,1],[150,1],[300,1],[1e9,.1],[1e9,.15],[1e9,.25],[1e9,1]])for(const fire of[1,.5,.25,.1])for(const gap of[15,30]){const sc={noI,ed,vet,dz,rowAura,gv,front,rel,fire,gap,mirror:false,dt:.5};
  const o=C.map(c=>{const r=sim(c.x,c.en,sc);let e=0;const v=Array(8).fill(0);r.det.forEach(d=>{v[d[2]]=d[3];if(c.a[d[2]]!==null)e+=Math.abs(d[3]-c.a[d[2]]);});return{e:e/c.a.reduce((q,z)=>q+(z||0),0)+(r.win?0:2),v,w:r.win};});R.push({e:o.reduce((q,z)=>q+z.e,0),sc,o});}
 R.sort((a,b)=>a.e-b.e);for(const r of R.slice(0,14))console.log(r.e.toFixed(2),'sim/real totals',r.o.map((o,i)=>(o.v.reduce((q,z,j)=>q+(C[i].a[j]===null?0:z),0)/C[i].a.reduce((q,z)=>q+(z||0),0)).toFixed(1)).join(' '),`noI${r.sc.noI} ed${r.sc.ed} vet${r.sc.vet} dz${r.sc.dz} row${+r.sc.rowAura} gv${r.sc.gv} front ${r.sc.front} rel ${r.sc.rel} fire ${r.sc.fire} gap ${r.sc.gap}`,'|',r.o.map(o=>o.e.toFixed(2)+' '+o.v.join(' ')).join(' | '));
