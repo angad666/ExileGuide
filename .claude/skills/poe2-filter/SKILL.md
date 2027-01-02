@@ -1,11 +1,12 @@
 ---
 name: poe2-filter
-description: Build, update, change or explain the user's Path of Exile 2 loot filter (SSS-PoE2.filter) - NeverSink's newest PoE2 filter at the user's chosen strictness plus top-2 dagger / Evasion-ES / ES base highlights by item level. Use for any PoE2 filter request ("update my poe2 filter", "change strictness", "highlight X", "why is base Y highlighted", "is the daily update running"), on any PC with this repo. Every update must be committed and pushed.
+description: Build, update, change or explain the user's Path of Exile 2 loot filter (SSS-PoE2.filter) - NeverSink's newest PoE2 filter at the user's chosen strictness plus highlights for the user's build (leveling filter: life + ES caster) by item level. Use for any PoE2 filter request ("update my poe2 filter", "change strictness", "highlight X", "why is base Y highlighted", "is the daily update running"), on any PC with this repo. Every update must be committed and pushed.
 ---
 
 # PoE2 loot filter (ExileGuide repo)
 
-The user plays PoE2 with **daggers and quarterstaffs** (a Dex/Int character). Their filter =
+The leveling filter (SSS-PoE2) is set up for a **life + Energy Shield stacking caster** since 2027-01-02 (before that:
+daggers and Evasion/ES, a Dex/Int Monk). Their filter =
 NeverSink's newest PoE2 filter at a strictness they choose + our highlight block for the best bases.
 Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`), so any PC with a clone can run it.
 
@@ -15,11 +16,25 @@ Everything lives in this repo (`github.com/angad666/ExileGuide`, branch `main`),
 mention the leveling filter (`config.json` -> SSS-PoE2). User, 2026-12-24: "all changes are for the mapping filter unless i
 mention the leveling filter". Shared code or data (build.js, craft-bases.json, ggg.js) must not change SSS-PoE2 as a side effect.
 
+## Leveling filter: life + ES caster (2027-01-02, replaces rules 1 and 2 below)
+
+User: "setup the leveling filter for a life and ES stacking caster". In `config.json`:
+- `groups`: top 2 **pure ES** bases (`int_armour`, metric `es`) for body, helmet, gloves, boots and **foci**, item level ladder,
+  armour style (cyan). No hybrids: flat life rolls on every armour type, and the "increased ES + life" prefix rolls on pure ES
+  body / helmet / gloves, so the pure ES base is best for both (mods.json, 2027-01-02).
+- `classRules` (new, rendered after the ladders; no base stat to rank; area level <= 64 only): **wands** of any base (Rare loud,
+  Magic quiet), **staves** (Rare and Magic quiet), **Lunar / Bloodstone Amulet** (ES / life implicit) and **Vitalic / Pearl Ring**
+  (% life / cast speed implicit) in all rarities, Rare loud. Normal wands / staves keep NeverSink's look.
+- The user has not named an element. Wands / staves with a granted element skill only roll spell mods of that element
+  (`no_<element>_spell_mods` tags in bases.json); once they name one, add `bases` to the two weapon rules to drop the others.
+- Dagger, Evasion and Evasion/ES groups are gone; the old config is `git show 91d7d0d:filter-poe2/config.json`.
+- Styles, best / 2nd best and rarity weighting (rule 2's second half) still apply. The maps filter is not affected.
+
 ## The user's standing rules (do not change without them asking)
 
-1. **Weapons**: daggers with the **top 2 physical DPS** bases available at the character's level
+1. (until 2027-01-02, see above) **Weapons**: daggers with the **top 2 physical DPS** bases available at the character's level
    get a special highlight (orange border, purple background, star icon). Quarterstaffs are NOT highlighted (user, 2026-12-12; NeverSink's rules still apply to them).
-2. **Armour**: the **top 2** bases per slot (body, helmet, gloves, boots) for **Evasion/ES hybrid** (`dex_int_armour`)
+2. (which bases: until 2027-01-02, see above; the styling still applies) **Armour**: the **top 2** bases per slot (body, helmet, gloves, boots) for **Evasion/ES hybrid** (`dex_int_armour`)
    and for **pure Energy Shield** (`int_armour`) get a highlight (cyan border, dark blue background, diamond icon).
    Chosen 2026-12-11: hybrid + pure ES only, NOT off-hands (bucklers/foci). **Body armours** (2026-12-13): pure
    **Evasion** (`dex_armour`, metric `evasion`, group `body-evasion`) instead of pure ES; helmets/gloves/boots keep pure ES.

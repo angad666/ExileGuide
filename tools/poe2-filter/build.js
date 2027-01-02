@@ -117,6 +117,20 @@ function renderBlock(cfg, results) {
       }
     }
   }
+  // cfg.classRules: pickups with no base stat to rank (caster weapons, jewellery by implicit), campaign only
+  for (const r of cfg.classRules || []) {
+    out.push(`# ${r.label}`);
+    for (const [rarity, rank] of Object.entries(r.rarities)) {
+      out.push(`Show # ${MARK} ${r.id} ${rank === 'best' ? 'BEST' : '2ND'} ${rarity}`);
+      if (r.maxAreaLevel) out.push(`\tAreaLevel <= ${r.maxAreaLevel}`);
+      out.push(`\tClass == "${r.class}"`);
+      if (r.bases) out.push(`\tBaseType == ${r.bases.map((n) => `"${n}"`).join(' ')}`);
+      out.push(`\tRarity ${rarity}`);
+      out.push(`\tSetTextColor ${cfg.rarityTextColor[rarity]}`);
+      for (const l of cfg.styles[r.style][rank][rarity]) out.push(`\t${l}`);
+      out.push('');
+    }
+  }
   return out;
 }
 
@@ -137,6 +151,14 @@ function renderReport(cfg, ns, results, gamePatch) {
     if (provisional.length) lines.push(`| any (provisional) | - | ${provisional.map((x) => x.name).join(', ')}: new, no stats yet, highlighted until they can be ranked |`);
     const cell = (list) => list.map((x) => `${x.name} (L${x.reqLevel}, ${metricText(g, x)})`).join(', ') || '-';
     for (const b of bands) lines.push(`| ${b.from}${b.to ? '-' + b.to : '+'} | ${cell(b.best)} | ${cell(b.second)} |`);
+    lines.push('');
+  }
+  if ((cfg.classRules || []).length) {
+    lines.push('## Campaign pickups (no base stat to rank)', '', '| What | Bases | Area level | Loud | Quiet |', '|---|---|---|---|---|');
+    for (const r of cfg.classRules) {
+      const of = (rank) => Object.keys(r.rarities).filter((k) => r.rarities[k] === rank).join(', ') || '-';
+      lines.push(`| ${r.label} | ${r.bases ? r.bases.join(', ') : 'all'} | ${r.maxAreaLevel ? `up to ${r.maxAreaLevel}` : 'any'} | ${of('best')} | ${of('second')} |`);
+    }
     lines.push('');
   }
   return lines.join('\n');
@@ -312,7 +334,7 @@ function main() {
   const gold = cfg.vendorGold ? addGoldRules(lines) : { lines, rules: 0 }; // maps filter only (2026-12-15)
   const { out, text } = finish(cfg, prep, gold.lines, [
     ...(cb.cfg ? [`# + [[${craft.MARK}]] crafting starter bases (filter-poe2/craft-bases.json): ${cb.cfg.bases.map((b) => b.name).join(', ')}.`] : []),
-    `# + [[${MARK}]] top dagger / armour base highlights. %BUILT% Bases from poe2db (${(data.fetched || '').slice(0, 10)})${gamePatch ? `, stats from GGG's game data ${gamePatch}` : ''}.`,
+    `# + [[${MARK}]] highlights: ${[...new Set([...cfg.groups, ...(cfg.classRules || [])].map((x) => x.class))].join(', ')}. %BUILT% Bases from poe2db (${(data.fetched || '').slice(0, 10)})${gamePatch ? `, stats from GGG's game data ${gamePatch}` : ''}.`,
     ...(gold.rules ? [`# + [[${GOLD}]] ${gold.rules} vendor-gold rules (filter-poe2/gold.json): small rares / jewellery the filter would hide, in their own amber look.`] : []),
   ], { file: P.highlights, text: renderReport(cfg, ns, results, gamePatch) + (gold.rules ? goldReport().join('\n') : '') }, install);
   if (gold.rules) console.log(`vendor gold: ${gold.rules} rules in front of ${gold.hides} hide rules`);

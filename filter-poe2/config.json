@@ -10,55 +10,11 @@
   ],
   "groups": [
     {
-      "id": "daggers",
-      "label": "Daggers: top phys DPS",
-      "class": "Daggers",
-      "metric": "physDps",
-      "top": 2,
-      "style": "weapon"
-    },
-    {
-      "id": "body-evasion-es",
-      "label": "Body Armours: top Evasion/ES hybrid",
+      "id": "body-es",
+      "label": "Body Armours: top Energy Shield",
       "class": "Body Armours",
-      "tag": "dex_int_armour",
-      "metric": "evasionEs",
-      "top": 2,
-      "style": "armour"
-    },
-    {
-      "id": "helmet-evasion-es",
-      "label": "Helmets: top Evasion/ES hybrid",
-      "class": "Helmets",
-      "tag": "dex_int_armour",
-      "metric": "evasionEs",
-      "top": 2,
-      "style": "armour"
-    },
-    {
-      "id": "gloves-evasion-es",
-      "label": "Gloves: top Evasion/ES hybrid",
-      "class": "Gloves",
-      "tag": "dex_int_armour",
-      "metric": "evasionEs",
-      "top": 2,
-      "style": "armour"
-    },
-    {
-      "id": "boots-evasion-es",
-      "label": "Boots: top Evasion/ES hybrid",
-      "class": "Boots",
-      "tag": "dex_int_armour",
-      "metric": "evasionEs",
-      "top": 2,
-      "style": "armour"
-    },
-    {
-      "id": "body-evasion",
-      "label": "Body Armours: top Evasion",
-      "class": "Body Armours",
-      "tag": "dex_armour",
-      "metric": "evasion",
+      "tag": "int_armour",
+      "metric": "es",
       "top": 2,
       "style": "armour"
     },
@@ -88,6 +44,72 @@
       "metric": "es",
       "top": 2,
       "style": "armour"
+    },
+    {
+      "id": "focus-es",
+      "label": "Foci: top Energy Shield",
+      "class": "Foci",
+      "tag": "int_armour",
+      "metric": "es",
+      "top": 2,
+      "style": "armour"
+    }
+  ],
+  "_classRules": "Levelling pickups for the life + ES caster (2027-01-02) that have no base stat to rank: caster weapons (the mods matter, and every wand / staff can roll spell damage and spell levels) and jewellery bases with a life, ES or cast speed implicit. Only up to maxAreaLevel (the campaign). rarities: which rarities, each with the style rank to use (best = loud, second = quiet); a rarity left out keeps NeverSink's look. bases left out = the whole class.",
+  "classRules": [
+    {
+      "id": "wands",
+      "label": "Wands (any base)",
+      "class": "Wands",
+      "style": "weapon",
+      "maxAreaLevel": 64,
+      "rarities": {
+        "Rare": "best",
+        "Magic": "second"
+      }
+    },
+    {
+      "id": "staves",
+      "label": "Staves (any base)",
+      "class": "Staves",
+      "style": "weapon",
+      "maxAreaLevel": 64,
+      "rarities": {
+        "Rare": "second",
+        "Magic": "second"
+      }
+    },
+    {
+      "id": "amulets-life-es",
+      "label": "Amulets with a life or ES implicit",
+      "class": "Amulets",
+      "bases": [
+        "Lunar Amulet",
+        "Bloodstone Amulet"
+      ],
+      "style": "armour",
+      "maxAreaLevel": 64,
+      "rarities": {
+        "Rare": "best",
+        "Magic": "second",
+        "Normal": "second"
+      }
+    },
+    {
+      "id": "rings-life-cast",
+      "label": "Rings with a life or cast speed implicit",
+      "class": "Rings",
+      "bases": [
+        "Vitalic Ring",
+        "Pearl Ring"
+      ],
+      "style": "armour",
+      "maxAreaLevel": 64,
+      "rarities": {
+        "Rare": "best",
+        "Magic": "second",
+        "Normal": "second"
+      }
     }
   ],
   "_styles": "styles.<style>.best = the zone's best base (ties share it): PlayAlertSound 2 300 = the sound NeverSink uses for B/C/D currency (Chaos, Exalted, Regal...), on every rarity; the user dropped the Divine Orb sound (6) on 2026-12-12. styles.<style>.second = 2nd best: smaller, darker, quieter. 2026-12-13: rares louder (brighter, 2nd-best rares get a full beam + louder sound), normals quieter (best normal: smaller, short beam, sound at 200; 2nd normal smaller and fainter).",
