@@ -24,7 +24,8 @@ this lookup.
 
 **User rules (2027-01-02):** sell = best league mod + 2 good mods, or a jackpot (1 additional random modifier; Ritual: reroll
 Favours) + 1 good mod. Farm = best league mod + 1 good mod. Travel = Irradiated with Waystones found, or Temple with the additional
-Crystal. Good = Effectiveness, Monster Rarity, Rare Monsters, Item Rarity, Waystones found. If a base's best mod is worth far more
+Crystal. Breach: sell Hiveblood + Wombgift
+quantity, farm Hiveblood alone (user's word, not priced). Good = Effectiveness, Monster Rarity, Rare Monsters, Item Rarity, Waystones found. If a base's best mod is worth far more
 than the second best, don't price tablets without it. Use as few trade searches as possible.
 
 ## Checking a tablet

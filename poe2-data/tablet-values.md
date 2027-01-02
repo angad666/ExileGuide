@@ -6,7 +6,7 @@ Instant Buyout, 10-use tablets, 1 div = 342 ex = 18.3 chaos. Use them in this or
 number of Rare Monsters, Item Rarity, Waystones found.
 
 **Sell** = best league mod + 2 good mods, or a jackpot (1 additional random modifier) + 1 good mod. Ritual's reroll Favours always sells.
-**Farm** = best league mod + 1 good mod (Irradiated has no league mod: Effectiveness + 1 good mod). Breach has nothing worth farming with.
+**Farm** = best league mod + 1 good mod (Irradiated has no league mod: Effectiveness + 1 good mod). Breach has its own rules below.
 
 ### Abyss
 
@@ -24,10 +24,18 @@ Farm:
 
 ### Breach
 
-Sell:
+User rules (2027-01-02, not priced on trade): increased Quantity of Hiveblood + Wombgifts is a combo to sell; Hiveblood alone is worth farming.
+
+Sell (Hiveblood + Wombgifts, or the additional modifier + 1 good mod or Hiveblood):
 
 ```
-"breach t" "m mod" "rs have 1\d|r rar|f rare m|[me]s fo"
+"breach t" "hiveb|m mod" "hiveb|rs have 1\d|r rar|f rare m|[me]s fo" "gifts f|m mod" "gifts f|hiveb|rs have 1\d|r rar|f rare m|[me]s fo"
+```
+
+Farm (Hiveblood):
+
+```
+"breach t" "hiveb"
 ```
 
 ### Delirium
@@ -125,10 +133,10 @@ Irradiated with Waystones found, or Temple with the additional Crystal:
 ### Magic tablets worth regal + exalt (all types)
 
 ```
-"y: magic" "m mod|w re|l dep|ror sh|l verisium r|omens|l cry|l azm|l stro" "m mod|w re|l dep|ror sh|l verisium r|omens|l cry|overseer t"
+"y: magic" "m mod|w re|hiveb|l dep|ror sh|l verisium r|omens|l cry|l azm|l stro" "m mod|w re|hiveb|l dep|ror sh|l verisium r|omens|l cry|overseer t"
 ```
 
-Highlights magic tablets with the best league mod of their type or a jackpot. Alchemy the rest: it works on magic tablets and gives 4 new
+Highlights magic tablets with the best league mod of their type (Breach: Hiveblood) or a jackpot. Alchemy the rest: it works on magic tablets and gives 4 new
 random mods. Keeping good mods alone (even Effectiveness) gains at most ~1.4x (Expedition) and usually under 1.15x over alchemy.
 Expected values: `tools/tablet-research/magic.py`. Mod weights are not public, so it compares two assumptions; the one call that depends on
 them is Ritual with Omens (keep, as long as reroll Favours is a rare mod).
@@ -148,7 +156,7 @@ exactly like the cheap Azmeri's / of the Antiquarian mods, and Abyss "of Escalat
 | Ritual | Favours are Omens | 0.5 div | 0.55 div | ~0.35 div |
 | Delirium | increased Mirror Shards | 0.4 div | 0.44 div | **2 div** |
 | Irradiated | none | | 3 good: 1 c (0.3 div with Effectiveness) | **1.5 div** |
-| Breach | none worth over ~0.05 div | | | ~0.4 div |
+| Breach | each league mod alone ~0.05 div; Hiveblood + Wombgifts sells (user, not priced) | | | ~0.4 div |
 
 - **Ritual: reroll Favours + 1 good mod: 9 div.**
 - Abyss, Delirium and Overseer were ranked on 2027-01-02. Expedition, Ritual and Temple keep their 2026-12-21 ranking: a mod that rose since would be missed.

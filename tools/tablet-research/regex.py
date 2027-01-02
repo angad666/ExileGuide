@@ -3,6 +3,7 @@
 Usage: python regex.py [combos.json ...]   tests on random legal tablets, plus the listings in those files
 Rules (user, 2027-01-02): sell = best league mod + 2 good mods, or a jackpot + 1 good mod (reroll Favours: always);
 farm = best league mod + 1 good mod; travel = Irradiated with Waystones found, or Temple with the additional Crystal;
+Breach (user, 2027-01-02, not priced): sell = Hiveblood + Wombgift quantity, or jackpot + 1 good mod or Hiveblood; farm = Hiveblood.
 magic = worth regal + exalt instead of alchemy (magic.py): has the best league mod or a jackpot.
 """
 import json, os, random, re, sys
@@ -15,6 +16,7 @@ BEST = {"Abyss Tablet": {2722831300: "l dep"}, "Delirium Tablet": {900933517: "r
         "Overseer Tablet": {775597083: "l azm", 3040603554: "l stro"},     # worded like cheap mods: some lookalikes
         "Ritual Tablet": {4219853180: "omens"}, "Temple Tablet": {1940774881: "l cry"}, "Irradiated Tablet": {}, "Breach Tablet": {}}
 J, R = "m mod", "w re"
+HIVE, WOMB, H, W = 2778285247, 472809816, "hiveb", "gifts f"      # Breach: increased Quantity of Hiveblood / Wombgifts
 
 
 def tokens(base):
@@ -34,6 +36,9 @@ def good(base, skip=None):
 def sell(base):
     typ, best = base.lower()[:-5].replace("ritual", "tual"), "|".join(BEST[base].values())   # Ritual is at the 250 limit
     jack = f"{J}|{R}" if base == "Ritual Tablet" else J
+    if base == "Breach Tablet":   # (H and W) or (J and (good or H))
+        g = good(base)
+        return f'"{typ}" "{H}|{J}" "{H}|{g}" "{W}|{J}" "{W}|{H}|{g}"'
     if not best:
         return f'"{typ}" "{J}" "{good(base)}"'
     sure = f"{best}|{R}" if base == "Ritual Tablet" else best
@@ -42,6 +47,8 @@ def sell(base):
 
 def farm(base):
     typ, best = base.lower()[:-5], "|".join(BEST[base].values())
+    if base == "Breach Tablet":
+        return f'"{typ}" "{H}"'
     if best:
         return f'"{typ}" "{best}" "{good(base)}"'
     return f'"{typ}" "d eff" "{good(base, EFF)}"' if base == "Irradiated Tablet" else None
@@ -50,17 +57,19 @@ def farm(base):
 ONE = "|".join(v for b, m in BEST.items() if b != "Overseer Tablet" for v in m.values())
 OVER = "|".join(BEST["Overseer Tablet"].values())
 TRAVEL = '"irradiated t|l cry" "es fo|temple t"'
-MAGIC = f'"y: magic" "{J}|{R}|{ONE}|{OVER}" "{J}|{R}|{ONE}|overseer t"'
+MAGIC = f'"y: magic" "{J}|{R}|{H}|{ONE}|{OVER}" "{J}|{R}|{H}|{ONE}|overseer t"'
 
 
 def truth(kind, base, rarity, s):
     g, b = len(s & set(GOOD)), bool(s & set(BEST[base]))
+    if base == "Breach Tablet" and kind in ("sell", "farm"):
+        return HIVE in s and (kind == "farm" or WOMB in s or JACK in s) or kind == "sell" and JACK in s and g >= 1
     if kind == "sell":
         return b and g >= 2 or JACK in s and (g >= 1 or b) or REROLL in s
     if kind == "farm":
         return b and g >= 1 or base == "Irradiated Tablet" and EFF in s and g >= 2
     if kind == "magic":
-        return rarity == "Magic" and (b or JACK in s or REROLL in s)
+        return rarity == "Magic" and (b or JACK in s or REROLL in s or HIVE in s)
     return base == "Irradiated Tablet" and WS in s or 1940774881 in s
 
 
@@ -87,7 +96,7 @@ if __name__ == "__main__":
         base, rarity, ms = random.choice(list(POOL)), random.choice(("Magic", "Rare", "Rare")), []
         for gen in "PS":
             pool = [m for m in POOL[base] if m["gen"] == gen]
-            key = [m for m in pool if int(m["stat"][14:]) in {*GOOD, JACK, REROLL, *BEST[base]}]
+            key = [m for m in pool if int(m["stat"][14:]) in {*GOOD, JACK, REROLL, HIVE, WOMB, *BEST[base]}]
             for _ in range(random.choice((0, 1)) if rarity == "Magic" else 2):
                 m = random.choice(key if key and random.random() < .5 else pool)   # valuable mods over-represented on purpose
                 if m["family"] not in {x["family"] for x in ms}:
