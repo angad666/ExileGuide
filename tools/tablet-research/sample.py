@@ -145,42 +145,47 @@ def fetch(ids, qid, tag, f):
     return out
 
 
-os.makedirs(OUT, exist_ok=True)
-done_p, tot_p = f"{OUT}/done.json", f"{OUT}/totals.json"
-done = set(json.load(open(done_p))) if os.path.exists(done_p) else set()
-totals = json.load(open(tot_p)) if os.path.exists(tot_p) else {}
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    done_p, tot_p = f"{OUT}/done.json", f"{OUT}/totals.json"
+    done = set(json.load(open(done_p))) if os.path.exists(done_p) else set()
+    totals = json.load(open(tot_p)) if os.path.exists(tot_p) else {}
 
-jobs = []
-# white (Normal) tablets are not searched any more (user, 2026-12-21)
-for base, stat, vmin in HIGH_ROLLS:
-    jobs.append((f"high|{base}|{stat}|{vmin}", dict(base=base, stat=stat, vmin=vmin), FLOOR_N))
-for base in POOL:
-    jobs.append((f"new|{base}", dict(base=base, sort={"indexed": "desc"}), NEWEST))
-    jobs.append((f"floor|{base}|-", dict(base=base), FLOOR_N))
-# unique tablets are not researched (user, 2026-12-21); UNIQUES stays listed for reference
-for base, mods in POOL.items():
-    for stat in dict.fromkeys(m["stat"] for m in mods):
-        jobs.append((f"floor|{base}|{stat}", dict(base=base, stat=stat), FLOOR_N))
+    jobs = []
+    # white (Normal) tablets are not searched any more (user, 2026-12-21)
+    for base, stat, vmin in HIGH_ROLLS:
+        jobs.append((f"high|{base}|{stat}|{vmin}", dict(base=base, stat=stat, vmin=vmin), FLOOR_N))
+    for base in POOL:
+        jobs.append((f"new|{base}", dict(base=base, sort={"indexed": "desc"}), NEWEST))
+        jobs.append((f"floor|{base}|-", dict(base=base), FLOOR_N))
+    # unique tablets are not researched (user, 2026-12-21); UNIQUES stays listed for reference
+    for base, mods in POOL.items():
+        for stat in dict.fromkeys(m["stat"] for m in mods):
+            jobs.append((f"floor|{base}|{stat}", dict(base=base, stat=stat), FLOOR_N))
 
-UBASE = {"Clear Skies": "Delirium Tablet", "Cruel Hegemony": "Overseer Tablet", "Forgotten By Time": "Expedition Tablet",
-         "Freedom of Faith": "Ritual Tablet", "Mastered Domain": "Irradiated Tablet", "Season of the Hunt": "Overseer Tablet",
-         "The Grand Project": "Irradiated Tablet", "Unforeseen Consequences": "Abyss Tablet",
-         "Visions of Paradise": "Irradiated Tablet", "Wraeclast Besieged": "Breach Tablet"}
+    UBASE = {"Clear Skies": "Delirium Tablet", "Cruel Hegemony": "Overseer Tablet", "Forgotten By Time": "Expedition Tablet",
+             "Freedom of Faith": "Ritual Tablet", "Mastered Domain": "Irradiated Tablet", "Season of the Hunt": "Overseer Tablet",
+             "The Grand Project": "Irradiated Tablet", "Unforeseen Consequences": "Abyss Tablet",
+             "Visions of Paradise": "Irradiated Tablet", "Wraeclast Besieged": "Breach Tablet"}
 
-todo = [j for j in jobs if j[0] not in done]
-print(f"{len(jobs)} searches in total, {len(todo)} to do", flush=True)
-with open(f"{OUT}/samples.jsonl", "a", encoding="utf8") as f:
-    for n, (tag, kw, k) in enumerate(todo, 1):
-        if tag.startswith("unique|"):
-            kw["base"] = UBASE[kw["name"]]
-        s = search(**kw)
-        if s is None:
-            continue
-        got = fetch(s["result"][:k], s["id"], tag, f) if s["total"] else []
-        totals[tag] = {"total": s["total"], "n": len(got)}
-        done.add(tag)
-        json.dump(totals, open(tot_p, "w"), indent=0)
-        json.dump(sorted(done), open(done_p, "w"))
-        log(f"[{n}/{len(todo)}] {tag}: total {s['total']} fetched {len(got)}  "
-            f"search {state['search'].split(' ')[0]} fetch {state['fetch'].split(' ')[0]}")
-print("DONE", flush=True)
+    todo = [j for j in jobs if j[0] not in done]
+    print(f"{len(jobs)} searches in total, {len(todo)} to do", flush=True)
+    with open(f"{OUT}/samples.jsonl", "a", encoding="utf8") as f:
+        for n, (tag, kw, k) in enumerate(todo, 1):
+            if tag.startswith("unique|"):
+                kw["base"] = UBASE[kw["name"]]
+            s = search(**kw)
+            if s is None:
+                continue
+            got = fetch(s["result"][:k], s["id"], tag, f) if s["total"] else []
+            totals[tag] = {"total": s["total"], "n": len(got)}
+            done.add(tag)
+            json.dump(totals, open(tot_p, "w"), indent=0)
+            json.dump(sorted(done), open(done_p, "w"))
+            log(f"[{n}/{len(todo)}] {tag}: total {s['total']} fetched {len(got)}  "
+                f"search {state['search'].split(' ')[0]} fetch {state['fetch'].split(' ')[0]}")
+    print("DONE", flush=True)
+
+
+if __name__ == "__main__":
+    main()

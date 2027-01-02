@@ -1,5 +1,67 @@
 # PoE2 tablet values (Conquerors of Wraeclast)
 
+## Sell, farm, travel (2027-01-02, use these)
+
+Instant Buyout, 10-use tablets, 1 div = 342 ex = 18.3 chaos. Use them in this order. Good mods: Monster Effectiveness, Monster Rarity,
+number of Rare Monsters, Item Rarity, Waystones found.
+
+**Sell 1: best league mod + 2 good mods** (Abyss, Delirium, Expedition, Ritual, Temple)
+
+```
+"l dep|ror sh|l verisium r|omens|l cry" "d monster r|f rare m|[me]s found" "s have 1\d|f rare m|[me]s found" "s have 1\d|d monster r|[me]s found" "s have 1\d|d monster r|f rare m|es found" "s have 1\d|d monster r|f rare m|ms found"
+```
+
+**Sell 2: jackpot + 1 good mod** (1 additional random modifier; Ritual: reroll Favours)
+
+```
+"m modi|w rer" "l dep|ror sh|l verisium r|omens|l cry|s have 1\d|d monster r|f rare m|[me]s found"
+```
+
+**Sell 3: Overseer with additional Azmeri Spirits or Strongboxes + 2 good mods**
+
+```
+"overseer t" "l azm|l strongb" "d monster r|f rare m|[me]s found" "s have 1\d|f rare m|[me]s found" "s have 1\d|d monster r|[me]s found" "s have 1\d|d monster r|f rare m|es found" "s have 1\d|d monster r|f rare m|ms found"
+```
+
+**Farm: best league mod + 1 good mod**
+
+```
+"l dep|ror sh|l verisium r|omens|l cry|l azm|l strongb" "l dep|ror sh|l verisium r|omens|l cry|overseer t" "s have 1\d|d monster r|f rare m|[me]s found"
+```
+
+**Travel: Irradiated with Waystones found, or Temple with the additional Crystal**
+
+```
+"irradiated t|l cry" "es found|temple t"
+```
+
+Tested on 526 real listings and 40,000 random legal tablets (`tools/tablet-research/regex.py`): none missed. Extras: Overseer's two mods
+read exactly like the cheap Azmeri's / of the Antiquarian mods, and Abyss "of Escalation" counts as Effectiveness. Not tested in game.
+
+### Prices behind them (median of the 10 cheapest, one per seller)
+
+| Base | Best league mod | Alone | + 2 good mods | Additional modifier + 1 good |
+|---|---|---|---|---|
+| Overseer | 1-2 additional Azmeri Spirits | 2 div | 3 div | 0.44 div |
+| Overseer | 1-2 additional Strongboxes | 1 div | 1.1 div | |
+| Expedition | Surpassing chance for an additional Verisium Remnant | 1.3 div | 1.4 div (**4 div** with Effectiveness) | ~0.3 div |
+| Abyss | chance to lead to an Abyssal Depths | 0.7 div | 0.8 div (**1.3 div** with Effectiveness) | **3.1 div** |
+| Temple | additional Crystal from Vaal Beacons | 0.7 div | 0.7 div | 0.44 div |
+| Ritual | Favours are Omens | 0.5 div | 0.55 div | ~0.35 div |
+| Delirium | increased Mirror Shards | 0.4 div | 0.44 div | **2 div** |
+| Irradiated | none | | 3 good: 1 c (0.3 div with Effectiveness) | **1.5 div** |
+| Breach | none worth over ~0.05 div | | | ~0.4 div |
+
+- **Ritual: reroll Favours + 1 good mod: 9 div.**
+- Abyss, Delirium and Overseer were ranked on 2027-01-02. Expedition, Ritual and Temple keep their 2026-12-21 ranking: a mod that rose since would be missed.
+- Asking prices, not sales. "~" marks a handful of listings.
+
+---
+
+# Older research (2026-12-21)
+
+Superseded above for prices and for which mods matter; kept for the per-mod tables. `check.py` still uses these older prices.
+
 Researched **2026-12-21** from the PoE2 trade API, **Instant Buyout listings only**. Prices use 10-use tablets where at least three
 of the 20 cheapest have 10 uses; otherwise all 20, marked "part-used". Asks over 10 div are ignored as fake. Unique tablets are
 not covered. 1 div = 297 ex = 25 chaos (poe.ninja).

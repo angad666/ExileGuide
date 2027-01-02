@@ -18,6 +18,14 @@ this lookup.
 - `tools/tablet-research/check.py`: checks one tablet. Clipboard by default; `-` reads stdin; or a file path.
 - `tools/tablet-research/sample.py` + `analyze.py`: refresh the research (below).
 
+- `tools/tablet-research/combos.py`: prices mod COMBINATIONS (best league mod + good mods, jackpots) in ~25 searches.
+- `tools/tablet-research/regex.py`: builds and tests the sell / farm / travel stash regexes from those rules.
+
+**User rules (2027-01-02):** sell = best league mod + 2 good mods, or a jackpot (1 additional random modifier; Ritual: reroll
+Favours) + 1 good mod. Farm = best league mod + 1 good mod. Travel = Irradiated with Waystones found, or Temple with the additional
+Crystal. Good = Effectiveness, Monster Rarity, Rare Monsters, Item Rarity, Waystones found. If a base's best mod is worth far more
+than the second best, don't price tablets without it. Use as few trade searches as possible.
+
 ## Checking a tablet
 
 If the user pastes tablet text, pipe it in:
@@ -30,7 +38,18 @@ Notes:
   With plain Ctrl+C the checker assumes the pricier one.
 - "thin market" = under 10 listed: the price is a handful of asks, maybe price-fixers. Say so.
 
-## Refreshing the research
+## Refreshing the prices (normal case: combos.py)
+
+1. `python tools/tablet-research/combos.py <new outdir>` (resumable, ~25 searches, 15-35 min because GGG locks fetching for 10 minutes
+   every ~15-20 fetches). To find a base's best mod again (new patch or league), remove that base from `BEST` first.
+2. Check `BEST`, `GOOD` and the tokens in `regex.py`, run `python tools/tablet-research/regex.py <outdir>/combos.json`, and update the top
+   section of `poe2-data/tablet-values.md`. Commit and push.
+
+Trade search lessons (2027-01-02): filter uses with `pseudo.pseudo_number_of_uses_remaining`; always set the price option
+`exalted_chaos_divine` (the site ranks Orb of Chance asks far too cheap, so they crowd out the real cheapest); collapse by account;
+logged-out queries have a complexity limit (about 9 counted mods + uses).
+
+## Full per-mod research (sample.py, rarely needed)
 
 1. Check the league name (`LEAGUE` in `sample.py` and `analyze.py`).
 2. `python tools/tablet-research/sample.py <outdir>`: about 270 trade searches, **Instant Buyout only** (status
