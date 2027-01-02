@@ -243,5 +243,20 @@
   ],
   "estimatedLosses": 462,
   "bestFitRules": 337
- }
+ },
+ "actualLosses": [
+  [
+   "Ngamahu Devastator",
+   73
+  ],
+  [
+   "Jade Warrior",
+   37
+  ],
+  [
+   "Blackbark Demolisher",
+   18
+  ]
+ ],
+ "actualNote": "Main army, but with the Jade Warriors in front slot 3 (in front of the Guides) and slot 2 empty"
 }

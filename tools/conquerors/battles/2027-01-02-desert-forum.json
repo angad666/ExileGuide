@@ -1,0 +1,242 @@
+{
+ "note": "Desert Forum, Desert, no siege. Reserve = reserve panel plus the army already placed (78,063 Power). Stacks under 80 left out of the search",
+ "requiredPower": 58650,
+ "enemyRowII": [
+  [
+   "Faridun Impaler",
+   862
+  ],
+  [
+   "Faridun Spearwoman",
+   1802
+  ],
+  [
+   "Faridun Impaler",
+   1380
+  ],
+  [
+   "Ancestral Channeler",
+   1230
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Faridun Swordsman",
+   2391
+  ],
+  [
+   "Faridun Spearwoman",
+   1873
+  ],
+  [
+   "Faridun Spearwoman",
+   2395
+  ],
+  [
+   "Faridun Impaler",
+   798
+  ]
+ ],
+ "enemyPower": 87976,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   1319
+  ],
+  [
+   "Azak Spearfighter",
+   827,
+   "Veteran"
+  ],
+  [
+   "Azak Throatcutter",
+   3000
+  ],
+  [
+   "Quadrilla",
+   840
+  ],
+  [
+   "Lost Men Brute",
+   5463
+  ],
+  [
+   "Lost Men Brute",
+   911,
+   "Veteran"
+  ],
+  [
+   "Wardrum Kin",
+   980
+  ],
+  [
+   "Shaman Kin",
+   5111
+  ],
+  [
+   "Feral Kin",
+   2250
+  ],
+  [
+   "Gargoyle Demon",
+   2597
+  ],
+  [
+   "Gargoyle Demon",
+   431,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   1972
+  ],
+  [
+   "Ezomyte Soldier",
+   1000
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   2573
+  ],
+  [
+   "Cultist Archer",
+   1728
+  ],
+  [
+   "Ezomyte Cleaver",
+   859
+  ],
+  [
+   "Iron Thaumaturgist",
+   1404
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Cultist Witch",
+   936
+  ],
+  [
+   "Faridun Spearwoman",
+   4374
+  ],
+  [
+   "Faridun Javelineer",
+   2671
+  ],
+  [
+   "Faridun Tormentor",
+   845
+  ],
+  [
+   "Tasalio Trawler",
+   768
+  ],
+  [
+   "Honoured Warmaster",
+   4269
+  ],
+  [
+   "Spearfisher",
+   3255
+  ],
+  [
+   "Jade Spearwoman",
+   2390
+  ],
+  [
+   "Jade Warrior",
+   2468
+  ],
+  [
+   "Ancestral Hornbearer",
+   1945
+  ],
+  [
+   "Blackbark Demolisher",
+   1448
+  ],
+  [
+   "Ancestral Guide",
+   3143
+  ],
+  [
+   "Ngamahu Devastator",
+   665
+  ]
+ ],
+ "suggested": {
+  "power": 89909,
+  "rowI": [
+   null,
+   [
+    "Jade Warrior",
+    1000
+   ],
+   null,
+   [
+    "Blackbark Demolisher",
+    1000
+   ]
+  ],
+  "rowII": [
+   [
+    "Faridun Tormentor",
+    845
+   ],
+   [
+    "Ancestral Guide",
+    3143
+   ],
+   [
+    "Ezomyte Sharpshooter",
+    2573
+   ],
+   [
+    "Wardrum Kin",
+    300
+   ]
+  ],
+  "estimatedLosses": 347
+ },
+ "suggestedLowPower": {
+  "power": 73417,
+  "rowI": [
+   [
+    "Jade Warrior",
+    800
+   ],
+   null,
+   [
+    "Blackbark Demolisher",
+    400
+   ],
+   null
+  ],
+  "rowII": [
+   [
+    "Ancestral Hornbearer",
+    500
+   ],
+   [
+    "Faridun Tormentor",
+    845
+   ],
+   [
+    "Ezomyte Sharpshooter",
+    1200
+   ],
+   [
+    "Ancestral Guide",
+    3143
+   ]
+  ],
+  "estimatedLosses": 492
+ }
+}
