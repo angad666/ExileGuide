@@ -5,38 +5,136 @@
 Instant Buyout, 10-use tablets, 1 div = 342 ex = 18.3 chaos. Use them in this order. Good mods: Monster Effectiveness, Monster Rarity,
 number of Rare Monsters, Item Rarity, Waystones found.
 
-**Sell 1: best league mod + 2 good mods** (Abyss, Delirium, Expedition, Ritual, Temple)
+**Sell** = best league mod + 2 good mods, or a jackpot (1 additional random modifier) + 1 good mod. Ritual's reroll Favours always sells.
+**Farm** = best league mod + 1 good mod (Irradiated has no league mod: Effectiveness + 1 good mod). Breach has nothing worth farming with.
+
+### Abyss
+
+Sell:
 
 ```
-"l dep|ror sh|l verisium r|omens|l cry" "d monster r|f rare m|[me]s found" "s have 1\d|f rare m|[me]s found" "s have 1\d|d monster r|[me]s found" "s have 1\d|d monster r|f rare m|es found" "s have 1\d|d monster r|f rare m|ms found"
+"abyss t" "m mod|l dep" "l dep|d eff|r rar|f rare|[me]s fo" "m mod|r rar|f rare|[me]s fo" "m mod|d eff|f rare|[me]s fo" "m mod|d eff|r rar|[me]s fo" "m mod|d eff|r rar|f rare|es fo" "m mod|d eff|r rar|f rare|ms fo"
 ```
 
-**Sell 2: jackpot + 1 good mod** (1 additional random modifier; Ritual: reroll Favours)
+Farm:
 
 ```
-"m modi|w rer" "l dep|ror sh|l verisium r|omens|l cry|s have 1\d|d monster r|f rare m|[me]s found"
+"abyss t" "l dep" "d eff|r rar|f rare|[me]s fo"
 ```
 
-**Sell 3: Overseer with additional Azmeri Spirits or Strongboxes + 2 good mods**
+### Breach
+
+Sell:
 
 ```
-"overseer t" "l azm|l strongb" "d monster r|f rare m|[me]s found" "s have 1\d|f rare m|[me]s found" "s have 1\d|d monster r|[me]s found" "s have 1\d|d monster r|f rare m|es found" "s have 1\d|d monster r|f rare m|ms found"
+"breach t" "m mod" "rs have 1\d|r rar|f rare m|[me]s fo"
 ```
 
-**Farm: best league mod + 1 good mod**
+### Delirium
+
+Sell:
 
 ```
-"l dep|ror sh|l verisium r|omens|l cry|l azm|l strongb" "l dep|ror sh|l verisium r|omens|l cry|overseer t" "s have 1\d|d monster r|f rare m|[me]s found"
+"delirium t" "m mod|ror sh" "ror sh|d eff|r rar|f rare|[me]s fo" "m mod|r rar|f rare|[me]s fo" "m mod|d eff|f rare|[me]s fo" "m mod|d eff|r rar|[me]s fo" "m mod|d eff|r rar|f rare|es fo" "m mod|d eff|r rar|f rare|ms fo"
 ```
 
-**Travel: Irradiated with Waystones found, or Temple with the additional Crystal**
+Farm:
 
 ```
-"irradiated t|l cry" "es found|temple t"
+"delirium t" "ror sh" "d eff|r rar|f rare|[me]s fo"
 ```
 
-Tested on 526 real listings and 40,000 random legal tablets (`tools/tablet-research/regex.py`): none missed. Extras: Overseer's two mods
-read exactly like the cheap Azmeri's / of the Antiquarian mods, and Abyss "of Escalation" counts as Effectiveness. Not tested in game.
+### Expedition
+
+Sell:
+
+```
+"expedition t" "m mod|l verisium r" "l verisium r|d eff|d mons|f rare|[me]s fo" "m mod|d mons|f rare|[me]s fo" "m mod|d eff|f rare|[me]s fo" "m mod|d eff|d mons|[me]s fo" "m mod|d eff|d mons|f rare|es fo" "m mod|d eff|d mons|f rare|ms fo"
+```
+
+Farm:
+
+```
+"expedition t" "l verisium r" "d eff|d mons|f rare|[me]s fo"
+```
+
+### Irradiated
+
+Sell:
+
+```
+"irradiated t" "m mod" "d eff|r rar|f rare|[me]s fo"
+```
+
+Farm:
+
+```
+"irradiated t" "d eff" "r rar|f rare|[me]s fo"
+```
+
+### Overseer
+
+Sell:
+
+```
+"overseer t" "m mod|l azm|l stro" "l azm|l stro|d eff|r rar|f rare|[me]s fo" "m mod|r rar|f rare|[me]s fo" "m mod|d eff|f rare|[me]s fo" "m mod|d eff|r rar|[me]s fo" "m mod|d eff|r rar|f rare|es fo" "m mod|d eff|r rar|f rare|ms fo"
+```
+
+Farm:
+
+```
+"overseer t" "l azm|l stro" "d eff|r rar|f rare|[me]s fo"
+```
+
+### Ritual
+
+Sell:
+
+```
+"tual t" "m mod|w re|omens" "omens|w re|d eff|r rar|f rare|[me]s fo" "m mod|w re|r rar|f rare|[me]s fo" "m mod|w re|d eff|f rare|[me]s fo" "m mod|w re|d eff|r rar|[me]s fo" "m mod|w re|d eff|r rar|f rare|es fo" "m mod|w re|d eff|r rar|f rare|ms fo"
+```
+
+Farm:
+
+```
+"ritual t" "omens" "d eff|r rar|f rare|[me]s fo"
+```
+
+### Temple
+
+Sell:
+
+```
+"temple t" "m mod|l cry" "l cry|d eff|r rar|f rare|[me]s fo" "m mod|r rar|f rare|[me]s fo" "m mod|d eff|f rare|[me]s fo" "m mod|d eff|r rar|[me]s fo" "m mod|d eff|r rar|f rare|es fo" "m mod|d eff|r rar|f rare|ms fo"
+```
+
+Farm:
+
+```
+"temple t" "l cry" "d eff|r rar|f rare|[me]s fo"
+```
+
+### Travel
+
+Irradiated with Waystones found, or Temple with the additional Crystal:
+
+```
+"irradiated t|l cry" "es fo|temple t"
+```
+
+### Magic tablets worth regal + exalt (all types)
+
+```
+"y: magic" "m mod|w re|l dep|ror sh|l verisium r|omens|l cry|l azm|l stro" "m mod|w re|l dep|ror sh|l verisium r|omens|l cry|overseer t"
+```
+
+Highlights magic tablets with the best league mod of their type or a jackpot. Alchemy the rest: it works on magic tablets and gives 4 new
+random mods. Keeping good mods alone (even Effectiveness) gains at most ~1.4x (Expedition) and usually under 1.15x over alchemy.
+Expected values: `tools/tablet-research/magic.py`. Mod weights are not public, so it compares two assumptions; the one call that depends on
+them is Ritual with Omens (keep, as long as reroll Favours is a rare mod).
+
+Tested on 526 real listings and 40,000 random tablets (`tools/tablet-research/regex.py`): none missed. Extras: Overseer's two mods read
+exactly like the cheap Azmeri's / of the Antiquarian mods, and Abyss "of Escalation" counts as Effectiveness. Not tested in game.
 
 ### Prices behind them (median of the 10 cheapest, one per seller)
 

@@ -19,7 +19,8 @@ this lookup.
 - `tools/tablet-research/sample.py` + `analyze.py`: refresh the research (below).
 
 - `tools/tablet-research/combos.py`: prices mod COMBINATIONS (best league mod + good mods, jackpots) in ~25 searches.
-- `tools/tablet-research/regex.py`: builds and tests the sell / farm / travel stash regexes from those rules.
+- `tools/tablet-research/regex.py`: builds and tests the stash regexes: sell and farm per tablet type, travel, magic bases.
+- `tools/tablet-research/magic.py`: keep a magic tablet (regal + exalt) or alchemy it? Expected values; update its prices after combos.py.
 
 **User rules (2027-01-02):** sell = best league mod + 2 good mods, or a jackpot (1 additional random modifier; Ritual: reroll
 Favours) + 1 good mod. Farm = best league mod + 1 good mod. Travel = Irradiated with Waystones found, or Temple with the additional
