@@ -1,0 +1,245 @@
+{
+ "note": "Rathmire Castle, Forest, siege. Stacks under 80 left out of the search",
+ "requiredPower": 39705,
+ "enemyRowII": [
+  [
+   "Seraph of Blind Devotion",
+   220
+  ],
+  [
+   "Druidic Spriggan",
+   564
+  ],
+  [
+   "Iron Thaumaturgist",
+   1288
+  ],
+  [
+   "Druidic Spriggan",
+   850
+  ]
+ ],
+ "enemyRowI": [
+  [
+   "Ezomyte Soldier",
+   1458
+  ],
+  [
+   "Hedge Knight",
+   1298
+  ],
+  [
+   "Ezomyte Cleaver",
+   884
+  ],
+  [
+   "Iron Thaumaturgist",
+   776
+  ]
+ ],
+ "enemyPower": 59558,
+ "reserve": [
+  [
+   "Azak Spearfighter",
+   1319
+  ],
+  [
+   "Azak Spearfighter",
+   827,
+   "Veteran"
+  ],
+  [
+   "Azak Throatcutter",
+   3000
+  ],
+  [
+   "Quadrilla",
+   840
+  ],
+  [
+   "Lost Men Brute",
+   5463
+  ],
+  [
+   "Lost Men Brute",
+   911,
+   "Veteran"
+  ],
+  [
+   "Wardrum Kin",
+   980
+  ],
+  [
+   "Shaman Kin",
+   5111
+  ],
+  [
+   "Feral Kin",
+   2250
+  ],
+  [
+   "Gargoyle Demon",
+   2597
+  ],
+  [
+   "Gargoyle Demon",
+   431,
+   "Veteran"
+  ],
+  [
+   "Spined Necromancer",
+   1837
+  ],
+  [
+   "Gemling Sniper",
+   1972
+  ],
+  [
+   "Ezomyte Soldier",
+   1000
+  ],
+  [
+   "Ezomyte Sharpshooter",
+   2573
+  ],
+  [
+   "Cultist Archer",
+   1728
+  ],
+  [
+   "Ezomyte Cleaver",
+   859
+  ],
+  [
+   "Iron Thaumaturgist",
+   1404
+  ],
+  [
+   "Skeleton Spriggan",
+   1706
+  ],
+  [
+   "Cultist Witch",
+   936
+  ],
+  [
+   "Faridun Spearwoman",
+   4374
+  ],
+  [
+   "Faridun Javelineer",
+   2671
+  ],
+  [
+   "Faridun Tormentor",
+   387
+  ],
+  [
+   "Tasalio Trawler",
+   768
+  ],
+  [
+   "Honoured Warmaster",
+   4269
+  ],
+  [
+   "Spearfisher",
+   3255
+  ],
+  [
+   "Jade Spearwoman",
+   2390
+  ],
+  [
+   "Jade Warrior",
+   2468
+  ],
+  [
+   "Ancestral Hornbearer",
+   1945
+  ],
+  [
+   "Blackbark Demolisher",
+   1207
+  ],
+  [
+   "Ancestral Guide",
+   3143
+  ],
+  [
+   "Ngamahu Devastator",
+   665
+  ]
+ ],
+ "suggested": {
+  "power": 91548,
+  "siegeSlot": "back 2 or 3; Hornbearers take the other",
+  "rowI": [
+   [
+    "Blackbark Demolisher",
+    500
+   ],
+   [
+    "Ngamahu Devastator",
+    600
+   ],
+   [
+    "Gargoyle Demon",
+    1200
+   ],
+   null
+  ],
+  "rowII": [
+   [
+    "Ancestral Guide",
+    2500
+   ],
+   "SIEGE",
+   [
+    "Ancestral Hornbearer",
+    800
+   ],
+   [
+    "Gemling Sniper",
+    1972
+   ]
+  ],
+  "estimatedLosses": 289,
+  "bestFitRules": 157
+ },
+ "suggestedLowPower": {
+  "power": 76900,
+  "rowI": [
+   [
+    "Blackbark Demolisher",
+    800
+   ],
+   [
+    "Ngamahu Devastator",
+    600
+   ],
+   [
+    "Gargoyle Demon",
+    1000
+   ],
+   null
+  ],
+  "rowII": [
+   [
+    "Ancestral Guide",
+    2100
+   ],
+   "SIEGE",
+   [
+    "Ancestral Hornbearer",
+    300
+   ],
+   [
+    "Gemling Sniper",
+    1000
+   ]
+  ],
+  "estimatedLosses": 401,
+  "bestFitRules": 215
+ }
+}

@@ -238,5 +238,16 @@
    ]
   ],
   "estimatedLosses": 492
- }
+ },
+ "actualLosses": [
+  [
+   "Faridun Tormentor",
+   458
+  ],
+  [
+   "Blackbark Demolisher",
+   241
+  ]
+ ],
+ "actualNote": "Main army, slots as suggested. The Tormentors stood behind the empty front slot 1, facing 2,391 Swordsmen; the Sharpshooters behind empty slot 3 lost nothing"
 }

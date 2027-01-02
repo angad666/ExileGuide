@@ -1,6 +1,6 @@
 // Fewest losses under an army Power cap (whole or partial stacks, empty slots allowed), scored under normal, 1.5x enemy damage, no Guide aura, mirrored columns and other start distances, then re-tested on unseen conditions.
 // SIEGE=1 keeps one middle back slot for the siege weapon and scores every army with it in back 2 and in back 3 (printed as back 2; for back 3 swap those two slots). It also needs troops in front slots 2 and 3, because the simulation does not model enemies reaching the weapon.
-// Front stacks under 800,000 total Life and short-range support (Hornbearer, Wardrum Kin) behind an empty front slot are penalised: both died in real fights.
+// Front stacks under 800,000 total Life and short-range support (Hornbearer, Wardrum Kin) behind an empty front slot are penalised: both died in real fights. Any other back stack behind an empty front slot gets a smaller penalty: 458 of 845 Tormentors died there once, other ranged stacks lost nothing.
 // node lowpower.mjs battles/x.json <power cap> <min front stacks> whole|part <seed> [seconds]   Optional START='[[reserve index,count]|null x8]' in the environment.
 import os from 'os';import fs from 'fs';try{os.setPriority(0,10);}catch{}
 const{load,sim,SC}=await import('./solve.mjs'),MINLIFE=8e5,SG=!!process.env.SIEGE,VS=g=>SG?[g,[...g.slice(0,5),g[6],g[5],g[7]]]:[g];
@@ -11,7 +11,7 @@ const X=[{},{ed:1.5},{noI:1},{mirror:true},{gap:22},{ed:1.5,gap:40}],memo=new Ma
 function sc(c){const k=JSON.stringify(c);if(memo.has(k))return memo.get(k);const g=mk(c),p=P(g);let q=0,v;
  if(SG&&(c[5]||!c[1]||!c[2]))v=1e9;else if(p>cap)v=1e7+p-cap;else if(p<need)v=1e7+need-p;else if(g.slice(0,4).filter(Boolean).length<mf)v=1e8;else if(g.slice(0,4).some(u=>u&&(u.ranged||u.A.has('MotivatingPercent'))))v=1e9;
  else{for(let i=0;i<4;i++){const u=g[i];if(u&&u.n*u.life<MINLIFE)q+=12*(2000*(1-u.n*u.life/MINLIFE)+500);}
-  const W=VS(g);for(const g of W){for(let i=4;i<8;i++)if(g[i]&&g[i].A.has('MotivatingPercent')&&!g[i-4])q+=12*200;
+  const W=VS(g);for(const g of W){for(let i=4;i<8;i++)if(g[i]&&!g[i-4])q+=12*(g[i].A.has('MotivatingPercent')?200:60);
   X.forEach((y,i)=>{for(const x of[SC[i],SC[(i+3)%6]]){const r=sim(g,en,{...x,dt:.5,...y});q+=r.lost+r.pw*.05+(r.win?0:1e5*(1+r.left));}});}v=q/12/W.length;}
  memo.set(k,v);return v;}
 const opts=i=>{const N=res[i].n;if(mode==='whole'||N<=MIN)return[N];const o=[];for(const f of[300,400,500,600,700,800,1000,1200,1500,1800,2100,2500,3000,4000])if(f<N)o.push(f);o.push(N);return o;};

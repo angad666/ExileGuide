@@ -49,8 +49,9 @@ Front stacks below 500,000 total Life (`MINLIFE`) are penalised: at the Dig Site
 | Rathmire Castle (2027-01-01, siege, main army 82,532) | 41,674 | 193 | 133 (72 Devastators, 61 veteran Gargoyles) |
 | Lazarin Castle (2027-01-01, siege, main army 84,182, assumed) | 43,923 | 298 | 58 (47 Devastators, 11 Demolishers) |
 | Fortified Penitentiary (2027-01-02, main army 79,560, Jade Warriors in slot 3 instead of 2) | 57,678 | 264 | 128 (73 Devastators, 37 Jade Warriors, 18 Demolishers) |
+| Desert Forum (2027-01-02, main army 89,909) | 87,976 | 347 | 699 (458 of 845 Tormentors, 241 Demolishers) |
 
-Hornbearers and Wardrum Kin are short-range: at Coastal Warcamp 278 of 500 Hornbearers died in row II behind an empty front slot, while ranged stacks behind empty slots lost nothing in three fights. Put them behind a filled front slot.
+Hornbearers and Wardrum Kin are short-range: at Coastal Warcamp 278 of 500 Hornbearers died in row II behind an empty front slot, while ranged stacks behind empty slots lost nothing in three fights. Put them behind a filled front slot. Ranged stacks are not fully safe there either: on 2027-01-02, 458 of 845 Tormentors died behind an empty front slot facing 2,391 Swordsmen.
 
 ## Siege battles
 Siege weapon uses a slot, usually back 2 or 3: `node siege.mjs battles/x.json "<8-unit start>" 5 15` (and 6).
